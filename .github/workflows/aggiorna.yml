@@ -42,5 +42,10 @@ jobs:
         with:
           path: _sito
 
+      # l'artefatto (~380 MB) compare nell'elenco di GitHub con qualche secondo di ritardo:
+      # senza pausa deploy-pages lo cerca subito e risponde «No artifacts named github-pages»
+      - name: Attesa dell'indicizzazione dell'artefatto
+        run: sleep 45
+
       - id: pubblica
         uses: actions/deploy-pages@v5
