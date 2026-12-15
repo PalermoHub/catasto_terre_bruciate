@@ -1,0 +1,17 @@
+{
+  "codice": "E055",
+  "nome": "Giuliana",
+  "bbox": [
+    13.18785,
+    37.62117,
+    13.2596,
+    37.70752
+  ],
+  "particelle": 14814,
+  "bruciate": 1728,
+  "certe": 1728,
+  "ettari": 160.4,
+  "incendi": 21,
+  "tile": true,
+  "generato": "2026-12-15"
+}

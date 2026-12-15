@@ -1,0 +1,17 @@
+{
+  "codice": "E014",
+  "nome": "Giardini-Naxos",
+  "bbox": [
+    15.24555,
+    37.80693,
+    15.28061,
+    37.84666
+  ],
+  "particelle": 5410,
+  "bruciate": 28,
+  "certe": 28,
+  "ettari": 4.8,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}

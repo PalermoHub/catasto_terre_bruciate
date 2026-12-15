@@ -1,0 +1,17 @@
+{
+  "codice": "E023",
+  "nome": "Gibellina",
+  "bbox": [
+    12.89977,
+    37.76936,
+    13.01921,
+    37.8447
+  ],
+  "particelle": 14567,
+  "bruciate": 3331,
+  "certe": 3331,
+  "ettari": 644.4,
+  "incendi": 91,
+  "tile": true,
+  "generato": "2026-12-15"
+}

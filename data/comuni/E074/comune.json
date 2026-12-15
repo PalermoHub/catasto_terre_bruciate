@@ -1,0 +1,17 @@
+{
+  "codice": "E074",
+  "nome": "Godrano",
+  "bbox": [
+    13.37792,
+    37.81264,
+    13.44809,
+    37.91014
+  ],
+  "particelle": 3615,
+  "bruciate": 628,
+  "certe": 628,
+  "ettari": 410.6,
+  "incendi": 24,
+  "tile": true,
+  "generato": "2026-12-15"
+}

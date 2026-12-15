@@ -1,0 +1,17 @@
+{
+  "codice": "E013",
+  "nome": "Giardinello",
+  "bbox": [
+    13.13498,
+    38.04892,
+    13.22848,
+    38.09918
+  ],
+  "particelle": 6072,
+  "bruciate": 723,
+  "certe": 723,
+  "ettari": 550.4,
+  "incendi": 57,
+  "tile": true,
+  "generato": "2026-12-15"
+}

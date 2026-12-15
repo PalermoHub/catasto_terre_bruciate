@@ -1,0 +1,17 @@
+{
+  "codice": "E043",
+  "nome": "Gioiosa Marea",
+  "bbox": [
+    14.88532,
+    38.10881,
+    14.96419,
+    38.19237
+  ],
+  "particelle": 29344,
+  "bruciate": 6957,
+  "certe": 6957,
+  "ettari": 734.9,
+  "incendi": 67,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "E017",
+  "nome": "Giarre",
+  "bbox": [
+    15.11835,
+    37.67935,
+    15.2006,
+    37.74871
+  ],
+  "particelle": 20194,
+  "bruciate": 447,
+  "certe": 447,
+  "ettari": 68.7,
+  "incendi": 19,
+  "tile": true,
+  "generato": "2026-12-15"
+}
