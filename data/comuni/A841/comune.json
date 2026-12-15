@@ -1,0 +1,17 @@
+{
+  "codice": "A841",
+  "nome": "Biancavilla",
+  "bbox": [
+    14.81808,
+    37.58628,
+    14.99537,
+    37.751
+  ],
+  "particelle": 31205,
+  "bruciate": 1371,
+  "certe": 1371,
+  "ettari": 501.0,
+  "incendi": 101,
+  "tile": true,
+  "generato": "2026-12-15"
+}

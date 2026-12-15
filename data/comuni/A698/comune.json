@@ -1,0 +1,17 @@
+{
+  "codice": "A698",
+  "nome": "Basic\u00f2",
+  "bbox": [
+    15.04205,
+    38.03758,
+    15.08946,
+    38.08207
+  ],
+  "particelle": 8164,
+  "bruciate": 1036,
+  "certe": 1036,
+  "ettari": 149.0,
+  "incendi": 13,
+  "tile": true,
+  "generato": "2026-12-15"
+}

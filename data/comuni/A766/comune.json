@@ -1,0 +1,17 @@
+{
+  "codice": "A766",
+  "nome": "Belpasso",
+  "bbox": [
+    14.84201,
+    37.40524,
+    15.01845,
+    37.75098
+  ],
+  "particelle": 42186,
+  "bruciate": 1905,
+  "certe": 1905,
+  "ettari": 595.6,
+  "incendi": 124,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "A764",
+  "nome": "Belmonte Mezzagno",
+  "bbox": [
+    13.3491,
+    38.00244,
+    13.42887,
+    38.07202
+  ],
+  "particelle": 15930,
+  "bruciate": 3459,
+  "certe": 3459,
+  "ettari": 1272.1,
+  "incendi": 141,
+  "tile": true,
+  "generato": "2026-12-15"
+}

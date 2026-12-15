@@ -1,0 +1,17 @@
+{
+  "codice": "A676",
+  "nome": "Barrafranca",
+  "bbox": [
+    14.12732,
+    37.32312,
+    14.25735,
+    37.40069
+  ],
+  "particelle": 26938,
+  "bruciate": 232,
+  "certe": 232,
+  "ettari": 116.8,
+  "incendi": 10,
+  "tile": true,
+  "generato": "2026-12-15"
+}

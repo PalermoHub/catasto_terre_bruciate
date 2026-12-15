@@ -1,0 +1,17 @@
+{
+  "codice": "A719",
+  "nome": "Baucina",
+  "bbox": [
+    13.49907,
+    37.9017,
+    13.57274,
+    37.96369
+  ],
+  "particelle": 16649,
+  "bruciate": 1070,
+  "certe": 1070,
+  "ettari": 152.9,
+  "incendi": 18,
+  "tile": true,
+  "generato": "2026-12-15"
+}

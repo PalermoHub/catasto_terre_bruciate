@@ -1,0 +1,17 @@
+{
+  "codice": "A882",
+  "nome": "Bisacquino",
+  "bbox": [
+    13.12305,
+    37.62537,
+    13.31247,
+    37.81022
+  ],
+  "particelle": 25315,
+  "bruciate": 2306,
+  "certe": 2306,
+  "ettari": 775.1,
+  "incendi": 59,
+  "tile": true,
+  "generato": "2026-12-15"
+}
