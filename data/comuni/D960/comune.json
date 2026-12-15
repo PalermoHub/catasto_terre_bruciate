@@ -1,0 +1,17 @@
+{
+  "codice": "D960",
+  "nome": "Gela",
+  "bbox": [
+    14.11487,
+    37.00214,
+    14.44413,
+    37.17211
+  ],
+  "particelle": 78969,
+  "bruciate": 233,
+  "certe": 233,
+  "ettari": 51.0,
+  "incendi": 13,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "D861",
+  "nome": "Galati Mamertino",
+  "bbox": [
+    14.75469,
+    37.9625,
+    14.83909,
+    38.05361
+  ],
+  "particelle": 16850,
+  "bruciate": 1367,
+  "certe": 1367,
+  "ettari": 400.4,
+  "incendi": 48,
+  "tile": true,
+  "generato": "2026-12-15"
+}

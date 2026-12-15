@@ -1,0 +1,17 @@
+{
+  "codice": "D849",
+  "nome": "Gagliano Castelferrato",
+  "bbox": [
+    14.48133,
+    37.66848,
+    14.58666,
+    37.76655
+  ],
+  "particelle": 16834,
+  "bruciate": 2528,
+  "certe": 2528,
+  "ettari": 698.7,
+  "incendi": 44,
+  "tile": true,
+  "generato": "2026-12-15"
+}

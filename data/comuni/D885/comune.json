@@ -1,0 +1,17 @@
+{
+  "codice": "D885",
+  "nome": "Gallodoro",
+  "bbox": [
+    15.28517,
+    37.88658,
+    15.32899,
+    37.9251
+  ],
+  "particelle": 4832,
+  "bruciate": 959,
+  "certe": 959,
+  "ettari": 143.3,
+  "incendi": 22,
+  "tile": true,
+  "generato": "2026-12-15"
+}

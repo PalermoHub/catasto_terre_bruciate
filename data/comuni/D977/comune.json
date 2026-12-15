@@ -1,0 +1,17 @@
+{
+  "codice": "D977",
+  "nome": "Geraci Siculo",
+  "bbox": [
+    14.08448,
+    37.76153,
+    14.28033,
+    37.92113
+  ],
+  "particelle": 20902,
+  "bruciate": 8262,
+  "certe": 8262,
+  "ettari": 4120.1,
+  "incendi": 42,
+  "tile": true,
+  "generato": "2026-12-15"
+}

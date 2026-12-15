@@ -1,0 +1,17 @@
+{
+  "codice": "D907",
+  "nome": "Gangi",
+  "bbox": [
+    14.15151,
+    37.66996,
+    14.29484,
+    37.82716
+  ],
+  "particelle": 23039,
+  "bruciate": 4159,
+  "certe": 4159,
+  "ettari": 2301.3,
+  "incendi": 22,
+  "tile": true,
+  "generato": "2026-12-15"
+}
