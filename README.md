@@ -17,7 +17,6 @@ python3 scripts/scarica_perimetri.py
 scripts/scarica_catasto.sh
 python3 scripts/elabora_sicilia.py
 node scripts/riassunto_sicilia.mjs   # dopo ogni elaborazione: cifre della vista regionale
-python3 scripts/server.py        # http://127.0.0.1:8765/
 node --test tests/*.test.mjs
 ```
 
