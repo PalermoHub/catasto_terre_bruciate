@@ -1,0 +1,17 @@
+{
+  "codice": "B660",
+  "nome": "Capizzi",
+  "bbox": [
+    14.40546,
+    37.81075,
+    14.57214,
+    37.90789
+  ],
+  "particelle": 9445,
+  "bruciate": 1030,
+  "certe": 1030,
+  "ettari": 480.2,
+  "incendi": 27,
+  "tile": true,
+  "generato": "2026-12-15"
+}

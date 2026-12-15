@@ -1,0 +1,17 @@
+{
+  "codice": "B695",
+  "nome": "Capri Leone",
+  "bbox": [
+    14.70005,
+    38.07549,
+    14.73689,
+    38.11461
+  ],
+  "particelle": 4857,
+  "bruciate": 207,
+  "certe": 207,
+  "ettari": 57.9,
+  "incendi": 10,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "B666",
+  "nome": "Capo d\u2019Orlando",
+  "bbox": [
+    14.70535,
+    38.10827,
+    14.79141,
+    38.16601
+  ],
+  "particelle": 20209,
+  "bruciate": 862,
+  "certe": 862,
+  "ettari": 106.0,
+  "incendi": 28,
+  "tile": true,
+  "generato": "2026-12-15"
+}

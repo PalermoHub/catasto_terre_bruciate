@@ -1,0 +1,17 @@
+{
+  "codice": "B780",
+  "nome": "Carini",
+  "bbox": [
+    13.08035,
+    38.07607,
+    13.23089,
+    38.1869
+  ],
+  "particelle": 49766,
+  "bruciate": 3607,
+  "certe": 3607,
+  "ettari": 2098.9,
+  "incendi": 153,
+  "tile": true,
+  "generato": "2026-12-15"
+}

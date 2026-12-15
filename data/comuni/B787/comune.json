@@ -1,0 +1,17 @@
+{
+  "codice": "B787",
+  "nome": "Carlentini",
+  "bbox": [
+    14.91112,
+    37.15219,
+    15.09305,
+    37.36496
+  ],
+  "particelle": 35187,
+  "bruciate": 2172,
+  "certe": 2172,
+  "ettari": 1914.1,
+  "incendi": 60,
+  "tile": true,
+  "generato": "2026-12-15"
+}

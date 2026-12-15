@@ -1,0 +1,17 @@
+{
+  "codice": "B918",
+  "nome": "Casalvecchio Siculo",
+  "bbox": [
+    15.23887,
+    37.93839,
+    15.33223,
+    38.03136
+  ],
+  "particelle": 14799,
+  "bruciate": 3015,
+  "certe": 3015,
+  "ettari": 536.1,
+  "incendi": 76,
+  "tile": true,
+  "generato": "2026-12-15"
+}

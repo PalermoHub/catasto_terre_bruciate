@@ -1,0 +1,17 @@
+{
+  "codice": "B804",
+  "nome": "Caronia",
+  "bbox": [
+    14.38614,
+    37.88986,
+    14.59233,
+    38.05832
+  ],
+  "particelle": 18212,
+  "bruciate": 309,
+  "certe": 309,
+  "ettari": 141.2,
+  "incendi": 18,
+  "tile": true,
+  "generato": "2026-12-15"
+}
