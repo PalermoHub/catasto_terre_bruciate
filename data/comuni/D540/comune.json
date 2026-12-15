@@ -1,0 +1,17 @@
+{
+  "codice": "D540",
+  "nome": "Ferla",
+  "bbox": [
+    14.8867,
+    37.1084,
+    14.96753,
+    37.17101
+  ],
+  "particelle": 10806,
+  "bruciate": 325,
+  "certe": 325,
+  "ettari": 59.1,
+  "incendi": 13,
+  "tile": true,
+  "generato": "2026-12-15"
+}

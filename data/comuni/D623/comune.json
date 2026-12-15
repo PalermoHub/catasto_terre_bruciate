@@ -1,0 +1,17 @@
+{
+  "codice": "D623",
+  "nome": "Fiumefreddo di Sicilia",
+  "bbox": [
+    15.17601,
+    37.76836,
+    15.23851,
+    37.80391
+  ],
+  "particelle": 6389,
+  "bruciate": 45,
+  "certe": 45,
+  "ettari": 64.2,
+  "incendi": 13,
+  "tile": true,
+  "generato": "2026-12-15"
+}

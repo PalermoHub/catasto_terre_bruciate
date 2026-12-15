@@ -1,0 +1,17 @@
+{
+  "codice": "D567",
+  "nome": "Ficarazzi",
+  "bbox": [
+    13.44965,
+    38.08022,
+    13.48079,
+    38.09988
+  ],
+  "particelle": 6690,
+  "bruciate": 0,
+  "certe": 0,
+  "ettari": 0.0,
+  "incendi": 0,
+  "tile": false,
+  "generato": "2026-12-15"
+}

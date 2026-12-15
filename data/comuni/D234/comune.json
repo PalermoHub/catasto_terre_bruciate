@@ -1,0 +1,17 @@
+{
+  "codice": "D234",
+  "nome": "Custonaci",
+  "bbox": [
+    12.64518,
+    38.03685,
+    12.81189,
+    38.11476
+  ],
+  "particelle": 18579,
+  "bruciate": 3226,
+  "certe": 3226,
+  "ettari": 3518.1,
+  "incendi": 73,
+  "tile": true,
+  "generato": "2026-12-15"
+}

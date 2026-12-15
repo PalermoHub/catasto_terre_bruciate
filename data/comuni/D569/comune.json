@@ -1,0 +1,17 @@
+{
+  "codice": "D569",
+  "nome": "Ficarra",
+  "bbox": [
+    14.80402,
+    38.09318,
+    14.87128,
+    38.14673
+  ],
+  "particelle": 13545,
+  "bruciate": 1013,
+  "certe": 1013,
+  "ettari": 144.5,
+  "incendi": 19,
+  "tile": true,
+  "generato": "2026-12-15"
+}

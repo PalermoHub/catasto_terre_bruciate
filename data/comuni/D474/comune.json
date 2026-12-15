@@ -1,0 +1,17 @@
+{
+  "codice": "D474",
+  "nome": "Falcone",
+  "bbox": [
+    15.04132,
+    38.08251,
+    15.09154,
+    38.12702
+  ],
+  "particelle": 5469,
+  "bruciate": 21,
+  "certe": 21,
+  "ettari": 41.8,
+  "incendi": 3,
+  "tile": true,
+  "generato": "2026-12-15"
+}

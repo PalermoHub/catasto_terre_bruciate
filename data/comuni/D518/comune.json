@@ -1,0 +1,17 @@
+{
+  "codice": "D518",
+  "nome": "Favignana",
+  "bbox": [
+    12.02823,
+    37.90378,
+    12.42668,
+    38.0207
+  ],
+  "particelle": 7229,
+  "bruciate": 20,
+  "certe": 20,
+  "ettari": 2.2,
+  "incendi": 2,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "D514",
+  "nome": "Favara",
+  "bbox": [
+    13.6096,
+    37.23911,
+    13.72853,
+    37.39128
+  ],
+  "particelle": 37723,
+  "bruciate": 231,
+  "certe": 231,
+  "ettari": 167.2,
+  "incendi": 23,
+  "tile": true,
+  "generato": "2026-12-15"
+}

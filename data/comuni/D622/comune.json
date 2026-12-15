@@ -1,0 +1,17 @@
+{
+  "codice": "D622",
+  "nome": "Fiumedinisi",
+  "bbox": [
+    15.31539,
+    38.00243,
+    15.41251,
+    38.08519
+  ],
+  "particelle": 11399,
+  "bruciate": 595,
+  "certe": 595,
+  "ettari": 146.1,
+  "incendi": 23,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "D423",
+  "nome": "Erice",
+  "bbox": [
+    12.52888,
+    37.95462,
+    12.73292,
+    38.07058
+  ],
+  "particelle": 20457,
+  "bruciate": 1954,
+  "certe": 1954,
+  "ettari": 993.5,
+  "incendi": 29,
+  "tile": true,
+  "generato": "2026-12-15"
+}

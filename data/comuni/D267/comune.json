@@ -1,0 +1,17 @@
+{
+  "codice": "D267",
+  "nome": "Delia",
+  "bbox": [
+    13.89166,
+    37.32878,
+    13.9433,
+    37.37206
+  ],
+  "particelle": 7182,
+  "bruciate": 28,
+  "certe": 28,
+  "ettari": 3.4,
+  "incendi": 2,
+  "tile": true,
+  "generato": "2026-12-15"
+}
