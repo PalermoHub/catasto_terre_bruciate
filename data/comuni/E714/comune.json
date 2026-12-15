@@ -1,0 +1,17 @@
+{
+  "codice": "E714",
+  "nome": "Lucca Sicula",
+  "bbox": [
+    13.28805,
+    37.52164,
+    13.35664,
+    37.59477
+  ],
+  "particelle": 7333,
+  "bruciate": 553,
+  "certe": 553,
+  "ettari": 159.6,
+  "incendi": 42,
+  "tile": true,
+  "generato": "2026-12-15"
+}

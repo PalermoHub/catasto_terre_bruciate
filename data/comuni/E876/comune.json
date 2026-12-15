@@ -1,0 +1,17 @@
+{
+  "codice": "E876",
+  "nome": "Mandanici",
+  "bbox": [
+    15.30473,
+    37.98901,
+    15.35078,
+    38.03838
+  ],
+  "particelle": 5367,
+  "bruciate": 793,
+  "certe": 793,
+  "ettari": 368.3,
+  "incendi": 22,
+  "tile": true,
+  "generato": "2026-12-15"
+}

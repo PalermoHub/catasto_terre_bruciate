@@ -1,0 +1,17 @@
+{
+  "codice": "E974",
+  "nome": "Marsala",
+  "bbox": [
+    12.42412,
+    37.71389,
+    12.6944,
+    37.93448
+  ],
+  "particelle": 157434,
+  "bruciate": 1015,
+  "certe": 1015,
+  "ettari": 384.9,
+  "incendi": 21,
+  "tile": true,
+  "generato": "2026-12-15"
+}

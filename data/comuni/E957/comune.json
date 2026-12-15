@@ -1,0 +1,17 @@
+{
+  "codice": "E957",
+  "nome": "Marineo",
+  "bbox": [
+    13.35996,
+    37.90509,
+    13.47192,
+    37.98809
+  ],
+  "particelle": 21000,
+  "bruciate": 2016,
+  "certe": 2016,
+  "ettari": 440.1,
+  "incendi": 80,
+  "tile": true,
+  "generato": "2026-12-15"
+}

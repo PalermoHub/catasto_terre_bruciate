@@ -1,0 +1,17 @@
+{
+  "codice": "E674",
+  "nome": "Longi",
+  "bbox": [
+    14.71006,
+    37.88802,
+    14.78794,
+    38.0484
+  ],
+  "particelle": 8136,
+  "bruciate": 1555,
+  "certe": 1555,
+  "ettari": 482.9,
+  "incendi": 18,
+  "tile": true,
+  "generato": "2026-12-15"
+}

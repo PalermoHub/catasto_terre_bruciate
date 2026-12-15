@@ -1,0 +1,17 @@
+{
+  "codice": "E854",
+  "nome": "Maletto",
+  "bbox": [
+    14.85172,
+    37.75101,
+    14.99402,
+    37.847
+  ],
+  "particelle": 11970,
+  "bruciate": 1010,
+  "certe": 1010,
+  "ettari": 172.2,
+  "incendi": 36,
+  "tile": true,
+  "generato": "2026-12-15"
+}

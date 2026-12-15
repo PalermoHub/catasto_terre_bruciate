@@ -1,0 +1,17 @@
+{
+  "codice": "E855",
+  "nome": "Malfa",
+  "bbox": [
+    14.79809,
+    38.5642,
+    14.87252,
+    38.58396
+  ],
+  "particelle": 10847,
+  "bruciate": 123,
+  "certe": 123,
+  "ettari": 6.8,
+  "incendi": 3,
+  "tile": true,
+  "generato": "2026-12-15"
+}

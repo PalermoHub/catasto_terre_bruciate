@@ -1,0 +1,17 @@
+{
+  "codice": "E953",
+  "nome": "Marianopoli",
+  "bbox": [
+    13.86328,
+    37.58467,
+    13.93117,
+    37.61957
+  ],
+  "particelle": 5245,
+  "bruciate": 130,
+  "certe": 130,
+  "ettari": 6.9,
+  "incendi": 3,
+  "tile": true,
+  "generato": "2026-12-15"
+}

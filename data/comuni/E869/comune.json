@@ -1,0 +1,17 @@
+{
+  "codice": "E869",
+  "nome": "Malvagna",
+  "bbox": [
+    15.02863,
+    37.89818,
+    15.07112,
+    37.94768
+  ],
+  "particelle": 3092,
+  "bruciate": 434,
+  "certe": 434,
+  "ettari": 99.2,
+  "incendi": 9,
+  "tile": true,
+  "generato": "2026-12-15"
+}

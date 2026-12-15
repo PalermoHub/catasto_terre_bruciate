@@ -1,0 +1,17 @@
+{
+  "codice": "E618",
+  "nome": "Milena",
+  "bbox": [
+    13.70671,
+    37.42687,
+    13.77246,
+    37.4875
+  ],
+  "particelle": 11250,
+  "bruciate": 330,
+  "certe": 330,
+  "ettari": 244.3,
+  "incendi": 13,
+  "tile": true,
+  "generato": "2026-12-15"
+}
