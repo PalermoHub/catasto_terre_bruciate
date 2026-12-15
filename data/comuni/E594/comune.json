@@ -1,0 +1,17 @@
+{
+  "codice": "E594",
+  "nome": "Limina",
+  "bbox": [
+    15.24912,
+    37.92433,
+    15.29963,
+    37.95859
+  ],
+  "particelle": 7895,
+  "bruciate": 342,
+  "certe": 342,
+  "ettari": 52.8,
+  "incendi": 12,
+  "tile": true,
+  "generato": "2026-12-15"
+}

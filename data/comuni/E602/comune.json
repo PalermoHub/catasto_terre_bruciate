@@ -1,0 +1,17 @@
+{
+  "codice": "E602",
+  "nome": "Linguaglossa",
+  "bbox": [
+    15.00834,
+    37.7649,
+    15.17488,
+    37.869
+  ],
+  "particelle": 17699,
+  "bruciate": 2937,
+  "certe": 2937,
+  "ettari": 685.8,
+  "incendi": 94,
+  "tile": true,
+  "generato": "2026-12-15"
+}

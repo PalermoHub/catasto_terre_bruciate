@@ -1,0 +1,17 @@
+{
+  "codice": "E578",
+  "nome": "Licodia Eubea",
+  "bbox": [
+    14.58444,
+    37.07932,
+    14.796,
+    37.22015
+  ],
+  "particelle": 21666,
+  "bruciate": 2516,
+  "certe": 2516,
+  "ettari": 922.5,
+  "incendi": 71,
+  "tile": true,
+  "generato": "2026-12-15"
+}

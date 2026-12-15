@@ -1,0 +1,17 @@
+{
+  "codice": "E606",
+  "nome": "Lipari",
+  "bbox": [
+    14.33869,
+    38.36667,
+    15.25241,
+    38.81769
+  ],
+  "particelle": 84549,
+  "bruciate": 12270,
+  "certe": 12270,
+  "ettari": 1806.3,
+  "incendi": 65,
+  "tile": true,
+  "generato": "2026-12-15"
+}

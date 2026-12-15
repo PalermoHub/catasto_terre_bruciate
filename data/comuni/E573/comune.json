@@ -1,0 +1,17 @@
+{
+  "codice": "E573",
+  "nome": "Licata",
+  "bbox": [
+    13.81081,
+    37.0847,
+    14.03854,
+    37.23459
+  ],
+  "particelle": 49700,
+  "bruciate": 721,
+  "certe": 721,
+  "ettari": 1027.6,
+  "incendi": 92,
+  "tile": true,
+  "generato": "2026-12-15"
+}
