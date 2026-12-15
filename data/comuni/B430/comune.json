@@ -1,0 +1,17 @@
+{
+  "codice": "B430",
+  "nome": "Caltavuturo",
+  "bbox": [
+    13.86169,
+    37.70316,
+    13.97344,
+    37.86512
+  ],
+  "particelle": 20590,
+  "bruciate": 3312,
+  "certe": 3312,
+  "ettari": 1638.4,
+  "incendi": 58,
+  "tile": true,
+  "generato": "2026-12-15"
+}

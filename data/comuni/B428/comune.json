@@ -1,0 +1,17 @@
+{
+  "codice": "B428",
+  "nome": "Caltagirone",
+  "bbox": [
+    14.37308,
+    37.05025,
+    14.66441,
+    37.30863
+  ],
+  "particelle": 86820,
+  "bruciate": 1855,
+  "certe": 1855,
+  "ettari": 1896.1,
+  "incendi": 157,
+  "tile": true,
+  "generato": "2026-12-15"
+}

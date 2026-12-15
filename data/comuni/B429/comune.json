@@ -1,0 +1,17 @@
+{
+  "codice": "B429",
+  "nome": "Caltanissetta",
+  "bbox": [
+    13.86152,
+    37.32948,
+    14.15809,
+    37.59855
+  ],
+  "particelle": 77046,
+  "bruciate": 2046,
+  "certe": 2046,
+  "ettari": 1573.5,
+  "incendi": 81,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "B486",
+  "nome": "Cammarata",
+  "bbox": [
+    13.54664,
+    37.56515,
+    13.83137,
+    37.69492
+  ],
+  "particelle": 27083,
+  "bruciate": 871,
+  "certe": 871,
+  "ettari": 348.3,
+  "incendi": 69,
+  "tile": true,
+  "generato": "2026-12-15"
+}

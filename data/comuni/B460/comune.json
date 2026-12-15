@@ -1,0 +1,17 @@
+{
+  "codice": "B460",
+  "nome": "Camastra",
+  "bbox": [
+    13.78446,
+    37.2124,
+    13.82783,
+    37.28328
+  ],
+  "particelle": 7334,
+  "bruciate": 0,
+  "certe": 0,
+  "ettari": 0.0,
+  "incendi": 0,
+  "tile": false,
+  "generato": "2026-12-15"
+}
