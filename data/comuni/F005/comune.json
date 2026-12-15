@@ -1,0 +1,17 @@
+{
+  "codice": "F005",
+  "nome": "Mascalucia",
+  "bbox": [
+    15.01491,
+    37.5545,
+    15.06485,
+    37.61771
+  ],
+  "particelle": 15264,
+  "bruciate": 178,
+  "certe": 178,
+  "ettari": 25.7,
+  "incendi": 9,
+  "tile": true,
+  "generato": "2026-12-15"
+}

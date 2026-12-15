@@ -1,0 +1,17 @@
+{
+  "codice": "F065",
+  "nome": "Mazzarino",
+  "bbox": [
+    14.00582,
+    37.16427,
+    14.39257,
+    37.36714
+  ],
+  "particelle": 42505,
+  "bruciate": 4070,
+  "certe": 4070,
+  "ettari": 5578.7,
+  "incendi": 381,
+  "tile": true,
+  "generato": "2026-12-15"
+}

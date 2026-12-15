@@ -1,0 +1,17 @@
+{
+  "codice": "F061",
+  "nome": "Mazara del Vallo",
+  "bbox": [
+    12.51641,
+    37.5751,
+    12.7611,
+    37.80283
+  ],
+  "particelle": 97387,
+  "bruciate": 558,
+  "certe": 558,
+  "ettari": 487.4,
+  "incendi": 26,
+  "tile": true,
+  "generato": "2026-12-15"
+}

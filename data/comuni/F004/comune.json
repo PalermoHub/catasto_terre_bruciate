@@ -1,0 +1,17 @@
+{
+  "codice": "F004",
+  "nome": "Mascali",
+  "bbox": [
+    15.11053,
+    37.73282,
+    15.22401,
+    37.79371
+  ],
+  "particelle": 20165,
+  "bruciate": 950,
+  "certe": 950,
+  "ettari": 265.0,
+  "incendi": 64,
+  "tile": true,
+  "generato": "2026-12-15"
+}

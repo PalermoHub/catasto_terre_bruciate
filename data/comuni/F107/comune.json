@@ -1,0 +1,17 @@
+{
+  "codice": "F107",
+  "nome": "Melilli",
+  "bbox": [
+    14.99802,
+    37.09519,
+    15.23757,
+    37.28932
+  ],
+  "particelle": 24615,
+  "bruciate": 4524,
+  "certe": 4524,
+  "ettari": 4165.9,
+  "incendi": 69,
+  "tile": true,
+  "generato": "2026-12-15"
+}

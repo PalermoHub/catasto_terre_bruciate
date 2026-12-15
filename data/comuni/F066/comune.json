@@ -1,0 +1,17 @@
+{
+  "codice": "F066",
+  "nome": "Mazzarr\u00e0 Sant\u2019Andrea",
+  "bbox": [
+    15.12171,
+    38.0572,
+    15.14244,
+    38.1082
+  ],
+  "particelle": 4616,
+  "bruciate": 331,
+  "certe": 331,
+  "ettari": 46.9,
+  "incendi": 4,
+  "tile": true,
+  "generato": "2026-12-15"
+}
