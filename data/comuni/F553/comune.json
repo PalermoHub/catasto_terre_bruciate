@@ -1,0 +1,17 @@
+{
+  "codice": "F553",
+  "nome": "Montemaggiore Belsito",
+  "bbox": [
+    13.7134,
+    37.79896,
+    13.80505,
+    37.86898
+  ],
+  "particelle": 13734,
+  "bruciate": 2803,
+  "certe": 2803,
+  "ettari": 1065.6,
+  "incendi": 54,
+  "tile": true,
+  "generato": "2026-12-15"
+}

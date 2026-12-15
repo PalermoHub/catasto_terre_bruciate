@@ -1,0 +1,17 @@
+{
+  "codice": "F544",
+  "nome": "Montelepre",
+  "bbox": [
+    13.16056,
+    38.0708,
+    13.21994,
+    38.10222
+  ],
+  "particelle": 10668,
+  "bruciate": 1617,
+  "certe": 1617,
+  "ettari": 280.3,
+  "incendi": 74,
+  "tile": true,
+  "generato": "2026-12-15"
+}

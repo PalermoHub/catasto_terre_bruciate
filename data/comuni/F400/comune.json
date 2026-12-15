@@ -1,0 +1,17 @@
+{
+  "codice": "F400",
+  "nome": "Montalbano Elicona",
+  "bbox": [
+    14.94862,
+    37.94528,
+    15.05812,
+    38.08938
+  ],
+  "particelle": 23672,
+  "bruciate": 2914,
+  "certe": 2914,
+  "ettari": 805.9,
+  "incendi": 34,
+  "tile": true,
+  "generato": "2026-12-15"
+}

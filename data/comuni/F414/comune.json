@@ -1,0 +1,17 @@
+{
+  "codice": "F414",
+  "nome": "Montallegro",
+  "bbox": [
+    13.29246,
+    37.36317,
+    13.4091,
+    37.41555
+  ],
+  "particelle": 8416,
+  "bruciate": 1069,
+  "certe": 1069,
+  "ettari": 555.1,
+  "incendi": 70,
+  "tile": true,
+  "generato": "2026-12-15"
+}

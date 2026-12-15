@@ -1,0 +1,17 @@
+{
+  "codice": "F395",
+  "nome": "Montagnareale",
+  "bbox": [
+    14.91412,
+    38.0985,
+    14.96666,
+    38.14485
+  ],
+  "particelle": 15483,
+  "bruciate": 1776,
+  "certe": 1776,
+  "ettari": 389.8,
+  "incendi": 21,
+  "tile": true,
+  "generato": "2026-12-15"
+}

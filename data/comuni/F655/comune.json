@@ -1,0 +1,17 @@
+{
+  "codice": "F655",
+  "nome": "Montevago",
+  "bbox": [
+    12.89301,
+    37.65763,
+    12.99483,
+    37.72891
+  ],
+  "particelle": 11067,
+  "bruciate": 2818,
+  "certe": 2818,
+  "ettari": 1071.5,
+  "incendi": 83,
+  "tile": true,
+  "generato": "2026-12-15"
+}

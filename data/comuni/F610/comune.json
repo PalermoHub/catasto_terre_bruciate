@@ -1,0 +1,17 @@
+{
+  "codice": "F610",
+  "nome": "Monterosso Almo",
+  "bbox": [
+    14.66694,
+    37.02048,
+    14.79873,
+    37.12754
+  ],
+  "particelle": 10973,
+  "bruciate": 1841,
+  "certe": 1841,
+  "ettari": 1538.0,
+  "incendi": 102,
+  "tile": true,
+  "generato": "2026-12-15"
+}

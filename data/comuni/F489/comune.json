@@ -1,0 +1,17 @@
+{
+  "codice": "F489",
+  "nome": "Montedoro",
+  "bbox": [
+    13.80177,
+    37.43164,
+    13.85363,
+    37.47939
+  ],
+  "particelle": 4673,
+  "bruciate": 0,
+  "certe": 0,
+  "ettari": 0.0,
+  "incendi": 0,
+  "tile": false,
+  "generato": "2026-12-15"
+}
