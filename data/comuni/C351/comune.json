@@ -1,0 +1,17 @@
+{
+  "codice": "C351",
+  "nome": "Catania",
+  "bbox": [
+    14.93592,
+    37.35839,
+    15.12586,
+    37.56243
+  ],
+  "particelle": 63338,
+  "bruciate": 1929,
+  "certe": 1929,
+  "ettari": 1691.5,
+  "incendi": 112,
+  "tile": true,
+  "generato": "2026-12-15"
+}

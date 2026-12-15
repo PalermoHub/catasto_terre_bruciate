@@ -1,0 +1,17 @@
+{
+  "codice": "C341",
+  "nome": "Castrofilippo",
+  "bbox": [
+    13.72007,
+    37.3254,
+    13.7864,
+    37.39007
+  ],
+  "particelle": 10436,
+  "bruciate": 0,
+  "certe": 0,
+  "ettari": 0.0,
+  "incendi": 0,
+  "tile": false,
+  "generato": "2026-12-15"
+}

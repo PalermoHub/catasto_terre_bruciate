@@ -1,0 +1,17 @@
+{
+  "codice": "C342",
+  "nome": "Enna",
+  "bbox": [
+    14.08668,
+    37.42426,
+    14.49913,
+    37.67894
+  ],
+  "particelle": 55289,
+  "bruciate": 9944,
+  "certe": 9944,
+  "ettari": 8002.7,
+  "incendi": 175,
+  "tile": true,
+  "generato": "2026-12-15"
+}

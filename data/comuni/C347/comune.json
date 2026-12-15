@@ -1,0 +1,17 @@
+{
+  "codice": "C347",
+  "nome": "Castroreale",
+  "bbox": [
+    15.17646,
+    38.00618,
+    15.27861,
+    38.12909
+  ],
+  "particelle": 14949,
+  "bruciate": 717,
+  "certe": 717,
+  "ettari": 274.4,
+  "incendi": 29,
+  "tile": true,
+  "generato": "2026-12-15"
+}

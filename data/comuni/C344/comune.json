@@ -1,0 +1,17 @@
+{
+  "codice": "C344",
+  "nome": "Castronuovo di Sicilia",
+  "bbox": [
+    13.45375,
+    37.63564,
+    13.74482,
+    37.77292
+  ],
+  "particelle": 23988,
+  "bruciate": 1818,
+  "certe": 1818,
+  "ettari": 1685.6,
+  "incendi": 58,
+  "tile": true,
+  "generato": "2026-12-15"
+}
