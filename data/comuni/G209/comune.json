@@ -1,0 +1,17 @@
+{
+  "codice": "G209",
+  "nome": "Pace del Mela",
+  "bbox": [
+    15.28278,
+    38.15995,
+    15.32444,
+    38.21204
+  ],
+  "particelle": 13220,
+  "bruciate": 46,
+  "certe": 46,
+  "ettari": 2.5,
+  "incendi": 2,
+  "tile": true,
+  "generato": "2026-12-15"
+}

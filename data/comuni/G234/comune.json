@@ -1,0 +1,17 @@
+{
+  "codice": "G234",
+  "nome": "Pagliara",
+  "bbox": [
+    15.28537,
+    37.96603,
+    15.38602,
+    38.03738
+  ],
+  "particelle": 11977,
+  "bruciate": 1079,
+  "certe": 1079,
+  "ettari": 129.2,
+  "incendi": 31,
+  "tile": true,
+  "generato": "2026-12-15"
+}

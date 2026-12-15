@@ -1,0 +1,17 @@
+{
+  "codice": "G036",
+  "nome": "Oliveri",
+  "bbox": [
+    15.02521,
+    38.08713,
+    15.06943,
+    38.13137
+  ],
+  "particelle": 2778,
+  "bruciate": 272,
+  "certe": 272,
+  "ettari": 414.7,
+  "incendi": 4,
+  "tile": true,
+  "generato": "2026-12-15"
+}

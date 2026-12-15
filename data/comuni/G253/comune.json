@@ -1,0 +1,17 @@
+{
+  "codice": "G253",
+  "nome": "Palagonia",
+  "bbox": [
+    14.701,
+    37.29997,
+    14.84358,
+    37.38711
+  ],
+  "particelle": 25298,
+  "bruciate": 2,
+  "certe": 2,
+  "ettari": 2.7,
+  "incendi": 2,
+  "tile": true,
+  "generato": "2026-12-15"
+}

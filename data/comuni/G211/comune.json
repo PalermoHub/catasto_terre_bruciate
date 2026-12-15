@@ -1,0 +1,17 @@
+{
+  "codice": "G211",
+  "nome": "Pachino",
+  "bbox": [
+    15.00045,
+    36.65572,
+    15.13473,
+    36.74476
+  ],
+  "particelle": 27622,
+  "bruciate": 202,
+  "certe": 202,
+  "ettari": 62.6,
+  "incendi": 7,
+  "tile": true,
+  "generato": "2026-12-15"
+}

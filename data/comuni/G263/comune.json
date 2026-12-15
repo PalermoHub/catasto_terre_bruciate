@@ -1,0 +1,17 @@
+{
+  "codice": "G263",
+  "nome": "Palazzo Adriano",
+  "bbox": [
+    13.31856,
+    37.54061,
+    13.46382,
+    37.7833
+  ],
+  "particelle": 14817,
+  "bruciate": 3057,
+  "certe": 3057,
+  "ettari": 2725.1,
+  "incendi": 71,
+  "tile": true,
+  "generato": "2026-12-15"
+}

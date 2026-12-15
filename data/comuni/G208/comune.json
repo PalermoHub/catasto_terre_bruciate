@@ -1,0 +1,17 @@
+{
+  "codice": "G208",
+  "nome": "Paceco",
+  "bbox": [
+    12.49355,
+    37.89369,
+    12.66844,
+    37.9961
+  ],
+  "particelle": 20377,
+  "bruciate": 24,
+  "certe": 24,
+  "ettari": 7.3,
+  "incendi": 2,
+  "tile": true,
+  "generato": "2026-12-15"
+}

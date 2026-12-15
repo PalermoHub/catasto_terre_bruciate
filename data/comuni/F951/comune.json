@@ -1,0 +1,17 @@
+{
+  "codice": "F951",
+  "nome": "Novara di Sicilia",
+  "bbox": [
+    15.08372,
+    37.9718,
+    15.16932,
+    38.07486
+  ],
+  "particelle": 18261,
+  "bruciate": 428,
+  "certe": 428,
+  "ettari": 97.5,
+  "incendi": 9,
+  "tile": true,
+  "generato": "2026-12-15"
+}

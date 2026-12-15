@@ -1,0 +1,17 @@
+{
+  "codice": "G267",
+  "nome": "Palazzolo Acreide",
+  "bbox": [
+    14.84894,
+    37.00886,
+    15.09379,
+    37.11221
+  ],
+  "particelle": 18851,
+  "bruciate": 1117,
+  "certe": 1117,
+  "ettari": 432.3,
+  "incendi": 37,
+  "tile": true,
+  "generato": "2026-12-15"
+}
