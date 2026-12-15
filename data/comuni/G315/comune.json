@@ -1,0 +1,17 @@
+{
+  "codice": "G315",
+  "nome": "Pantelleria",
+  "bbox": [
+    11.92594,
+    36.73446,
+    12.05653,
+    36.83949
+  ],
+  "particelle": 46036,
+  "bruciate": 4115,
+  "certe": 4115,
+  "ettari": 921.0,
+  "incendi": 56,
+  "tile": true,
+  "generato": "2026-12-15"
+}

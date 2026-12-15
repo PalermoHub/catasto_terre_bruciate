@@ -1,0 +1,17 @@
+{
+  "codice": "G282",
+  "nome": "Palma di Montechiaro",
+  "bbox": [
+    13.66325,
+    37.14005,
+    13.83983,
+    37.22231
+  ],
+  "particelle": 34955,
+  "bruciate": 945,
+  "certe": 945,
+  "ettari": 548.8,
+  "incendi": 22,
+  "tile": true,
+  "generato": "2026-12-15"
+}

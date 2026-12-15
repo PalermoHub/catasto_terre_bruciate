@@ -1,0 +1,17 @@
+{
+  "codice": "G273",
+  "nome": "Palermo",
+  "bbox": [
+    13.24256,
+    38.05004,
+    13.4521,
+    38.22466
+  ],
+  "particelle": 130791,
+  "bruciate": 5482,
+  "certe": 5482,
+  "ettari": 4075.7,
+  "incendi": 201,
+  "tile": true,
+  "generato": "2026-12-15"
+}
