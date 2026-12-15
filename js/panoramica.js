@@ -212,7 +212,7 @@ const soloCommissariati = Object.assign(nodo('button'), { type: 'button' });
 soloCommissariati.setAttribute('aria-pressed', 'false');
 soloCommissariati.title = 'Comuni a cui la Regione ha nominato un commissario perché il catasto incendi non risultava aggiornato al 2024. Il Comune può aver approvato gli elenchi dopo: verifica con la Regione.';
 soloCommissariati.append(nodo('i', undefined, 'bordo-commissariato'), nodo('span', ETICHETTA), nodo('b', numero(cifre.commissariati)));
-const interruttori = creaInterruttori({ allaChiusuraTooltip: () => { ultimo = null; fumetto.remove(); } });
+const interruttori = creaInterruttori({ allaChiusuraTooltip: () => { ultimo = null; sopra(''); fumetto.remove(); } });
 $('#legenda').append(soloCommissariati, tutte, interruttori.elemento, note);
 
 // stessa regola dei colori della mappa: 0 = nessuna particella, poi le soglie di CLASSI
@@ -288,6 +288,9 @@ const mappa = new maplibregl.Map({
       { id: 'bordi', type: 'line', source: 'comuni', paint: { 'line-color': '#4a443d', 'line-width': 0.5 } },
       { id: 'commissariati', type: 'line', source: 'comuni', filter: commissariati,
         paint: { 'line-color': '#1456b8', 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 0.7, 8, 2] } }, // sottile da lontano: a 391 comuni un filo da 2 px diventa una trama
+      // comune sotto il cursore (tooltip attivo)
+      { id: 'sopra-comune', type: 'line', source: 'comuni', filter: ['==', ['get', 'codice'], ''],
+        paint: { 'line-color': '#111', 'line-width': 3 } },
   ]),
 });
 attribuzioneChiusa(mappa);
@@ -308,12 +311,14 @@ const fumetto = new maplibregl.Popup({ closeButton: false, closeOnClick: false, 
 const primoAnno = comuni.riassunto?.primoAnno ?? stato.perimetri.ultimo_anno - (voci[0]?.anni?.length ?? 1) + 1;
 const geometrie = new Map(comuni.features.map((f) => [f.properties.codice, f.geometry]));
 let ultimo = null; // il fumetto si ricostruisce solo cambiando comune
+const sopra = (codice) => mappa.getLayer('sopra-comune') && mappa.setFilter('sopra-comune', ['==', ['get', 'codice'], codice]);
 mappa.on('mousemove', 'comuni', (e) => {
   if (!interruttori.tooltip()) return;
   const c = e.features[0].properties;
   mappa.getCanvas().style.cursor = 'pointer';
   if (c.codice !== ultimo) {
     ultimo = c.codice;
+    sopra(c.codice);
     // MapLibre restituisce vincoli e anni come testo JSON
     const v = { ...c };
     for (const k of ['vincoli', 'anni', 'bbox']) if (typeof v[k] === 'string') v[k] = JSON.parse(v[k]);
@@ -322,7 +327,7 @@ mappa.on('mousemove', 'comuni', (e) => {
   }
   fumetto.setLngLat(e.lngLat).addTo(mappa);
 });
-mappa.on('mouseleave', 'comuni', () => { mappa.getCanvas().style.cursor = ''; ultimo = null; fumetto.remove(); });
+mappa.on('mouseleave', 'comuni', () => { mappa.getCanvas().style.cursor = ''; ultimo = null; sopra(''); fumetto.remove(); });
 mappa.on('click', 'comuni', (e) => apriComune(e.features[0].properties.codice));
 
 const messaggio = (testo) => $('#scheda').replaceChildren(nodo('p', testo, 'allarme'));

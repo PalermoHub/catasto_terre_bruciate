@@ -130,6 +130,11 @@ const mappa = new maplibregl.Map({
       { id: 'tocco', type: 'line', source: 'incendi', paint: { 'line-width': 14, 'line-opacity': 0 } },
       { id: 'scelta', type: 'line', source: 'particelle', ...strato, filter: ['==', ['get', 'r'], ''],
         paint: { 'line-color': '#111', 'line-width': 3 } },
+      // evidenza al passaggio del mouse (tooltip attivo): particella e incendio sotto il cursore
+      { id: 'sopra-particella', type: 'line', source: 'particelle', ...strato, filter: ['==', ['get', 'r'], ''],
+        paint: { 'line-color': '#1456b8', 'line-width': 3 } },
+      { id: 'sopra-incendio', type: 'line', source: 'incendi', filter: ['in', ['get', 'oid'], ['literal', []]],
+        paint: { 'line-color': '#1456b8', 'line-width': 4 } },
   ]),
 });
 attribuzioneChiusa(mappa);
@@ -215,7 +220,7 @@ function descriviIncendi(oids, punto) {
 }
 
 // il filtro è solo visivo: clic, ricerca e posizione continuano a vedere tutte le particelle
-const interruttori = creaInterruttori({ allaChiusuraTooltip: () => { ultimaParticella = null; leggero.remove(); } });
+const interruttori = creaInterruttori({ allaChiusuraTooltip: () => chiudiLeggero() });
 $('#legenda .note').before(interruttori.elemento);
 
 function applicaFiltro(adatta = false) {
@@ -786,16 +791,23 @@ mappa.on('mousemove', (e) => {
   mappa.getCanvas().style.cursor = cliccabile ? 'pointer' : '';
   suParticella(e);
 });
-mappa.on('mouseout', () => leggero.remove());
-mappa.on('click', () => { ultimaParticella = null; leggero.remove(); });
+mappa.on('mouseout', chiudiLeggero);
+mappa.on('click', chiudiLeggero);
 
 // sul computer: scheda breve della particella sotto il cursore (il clic apre quella completa)
 const leggero = new maplibregl.Popup({ closeButton: false, closeOnClick: false, maxWidth: '260px', offset: 12, className: 'fumetto-lieve' });
 const NOMI_STATO = { edificazione: 'Divieto di edificazione potenziale', destinazione: 'Destinazione vincolata potenziale', scaduto: 'Vincoli scaduti' };
 let ultimaParticella = null;
 const mouse = matchMedia('(hover: hover) and (pointer: fine)');
+// evidenzia sulla mappa ciò che descrive la scheda breve (nulla se i due argomenti mancano)
+function sopra(r = '', oids = []) {
+  if (!mappa.getLayer('sopra-particella')) return;
+  mappa.setFilter('sopra-particella', ['==', ['get', 'r'], r]);
+  mappa.setFilter('sopra-incendio', ['in', ['get', 'oid'], ['literal', oids]]);
+}
+function chiudiLeggero() { ultimaParticella = null; sopra(); leggero.remove(); }
 function suParticella(e) {
-  if (!mouse.matches || !interruttori.tooltip() || fumetto.isOpen()) { ultimaParticella = null; return leggero.remove(); }
+  if (!mouse.matches || !interruttori.tooltip() || fumetto.isOpen()) return chiudiLeggero();
   // sopra il perimetro di un incendio: scheda breve dell'incendio
   const sulla = incendiSullaLinea(e).filter((oid) => avvenuto(dati.incendi[oid], rif()));
   if (sulla.length) {
@@ -805,11 +817,13 @@ function suParticella(e) {
       const lista = sulla.slice(0, 3).map((oid) => ({ oid, i: dati.incendi[oid] })).sort((a, b) => b.i.anno - a.i.anno);
       leggero.setDOMContent(fumettoIncendi(lista, { rif: rif(), particelle: quanteParticelle, lieve: true }));
     }
+    sopra('', sulla.slice(0, 3));
     return leggero.setLngLat(e.lngLat).addTo(mappa);
   }
   const f = mappa.queryRenderedFeatures(e.point, { layers: ['vincoli'] })[0];
-  if (!f) { ultimaParticella = null; return leggero.remove(); }
+  if (!f) return chiudiLeggero();
   const r = f.properties.r;
+  sopra(r);
   if (r !== ultimaParticella) {
     ultimaParticella = r;
     const [foglio, numeroP] = scomponi(r);
