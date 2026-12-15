@@ -1,0 +1,17 @@
+{
+  "codice": "H228",
+  "nome": "Reitano",
+  "bbox": [
+    14.32452,
+    37.95228,
+    14.36121,
+    38.01845
+  ],
+  "particelle": 6482,
+  "bruciate": 830,
+  "certe": 830,
+  "ettari": 159.6,
+  "incendi": 13,
+  "tile": true,
+  "generato": "2026-12-15"
+}

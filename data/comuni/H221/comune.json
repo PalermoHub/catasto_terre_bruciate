@@ -1,0 +1,17 @@
+{
+  "codice": "H221",
+  "nome": "Regalbuto",
+  "bbox": [
+    14.54221,
+    37.56352,
+    14.75041,
+    37.73662
+  ],
+  "particelle": 30487,
+  "bruciate": 2050,
+  "certe": 2050,
+  "ettari": 1985.1,
+  "incendi": 35,
+  "tile": true,
+  "generato": "2026-12-15"
+}

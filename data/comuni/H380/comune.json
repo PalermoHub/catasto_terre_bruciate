@@ -1,0 +1,17 @@
+{
+  "codice": "H380",
+  "nome": "Roccavaldina",
+  "bbox": [
+    15.35476,
+    38.16378,
+    15.40107,
+    38.19213
+  ],
+  "particelle": 6002,
+  "bruciate": 1247,
+  "certe": 1247,
+  "ettari": 218.1,
+  "incendi": 5,
+  "tile": true,
+  "generato": "2026-12-15"
+}

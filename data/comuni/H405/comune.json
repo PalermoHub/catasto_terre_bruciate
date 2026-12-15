@@ -1,0 +1,17 @@
+{
+  "codice": "H405",
+  "nome": "Roccafiorita",
+  "bbox": [
+    15.25,
+    37.92606,
+    15.27483,
+    37.93849
+  ],
+  "particelle": 924,
+  "bruciate": 173,
+  "certe": 173,
+  "ettari": 51.4,
+  "incendi": 9,
+  "tile": true,
+  "generato": "2026-12-15"
+}

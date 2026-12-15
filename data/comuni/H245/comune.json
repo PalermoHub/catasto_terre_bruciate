@@ -1,0 +1,17 @@
+{
+  "codice": "H245",
+  "nome": "Resuttano",
+  "bbox": [
+    14.00593,
+    37.62318,
+    14.09183,
+    37.72553
+  ],
+  "particelle": 9286,
+  "bruciate": 165,
+  "certe": 165,
+  "ettari": 92.6,
+  "incendi": 7,
+  "tile": true,
+  "generato": "2026-12-15"
+}

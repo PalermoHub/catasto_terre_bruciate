@@ -1,0 +1,17 @@
+{
+  "codice": "H325",
+  "nome": "Riposto",
+  "bbox": [
+    15.1717,
+    37.67128,
+    15.21942,
+    37.73707
+  ],
+  "particelle": 9357,
+  "bruciate": 213,
+  "certe": 213,
+  "ettari": 46.7,
+  "incendi": 3,
+  "tile": true,
+  "generato": "2026-12-15"
+}

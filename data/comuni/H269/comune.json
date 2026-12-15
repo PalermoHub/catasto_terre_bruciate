@@ -1,0 +1,17 @@
+{
+  "codice": "H269",
+  "nome": "Ribera",
+  "bbox": [
+    13.2015,
+    37.39558,
+    13.3832,
+    37.53191
+  ],
+  "particelle": 34624,
+  "bruciate": 2041,
+  "certe": 2041,
+  "ettari": 1322.9,
+  "incendi": 144,
+  "tile": true,
+  "generato": "2026-12-15"
+}

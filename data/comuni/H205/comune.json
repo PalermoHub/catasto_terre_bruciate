@@ -1,0 +1,17 @@
+{
+  "codice": "H205",
+  "nome": "Realmonte",
+  "bbox": [
+    13.41275,
+    37.28581,
+    13.48961,
+    37.34024
+  ],
+  "particelle": 11922,
+  "bruciate": 95,
+  "certe": 95,
+  "ettari": 7.2,
+  "incendi": 2,
+  "tile": true,
+  "generato": "2026-12-15"
+}

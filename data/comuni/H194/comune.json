@@ -1,0 +1,17 @@
+{
+  "codice": "H194",
+  "nome": "Ravanusa",
+  "bbox": [
+    13.93792,
+    37.18877,
+    14.03177,
+    37.29541
+  ],
+  "particelle": 18934,
+  "bruciate": 718,
+  "certe": 718,
+  "ettari": 304.5,
+  "incendi": 44,
+  "tile": true,
+  "generato": "2026-12-15"
+}

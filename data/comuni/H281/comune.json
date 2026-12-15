@@ -1,0 +1,17 @@
+{
+  "codice": "H281",
+  "nome": "Riesi",
+  "bbox": [
+    14.01874,
+    37.24934,
+    14.15464,
+    37.34555
+  ],
+  "particelle": 21862,
+  "bruciate": 220,
+  "certe": 220,
+  "ettari": 206.6,
+  "incendi": 9,
+  "tile": true,
+  "generato": "2026-12-15"
+}
