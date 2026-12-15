@@ -23,3 +23,7 @@ node --test tests/*.test.mjs
 
 Servono Python 3 con `duckdb`, GDAL (`ogr2ogr`) e [tippecanoe](https://github.com/felt/tippecanoe).
 L'aggiornamento giornaliero è in `.github/workflows/aggiorna.yml` (in *Settings › Pages* scegliere «GitHub Actions»).
+
+## Licenza
+
+Il codice è rilasciato con [licenza MIT](LICENSE). La licenza non riguarda i dati: ogni fonte (SIF, Agenzia delle Entrate, AGEA, OpenStreetMap) mantiene la propria, indicata sopra.
