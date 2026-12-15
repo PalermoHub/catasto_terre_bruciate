@@ -1,0 +1,17 @@
+{
+  "codice": "A177",
+  "nome": "Alcara li Fusi",
+  "bbox": [
+    14.65891,
+    37.93139,
+    14.76293,
+    38.04446
+  ],
+  "particelle": 9831,
+  "bruciate": 281,
+  "certe": 281,
+  "ettari": 188.1,
+  "incendi": 28,
+  "tile": true,
+  "generato": "2026-12-15"
+}

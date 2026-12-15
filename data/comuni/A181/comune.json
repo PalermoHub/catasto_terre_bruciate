@@ -1,0 +1,17 @@
+{
+  "codice": "A181",
+  "nome": "Alessandria della Rocca",
+  "bbox": [
+    13.40675,
+    37.48355,
+    13.51271,
+    37.60276
+  ],
+  "particelle": 20151,
+  "bruciate": 4633,
+  "certe": 4633,
+  "ettari": 1957.8,
+  "incendi": 184,
+  "tile": true,
+  "generato": "2026-12-15"
+}

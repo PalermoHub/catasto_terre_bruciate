@@ -1,0 +1,17 @@
+{
+  "codice": "A176",
+  "nome": "Alcamo",
+  "bbox": [
+    12.89634,
+    37.8971,
+    13.05394,
+    38.03998
+  ],
+  "particelle": 85425,
+  "bruciate": 3339,
+  "certe": 3339,
+  "ettari": 698.0,
+  "incendi": 31,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "A089",
+  "nome": "Agrigento",
+  "bbox": [
+    13.39686,
+    37.19361,
+    13.74871,
+    37.44068
+  ],
+  "particelle": 67275,
+  "bruciate": 2554,
+  "certe": 2554,
+  "ettari": 1242.7,
+  "incendi": 197,
+  "tile": true,
+  "generato": "2026-12-15"
+}

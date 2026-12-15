@@ -1,0 +1,17 @@
+{
+  "codice": "A098",
+  "nome": "Aidone",
+  "bbox": [
+    14.38625,
+    37.34832,
+    14.63371,
+    37.50902
+  ],
+  "particelle": 24008,
+  "bruciate": 3004,
+  "certe": 3004,
+  "ettari": 2853.3,
+  "incendi": 114,
+  "tile": true,
+  "generato": "2026-12-15"
+}
