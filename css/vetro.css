@@ -1,0 +1,290 @@
+/* Vetro: barra degli strumenti, legenda, pannello, linguetta e informazioni (stile preso da «Salite e discese di Palermo»).
+   Retro sfocato con colori più vivi, bordo luminoso interno, riflesso in alto a sinistra, ombra a due livelli.
+   js/vetro.js e js/strumenti.js passano la posizione del cursore (--bx/--by, --mx/--my): alone arancio e filo di luce sul bordo. */
+:root {
+  --lv: 1; --ink-rgb: 31 27 22; --sh-rgb: 31 27 22;
+  --ink: #1f1b16; --mute: #665e54; --line: #ddd5c8; --on-ink: #fff;
+  --warm: #f0a030; --warm-ink: #7a4d12; --sel: #f0a03038;
+  --t-xs: .75rem; --t-s: .8125rem; --t-m: .9375rem; --tocco: 44px;
+  --luce: inset 0 1.5px 0 rgb(255 255 255 / calc(.9 * var(--lv))), inset 1.5px 0 0 rgb(255 255 255 / calc(.5 * var(--lv))), inset 0 -1px 0 rgb(255 255 255 / calc(.35 * var(--lv)));
+  --velo: blur(14px) saturate(1.8) brightness(1.05);
+}
+
+/* ——— Barra degli strumenti ——— */
+.maplibregl-ctrl.barra-mappa {
+  position: relative; isolation: isolate; display: flex; flex-direction: column; gap: .125rem;
+  width: 3rem; padding: .375rem; margin: .5rem .5rem 0 0; border-radius: 1.5rem;
+  background: rgb(var(--sup-rgb) / .55); border: 1px solid rgb(var(--sup-rgb) / .7);
+  -webkit-backdrop-filter: blur(14px) saturate(1.9) brightness(1.05); backdrop-filter: blur(14px) saturate(1.9) brightness(1.05);
+  box-shadow: inset 0 1.5px 0 rgb(255 255 255 / calc(.95 * var(--lv))), inset 1.5px 0 0 rgb(255 255 255 / calc(.55 * var(--lv))), inset 0 -1px 0 rgb(255 255 255 / calc(.4 * var(--lv))),
+    inset 0 18px 26px -14px rgb(255 255 255 / calc(.55 * var(--lv))), inset 0 -16px 22px -14px rgb(255 255 255 / calc(.35 * var(--lv))),
+    0 10px 30px rgb(var(--sh-rgb) / .16), 0 2px 6px rgb(var(--sh-rgb) / .1);
+  transition: width .2s ease; --bx: 50%; --by: 50%;
+}
+@media (min-width: 721px) { .maplibregl-ctrl.barra-mappa { margin-right: 1.75rem; } } /* la linguetta del pannello sta sul bordo destro */
+.barra-mappa.esteso { width: 13.5rem; }
+.barra-mappa::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(158deg, rgb(255 255 255 / calc(.6 * var(--lv))) 0, rgb(255 255 255 / 0) 26%),
+    radial-gradient(120% 22% at 50% 100%, rgb(255 255 255 / calc(.4 * var(--lv))), rgb(255 255 255 / 0) 100%); }
+@supports not (backdrop-filter: blur(1px)) { .maplibregl-ctrl.barra-mappa { background: rgb(var(--sup-rgb) / .95); } }
+@media (hover: hover) and (pointer: fine) {
+  .barra-mappa:hover { background-image: radial-gradient(9rem circle at var(--bx) var(--by), rgb(240 160 48 / .16), rgb(240 160 48 / 0) 75%); }
+}
+
+.barra-mappa button {
+  position: relative; display: flex; align-items: center; justify-content: center; gap: .75rem; width: 100%; height: 2.25rem; padding: 0;
+  border: 0; border-radius: 1.125rem; background: none; color: var(--ink); font: inherit; font-size: var(--t-s); font-weight: 600;
+  text-align: left; white-space: nowrap; cursor: pointer; box-shadow: none;
+}
+.barra-mappa.esteso button { justify-content: flex-start; padding: 0 .5625rem; }
+.barra-mappa button:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+.barra-mappa svg { flex: none; width: 1.125rem; height: 1.125rem; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.barra-mappa .bm-et { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; opacity: 0; transition: opacity .15s; }
+.barra-mappa.esteso .bm-et { opacity: 1; }
+.barra-mappa:not(.esteso) .bm-et { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+/* hover arancio trasparente, voce attiva arancio pieno; MapLibre colora l'hover con un selettore più specifico: lo superiamo */
+.maplibregl-ctrl.barra-mappa button:not(:disabled):hover { background-color: var(--sel); color: var(--ink); }
+.maplibregl-ctrl.barra-mappa button[aria-pressed="true"], .maplibregl-ctrl.barra-mappa .bm-madre[aria-expanded="true"] { background-color: var(--warm); color: var(--ink); }
+.maplibregl-ctrl.barra-mappa button[aria-pressed="true"]:not(:disabled):hover, .maplibregl-ctrl.barra-mappa .bm-madre[aria-expanded="true"]:not(:disabled):hover { background-color: #f0a030d9; }
+@media (hover: hover) and (pointer: fine) {
+  .barra-mappa button { --mx: 50%; --my: 50%; transition: background-color .18s, box-shadow .2s; }
+  .barra-mappa button:not([aria-pressed="true"]):hover { background-image: radial-gradient(3.5rem circle at var(--mx) var(--my), rgb(240 160 48 / .26), rgb(240 160 48 / 0) 80%); }
+}
+
+/* sezioni: separatore sottile a barra chiusa, titolo a barra estesa */
+.bm-sez { display: flex; flex-direction: column; gap: .125rem; margin-top: .25rem; padding-top: .25rem; border-top: 1px solid rgb(var(--ink-rgb) / .13); }
+.bm-sez-t { display: none; margin: .125rem .5625rem; font-size: var(--t-xs); font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--mute); }
+.barra-mappa.esteso .bm-sez-t { display: block; }
+.bm-liv .bm-sez-t { display: none !important; } /* «Livelli» è già il nome della voce madre */
+.bm-nav:not(.ruotata) .bm-bussola { display: none; }
+.barra-mappa:not(.esteso) button[aria-pressed="true"]::after, .barra-mappa:not(.esteso) .bm-madre.conattivi::after {
+  content: ""; position: absolute; top: .3rem; right: .3rem; width: .4375rem; height: .4375rem; border-radius: 50%; background: var(--ink); border: 1.5px solid var(--on-ink); }
+.barra-mappa:not(.esteso) button:hover::before, .barra-mappa:not(.esteso) button:focus-visible::before {
+  content: attr(data-tip); position: absolute; right: calc(100% + .625rem); top: 50%; transform: translateY(-50%); padding: .25rem .625rem; border-radius: 8px;
+  background: var(--ink); color: var(--on-ink); font-size: var(--t-xs); font-weight: 600; white-space: nowrap; pointer-events: none; box-shadow: 0 2px 8px rgb(var(--sh-rgb) / .25); }
+
+/* testata: logo tondo (al centro a barra chiusa) e titolo; il comando apri/chiudi sta dentro */
+.bm-testa { position: relative; display: flex; align-items: center; gap: .75rem; height: 2.75rem; padding: 0 .1875rem; margin-bottom: .125rem; }
+.barra-mappa:not(.esteso) .bm-testa { justify-content: center; padding: 0; }
+.bm-logo { flex: none; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: rgb(240 160 48 / .24); color: #c8590f; transition: opacity .15s; }
+.bm-logo svg { width: 1.25rem; height: 1.25rem; }
+.bm-tit { display: flex; flex-direction: column; line-height: 1.15; }
+.bm-tit strong { font-size: var(--t-m); font-weight: 600; letter-spacing: -.01em; }
+.barra-mappa .bm-testa .bm-lato { position: static; flex: none; margin-left: auto; width: 2rem; height: 2rem; border-radius: 50%; justify-content: center; padding: 0; }
+.barra-mappa .bm-testa .bm-lato svg { width: 1rem; height: 1rem; color: var(--mute); transition: color .15s, transform .2s, opacity .15s; }
+.barra-mappa.esteso .bm-lato svg { transform: rotate(180deg); }
+.barra-mappa:not(.esteso) .bm-testa .bm-lato { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; border-radius: 1.125rem; }
+.barra-mappa:not(.esteso) .bm-testa .bm-lato svg { opacity: 0; }
+.barra-mappa:not(.esteso) .bm-testa .bm-lato:hover svg, .barra-mappa:not(.esteso) .bm-testa .bm-lato:focus-visible svg { opacity: 1; }
+.barra-mappa:not(.esteso) .bm-testa:has(.bm-lato:hover) .bm-logo, .barra-mappa:not(.esteso) .bm-testa:has(.bm-lato:focus-visible) .bm-logo { opacity: 0; }
+
+/* livelli annidati: «Livelli» è la voce madre, i figli hanno icona e interruttore */
+.bm-fr { flex: none; width: 1rem; height: 1rem; color: var(--mute); transition: transform .2s; }
+.bm-madre[aria-expanded="false"] .bm-fr { transform: rotate(180deg); }
+.barra-mappa:not(.esteso) .bm-madre .bm-fr, .barra-mappa:not(.esteso) .bm-n { display: none; }
+.bm-n { flex: none; min-width: 1.25rem; padding: 0 .3rem; border-radius: 999px; background: #f0a03033; color: var(--warm-ink); font-style: normal; font-size: var(--t-xs); font-weight: 600; line-height: 1.25rem; text-align: center; }
+.bm-n:empty { display: none; }
+.barra-mappa .bm-madre[aria-expanded="true"] .bm-n { background: rgb(var(--sup-rgb) / .5); }
+.bm-figli { position: relative; display: flex; flex-direction: column; gap: .0625rem; margin: .0625rem 0 .125rem 1.1875rem; padding-left: .25rem; }
+.bm-figli[hidden], .barra-mappa:not(.esteso) .bm-figli { display: none; }
+.bm-figli::before { content: ""; position: absolute; left: 0; top: 0; bottom: 1.125rem; border-left: 1px solid rgb(var(--ink-rgb) / .13); }
+.barra-mappa .bm-figlio { height: 2rem; gap: .5rem; padding-left: .5rem; font-weight: 500; }
+.barra-mappa .bm-figlio::after { display: none !important; }
+.bm-figlio::before { content: ""; position: absolute; left: -.25rem; top: 50%; width: .75rem; border-top: 1px solid rgb(var(--ink-rgb) / .13); }
+.barra-mappa .bm-figlio svg { width: 1rem; height: 1rem; }
+.barra-mappa .bm-figlio[aria-pressed="true"] { font-weight: 600; }
+.barra-mappa .bm-figlio .pt { order: 3; position: relative; flex: none; width: 1.25rem; height: .75rem; margin-right: .125rem; border-radius: 1rem; background: rgb(var(--ink-rgb) / .28); transition: background-color .2s; }
+.barra-mappa .bm-figlio .pt::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(.75rem - 4px); height: calc(.75rem - 4px); border-radius: 50%; background: #fff;
+  box-shadow: 0 1px 3px rgb(var(--sh-rgb) / .3); transition: transform .25s cubic-bezier(.34, 1.56, .64, 1), background-color .2s; }
+.barra-mappa .bm-figlio[aria-pressed="true"] .pt { background: var(--ink); }
+.barra-mappa .bm-figlio[aria-pressed="true"] .pt::after { transform: translateX(.5rem); background: var(--on-ink); }
+.maplibregl-ctrl.barra-mappa .bm-figlio[aria-pressed="true"] { background-color: transparent; }
+.maplibregl-ctrl.barra-mappa .bm-figlio[aria-pressed="true"]:not(:disabled):hover { background-color: var(--sel); }
+
+/* schermi bassi: la colonna scorre invece di uscire dalla mappa */
+@media (max-height: 700px) {
+  .maplibregl-ctrl.barra-mappa { max-height: calc(100% - 1rem); overflow-y: auto; scrollbar-width: none; }
+  .barra-mappa button:not(.bm-figlio)::before { display: none !important; }
+  .barra-mappa.esteso .bm-testa .bm-lato { position: static; width: 2rem; height: 2rem; }
+}
+.barra-mappa .bm-lato:hover::before, .barra-mappa .bm-lato:focus-visible::before { content: attr(data-tip); position: absolute; right: calc(100% + .5rem); top: 50%; transform: translateY(-50%); padding: .25rem .625rem; border-radius: 8px;
+  background: var(--ink); color: var(--on-ink); font-size: var(--t-xs); font-weight: 600; white-space: nowrap; pointer-events: none; box-shadow: 0 2px 8px rgb(var(--sh-rgb) / .25); }
+
+/* telefono: solo icone; «Livelli» apre i figli, rientrati con la linea guida */
+@media (max-width: 720px) {
+  .maplibregl-ctrl.barra-mappa { width: calc(var(--tocco) + .75rem); max-height: 100%; overflow-y: auto; scrollbar-width: none; }
+  .barra-mappa button { justify-content: center; height: var(--tocco); border-radius: calc(var(--tocco) / 2); padding: 0; }
+  .barra-mappa button::before { display: none !important; }
+  .bm-testa, .bm-lato, .bm-figlio .pt, .bm-n, .bm-madre .bm-fr, .bm-schermo, .bm-zoom, .bm-info { display: none !important; } /* lo zoom si fa con due dita */
+  .barra-mappa .bm-et { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); opacity: 0; }
+  .barra-mappa .bm-sez-t, .barra-mappa.esteso .bm-sez-t { display: none !important; }
+  .bm-nav { border-top: 0; margin-top: 0; padding-top: 0; }
+  .bm-figli, .barra-mappa:not(.esteso) .bm-figli { display: flex; margin: .0625rem 0 .125rem .5rem; padding-left: .25rem; }
+  .bm-figli[hidden], .barra-mappa:not(.esteso) .bm-figli[hidden] { display: none; }
+  .bm-figli::before { top: .25rem; bottom: .25rem; }
+  .bm-figlio::before { left: -.25rem; width: .375rem; }
+  .barra-mappa .bm-figlio { height: calc(var(--tocco) - .25rem); padding: 0; }
+  .barra-mappa .bm-figlio svg { width: 1.125rem; height: 1.125rem; }
+  .maplibregl-ctrl.barra-mappa .bm-figlio[aria-pressed="true"] { background-color: var(--warm); }
+  .barra-mappa .bm-madre.conattivi::after { content: ""; position: absolute; top: .3rem; right: .3rem; width: .4375rem; height: .4375rem; border-radius: 50%; background: var(--ink); border: 1.5px solid var(--on-ink); }
+  .barra-mappa .bm-madre[aria-expanded="true"].conattivi::after { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .maplibregl-ctrl.barra-mappa, .barra-mappa .bm-et, .barra-mappa .bm-figlio .pt, .barra-mappa .bm-figlio .pt::after, .barra-mappa button { transition: none; } }
+
+/* il pulsante «posizione» di MapLibre resta per il punto blu sulla mappa, ma il comando è nella barra */
+.maplibregl-ctrl-group:has(.maplibregl-ctrl-geolocate) { display: none; }
+
+/* ——— Legenda ——— */
+#legenda {
+  isolation: isolate; border-color: rgb(var(--sup-rgb) / .7); background: rgb(var(--sup-rgb) / .78);
+  -webkit-backdrop-filter: var(--velo); backdrop-filter: var(--velo);
+  box-shadow: var(--luce), inset 0 14px 22px -12px rgb(255 255 255 / calc(.5 * var(--lv))), 0 10px 30px rgb(var(--sh-rgb) / .16), 0 2px 6px rgb(var(--sh-rgb) / .1);
+  --bx: 50%; --by: 50%;
+}
+#legenda::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none; background: linear-gradient(160deg, rgb(255 255 255 / calc(.5 * var(--lv))) 0, rgb(255 255 255 / 0) 34%); }
+#legenda button[aria-pressed="true"] { background: rgb(240 160 48 / .22); }
+@supports not (backdrop-filter: blur(1px)) { #legenda { background: rgb(var(--sup-rgb) / .95); } }
+@media (hover: hover) and (pointer: fine) {
+  #legenda { transition: background-color .2s; }
+  #legenda:hover { background-image: radial-gradient(8rem circle at var(--bx) var(--by), rgb(240 160 48 / .16), rgb(240 160 48 / 0) 75%); }
+  /* filo di luce sul bordo: acceso solo vicino al cursore */
+  #legenda::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none; opacity: 0; transition: opacity .25s;
+    background: radial-gradient(5rem circle at var(--bx) var(--by), rgb(226 134 14), rgb(226 134 14 / .7) 45%, rgb(226 134 14 / 0) 100%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
+  #legenda:hover::before { opacity: 1; }
+  #legenda button { --mx: 50%; --my: 50%; transition: background-color .18s, box-shadow .2s; }
+  #legenda button:not(:disabled):hover { background-image: radial-gradient(3.5rem circle at var(--mx) var(--my), rgb(240 160 48 / .26), rgb(240 160 48 / 0) 80%); }
+  #legenda button:not(:disabled):not([aria-pressed="true"]):hover { box-shadow: inset 0 0 0 1px rgb(240 160 48 / .22); }
+}
+
+/* ——— Pannello ——— */
+/* sfondo con aloni tenui, così il vetro dei riquadri ha qualcosa da rifrangere; sul computer il pannello resta opaco (la mappa non gli sta dietro) */
+#pannello {
+  background: radial-gradient(22rem 16rem at 0% 0%, rgb(240 160 48 / .16), transparent 70%),
+    radial-gradient(24rem 18rem at 100% 100%, rgb(47 143 176 / .14), transparent 70%), var(--carta);
+}
+:is(.stato, .tessere div, .filtro-attivo, .avviso-mappa) {
+  isolation: isolate; position: relative; background-color: rgb(var(--sup-rgb) / .72);
+  -webkit-backdrop-filter: blur(12px) saturate(1.6); backdrop-filter: blur(12px) saturate(1.6);
+  box-shadow: inset 0 1.5px 0 rgb(255 255 255 / calc(.8 * var(--lv))), inset 0 -1px 0 rgb(255 255 255 / calc(.3 * var(--lv))), 0 6px 18px rgb(var(--sh-rgb) / .1), 0 1px 3px rgb(var(--sh-rgb) / .08);
+}
+:is(.stato, .tessere div, .filtro-attivo, .avviso-mappa)::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none; background: linear-gradient(160deg, rgb(255 255 255 / calc(.45 * var(--lv))) 0, rgb(255 255 255 / 0) 34%); }
+.stato.commissariato { background-color: color-mix(in srgb, var(--blu) 8%, rgb(var(--sup-rgb) / .72)); }
+.avviso-mappa { background-color: color-mix(in srgb, var(--edificazione) 8%, rgb(var(--sup-rgb) / .72)); }
+@supports not (backdrop-filter: blur(1px)) { :is(.stato, .tessere div, .filtro-attivo, .avviso-mappa) { background-color: rgb(var(--sup-rgb) / .95); } }
+
+/* linguetta del pannello */
+#apri {
+  isolation: isolate; border-color: rgb(255 255 255 / calc(.55 * var(--lv))); background: rgb(var(--sup-rgb) / .62);
+  -webkit-backdrop-filter: var(--velo); backdrop-filter: var(--velo);
+  box-shadow: var(--luce), 0 8px 24px rgb(var(--sh-rgb) / .16), 0 2px 6px rgb(var(--sh-rgb) / .1); transition: background-color .2s, box-shadow .2s; --bx: 50%; --by: 50%;
+}
+#apri:hover { box-shadow: var(--luce), 0 0 0 3px rgb(240 160 48 / .18), 0 8px 24px rgb(var(--sh-rgb) / .16); }
+@media (hover: hover) and (pointer: fine) { #apri:hover { background-image: radial-gradient(6rem circle at var(--bx) var(--by), rgb(240 160 48 / .2), rgb(240 160 48 / 0) 75%); } }
+@supports not (backdrop-filter: blur(1px)) { #apri { background: rgb(var(--sup-rgb) / .95); } }
+
+@media (max-width: 720px) {
+  #pannello { border-radius: 20px 20px 0 0; box-shadow: inset 0 1.5px 0 rgb(255 255 255 / calc(.9 * var(--lv))), 0 -10px 32px rgb(var(--sh-rgb) / .19); }
+  #apri { box-shadow: var(--luce), 0 -2px 8px rgb(var(--sh-rgb) / .2); }
+}
+
+/* ——— Informazioni: foglio che sale dal basso, anche sul telefono ——— */
+#info {
+  position: fixed; inset: auto 0 0 0; width: min(900px, 100vw); max-width: none; height: 80dvh; max-height: 80dvh; margin: 0 auto; padding: 0;
+  border: 1px solid var(--line); border-bottom: 0; border-radius: 10px 10px 0 0; color: inherit; overflow: clip; isolation: isolate;
+  border-color: rgb(255 255 255 / calc(.55 * var(--lv))); background: rgb(var(--sup-rgb) / .8);
+  -webkit-backdrop-filter: blur(22px) saturate(1.8) brightness(1.05); backdrop-filter: blur(22px) saturate(1.8) brightness(1.05);
+  box-shadow: inset 0 1.5px 0 rgb(255 255 255 / calc(.9 * var(--lv))), inset 1.5px 0 0 rgb(255 255 255 / calc(.5 * var(--lv))), 0 -8px 40px rgb(var(--sh-rgb) / .22);
+  --bx: 50%; --by: 30%;
+}
+#info[open] { display: flex; flex-direction: column; animation: info-sale .48s cubic-bezier(.22, 1, .36, 1); }
+#info::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none; background: linear-gradient(170deg, rgb(255 255 255 / calc(.4 * var(--lv))) 0, rgb(255 255 255 / 0) 28%); }
+#info::backdrop { background: rgb(var(--sh-rgb) / .3); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+@keyframes info-sale { from { translate: 0 100%; } to { translate: 0 0; } }
+@media (hover: hover) and (pointer: fine) { #info { background-image: radial-gradient(14rem circle at var(--bx) var(--by), rgb(240 160 48 / .14), rgb(240 160 48 / 0) 75%); } }
+@media (prefers-reduced-motion: reduce) { #info[open] { animation: none; } }
+@supports not (backdrop-filter: blur(1px)) { #info { background: rgb(var(--sup-rgb) / .97); } }
+#info .testata { border-bottom-color: rgb(var(--ink-rgb) / .13); }
+
+/* avviso «Link copiato» */
+#avviso-link { position: fixed; left: 50%; bottom: 24px; z-index: 20; translate: -50% 12px; padding: 8px 16px; border-radius: 999px; background: var(--ink); color: var(--on-ink);
+  font-size: .85rem; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity .2s, translate .2s; }
+#avviso-link.on { opacity: 1; translate: -50% 0; }
+
+/* ——— Tema scuro ——— */
+:root[data-theme="dark"] {
+  color-scheme: dark; --lv: .34;
+  --carta: #1b1814; --inchiostro: #ece6dc; --tenue: #aaa093; --linea: #3a342c; --accento: #e8946a; --su-accento: #1b1814;
+  --edificazione: #f07a70; --destinazione: #f2992f; --blu: #7aa8f5; --viola: #b79bf0; --scaduto: #9a948d; --scaduto-testo: #aaa093;
+  --bianco: #26211b; --evid: #342d25; --evid2: #2f2923;
+  --sup-rgb: 38 33 27; --ink-rgb: 255 255 255; --sh-rgb: 0 0 0;
+  --ink: #ece6dc; --mute: #aaa093; --line: #3a342c; --on-ink: #1b1814; --warm-ink: #f3c27a; --sel: #f0a03040;
+}
+:root[data-theme="dark"] .bm-logo { color: #f0a030; }
+:root[data-theme="dark"] #pannello {
+  background: radial-gradient(22rem 16rem at 0% 0%, rgb(240 160 48 / .10), transparent 70%),
+    radial-gradient(24rem 18rem at 100% 100%, rgb(47 143 176 / .12), transparent 70%), var(--carta);
+}
+:root[data-theme="dark"] .maplibregl-ctrl-attrib { background: rgb(var(--sup-rgb) / .7); color: var(--tenue); }
+:root[data-theme="dark"] .maplibregl-ctrl-attrib a { color: var(--inchiostro); }
+:root[data-theme="dark"] .maplibregl-ctrl-attrib-button { filter: invert(1); }
+:root[data-theme="dark"] #cerca-mappa svg { color: var(--tenue); }
+
+/* ——— Telefono: la barra a schede in basso ——— */
+#schede-app { display: none; }
+@media (max-width: 720px) {
+  :root { --h-tab: 3.5rem; }
+  body { padding-bottom: var(--h-tab); }
+  #schede-app {
+    position: fixed; z-index: 9; left: 0; right: 0; bottom: 0; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); height: var(--h-tab);
+    background: rgb(var(--sup-rgb) / .72); border-top: 1px solid rgb(255 255 255 / calc(.55 * var(--lv)));
+    -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6);
+    box-shadow: inset 0 1.5px 0 rgb(255 255 255 / calc(.9 * var(--lv))), 0 -4px 16px rgb(var(--sh-rgb) / .1);
+  }
+  #schede-app button {
+    position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .3125rem; min-width: 0; padding: 0 .0625rem;
+    border: 0; border-radius: 0; background: none; color: var(--mute); font-size: var(--t-xs); font-weight: 600; line-height: 1.1; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  }
+  #schede-app svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+  #schede-app button[aria-current], #schede-app button[aria-pressed="true"] { color: var(--accento); }
+  #schede-app button[aria-current] svg, #schede-app button[aria-pressed="true"] svg { stroke-width: 2.1; }
+  #schede-app button[aria-current]::before { content: ""; position: absolute; top: 0; left: 30%; right: 30%; height: 3px; border-radius: 0 0 3px 3px; background: var(--accento); }
+  #avviso-link { bottom: calc(var(--h-tab) + 16px); }
+}
+@supports not (backdrop-filter: blur(1px)) { #schede-app { background: rgb(var(--sup-rgb) / .97); } }
+
+/* ——— Telefono: il pannello è un foglio che sale sopra la barra a schede; il trattino in alto lo chiude ——— */
+#vista-cerca { display: none; }
+@media (max-width: 720px) {
+  :root { --foglio-alto: 14px; }
+  #pannello {
+    position: fixed; z-index: 8; left: 0; right: 0; bottom: var(--h-tab); width: 100%; max-height: none; order: 0;
+    height: calc(100dvh - var(--h-tab) - var(--foglio-alto)); border: 0; overscroll-behavior: contain;
+    animation: foglio-sale .38s cubic-bezier(.22, 1, .36, 1);
+  }
+  #pannello.chiuso { display: none; }
+  #contenuto, #vista-cerca { padding-top: 26px; }
+  /* trattino: area di tocco larga, segno sottile */
+  #apri, #apri[aria-expanded] {
+    position: fixed; z-index: 10; left: 50%; right: auto; bottom: auto; top: calc(var(--foglio-alto) - 2px); transform: translateX(-50%);
+    width: 96px; height: 32px; border: 0; border-radius: 16px; background: none; box-shadow: none;
+    -webkit-backdrop-filter: none; backdrop-filter: none; touch-action: none; cursor: grab;
+  }
+  #apri::before, #apri[aria-expanded="false"]::before {
+    content: ""; position: absolute; left: 50%; top: 10px; width: 44px; height: 5px; margin-left: -22px; border-radius: 3px; background: rgb(var(--sh-rgb) / .35);
+  }
+  body:has(#pannello.chiuso) #apri { display: none; }
+  /* la ricerca vive nel foglio, non sulla mappa */
+  body.vista-cerca #contenuto { display: none; }
+  body.vista-cerca #vista-cerca { display: block; padding: 26px 16px 16px; }
+  #vista-cerca h2 { margin: 0 0 12px; }
+  #vista-cerca #cerca-mappa { position: static; width: auto; transform: none; flex-direction: column; margin: 0; }
+  #vista-cerca #cerca-mappa .barra { box-shadow: none; border: 1px solid var(--linea); }
+  #vista-cerca .suggerimenti { box-shadow: none; max-height: 50dvh; }
+  #mappa .maplibregl-ctrl-bottom-right { bottom: 0; }
+}
+@keyframes foglio-sale { from { translate: 0 40%; opacity: 0; } to { translate: 0 0; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { #pannello { animation: none; } }
+@media (max-width: 720px) {
+  #info { z-index: 9; inset: auto 0 var(--h-tab) 0; width: 100%; height: calc(100dvh - var(--h-tab) - var(--foglio-alto)); max-height: none; border-radius: 20px 20px 0 0; }
+}

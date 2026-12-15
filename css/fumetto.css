@@ -1,0 +1,59 @@
+/* Fumetti sulla mappa: comune (vista d'insieme), incendio e particella (vista del comune). */
+.maplibregl-popup { font: inherit; }
+.maplibregl-popup-content { font: inherit; padding: 0; border-radius: 14px; background: var(--carta); color: var(--inchiostro);
+  border: 1px solid var(--linea); box-shadow: 0 10px 30px rgb(var(--sh-rgb, 31 27 22) / .22), 0 2px 6px rgb(var(--sh-rgb, 31 27 22) / .12); }
+.maplibregl-popup-anchor-top .maplibregl-popup-tip { border-bottom-color: var(--carta); }
+.maplibregl-popup-anchor-bottom .maplibregl-popup-tip { border-top-color: var(--carta); }
+.maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color: var(--carta); }
+.maplibregl-popup-anchor-right .maplibregl-popup-tip { border-left-color: var(--carta); }
+.maplibregl-popup-close-button { width: 28px; height: 28px; font-size: 1.1rem; color: var(--tenue); border-radius: 0 14px 0 8px; }
+.maplibregl-popup-close-button:hover { background: var(--evid); color: var(--inchiostro); }
+.fm { font-family: inherit; width: 15.5rem; max-width: 100%; padding: 12px 14px; font-size: .8125rem; line-height: 1.35; font-variant-numeric: tabular-nums; }
+.fm.fm-lieve { width: auto; min-width: 11rem; padding: 8px 12px; }
+.fm p { margin: 0; }
+.fm-testa { display: flex; align-items: flex-start; gap: 9px; }
+.fm-testa > i { flex: none; width: 12px; height: 12px; margin-top: 4px; border-radius: 3px; border: 1px solid rgb(0 0 0 / .25); }
+.fm-testa strong { display: block; font: 700 1rem/1.2 Georgia, serif; text-wrap: balance; padding-right: 18px; }
+.fm small { display: flex; align-items: center; gap: 6px; color: var(--tenue); font-size: .75rem; }
+.fm small i, .fm-vincoli i, .fm-scadenze i { flex: none; width: 8px; height: 8px; border-radius: 50%; }
+.fm-grande { display: flex; align-items: baseline; gap: 6px; margin-top: 8px; }
+.fm-grande b { font: 700 1.6rem/1 Georgia, serif; color: var(--accento); }
+.fm-grande span { color: var(--tenue); font-size: .75rem; }
+.fm-barra { display: flex; height: 6px; gap: 2px; margin-top: 10px; border-radius: 3px; overflow: hidden; }
+.fm-barra i { min-width: 3px; }
+.fm-vincoli, .fm-scadenze { display: grid; gap: 2px; margin: 6px 0 0; padding: 0; list-style: none; }
+.fm-vincoli li, .fm-scadenze li { display: flex; align-items: center; gap: 7px; }
+.fm-scadenze .scaduto { color: var(--scaduto-testo); }
+.fm-scadenze .vivo { font-weight: 600; }
+.fm-andamento { display: grid; gap: 3px; margin-top: 10px; color: var(--tenue); font-size: .7rem; }
+.fm-anni { display: block; width: 100%; height: 24px; }
+.fm-anni rect { fill: color-mix(in srgb, var(--accento) 38%, transparent); }
+.fm-anni rect.picco { fill: var(--accento); }
+.fm-conti { margin-top: 8px !important; color: var(--tenue); }
+.fm-vuoto { margin-top: 6px !important; color: var(--tenue); }
+.fm-nota { margin-top: 6px !important; color: var(--tenue); font-size: .7rem; }
+.fm-badge { display: inline-block; margin-top: 8px !important; padding: 2px 8px; border-radius: 999px; font-size: .72rem; font-weight: 600;
+  color: var(--blu); border: 1px solid color-mix(in srgb, var(--blu) 55%, transparent); background: color-mix(in srgb, var(--blu) 10%, transparent); }
+.fm-invito { margin-top: 8px !important; padding-top: 7px; border-top: 1px solid var(--linea); color: var(--tenue); font-size: .72rem; }
+.fm-lieve .fm-invito { margin-top: 6px !important; padding-top: 5px; }
+.fm-incendio + .fm-incendio { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--linea); }
+.fm-piede { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+.fm-piede button.piccolo { margin: 0; padding: 4px 12px; border-radius: 999px; min-height: 28px; }
+.maplibregl-popup-content { max-height: 55dvh; overflow: auto; }
+.fumetto-lieve { pointer-events: none; }
+.fumetto-lieve .maplibregl-popup-content { max-height: none; overflow: visible; }
+.fm-sagoma { flex: none; margin-left: auto; width: 4.5rem; height: 3.5rem; overflow: visible; }
+.fm-sagoma path { stroke: var(--inchiostro); stroke-width: 1.4; stroke-linejoin: round; fill-opacity: .9; paint-order: stroke; }
+.fm-testa:has(.fm-sagoma) strong { padding-right: 0; }
+/* particella */
+.fm-lieve { width: 14rem; }
+.fm-lieve .fm-testa strong { font-size: .9375rem; }
+.fm-stato { margin-top: 3px; font-weight: 600; color: var(--inchiostro); }
+.fm-fino { margin-top: 8px !important; font-weight: 600; }
+.fm-parte { display: grid; gap: 4px; margin-top: 8px; }
+.fm-parte .fm-barra { margin: 0; height: 5px; }
+.fm-parte span { color: var(--tenue); font-size: .75rem; }
+.fm-fila { display: grid; gap: 2px; margin-top: 10px; }
+.fm-fila i { height: 8px; border-radius: 2px; background: var(--linea); }
+.fm-fila i.si { background: var(--accento); }
+.fm-bordo { color: var(--viola); border-color: color-mix(in srgb, var(--viola) 55%, transparent); background: color-mix(in srgb, var(--viola) 10%, transparent); }

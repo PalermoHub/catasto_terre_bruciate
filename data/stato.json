@@ -1,0 +1,16 @@
+{
+  "perimetri": {
+    "ultimo_controllo": "2026-12-14T18:33:51+00:00",
+    "impronta": "d52ad581503fe01665d513c67e8c25e796e4f2fc5980abaa5795fcb12bb214bb",
+    "record": 15183,
+    "senza_geometria": 0,
+    "ultima_variazione": "2026-12-14T18:27:01+00:00",
+    "file": "dati/grezzi/perimetri/incendi_unico_2026-12-14.geojson.gz",
+    "ultimo_anno": 2025
+  },
+  "catasto": {
+    "versione": "\"67410f5a128189659544cc4d0ad977dc:1790577439.10153\" | Wed, 23 Sep 2026 19:43:44 GMT",
+    "ultima_variazione": "2026-12-14T18:29:00+00:00",
+    "ultimo_controllo": "2026-12-14T18:32:29+00:00"
+  }
+}

@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catasto delle terre bruciate · Sicilia</title>
+<meta name="description" content="Questo terreno in Sicilia è stato percorso dal fuoco? E quali vincoli possono essere attivi?">
+<meta name="keywords" content="catasto incendi, terre bruciate, Sicilia, particelle catastali, aree percorse dal fuoco, vincoli, legge 353/2000, divieto di edificazione, incendi boschivi, catasto incendi, comuni commissariati, open data, OpenDataSicilia, PalermoHub, SIF, Corpo Forestale">
+<meta name="author" content="OpenDataSicilia">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#7a2e12">
+<link rel="canonical" href="https://palermohub.github.io/catasto_terre_bruciate/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Catasto delle terre bruciate · OpenDataSicilia">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Catasto delle terre bruciate · Sicilia">
+<meta property="og:description" content="Questo terreno in Sicilia è stato percorso dal fuoco? Particelle catastali, ettari bruciati 2010–2025 e vincoli della L. 353/2000 per tutti i 391 comuni.">
+<meta property="og:url" content="https://palermohub.github.io/catasto_terre_bruciate/">
+<meta property="og:image" content="https://palermohub.github.io/catasto_terre_bruciate/img/social-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mappa della Sicilia colorata per ettari percorsi dal fuoco, con il titolo «Catasto delle terre bruciate»">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Catasto delle terre bruciate · Sicilia">
+<meta name="twitter:description" content="Questo terreno in Sicilia è stato percorso dal fuoco? Particelle catastali e vincoli, 2010–2025.">
+<meta name="twitter:image" content="https://palermohub.github.io/catasto_terre_bruciate/img/social-card.png">
+<meta name="twitter:image:alt" content="Mappa della Sicilia colorata per ettari percorsi dal fuoco">
+<link rel="icon" href="img/favicon.ico">
+<script>try{var t=localStorage.getItem('catasto-terre-bruciate-tema');if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t==='dark'){document.documentElement.dataset.theme='dark';document.querySelector('meta[name=theme-color]').content='#1b1814'}}catch(e){}</script>
+<link rel="stylesheet" href="js/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="css/stile.css">
+<link rel="stylesheet" href="css/vetro.css">
+<link rel="stylesheet" href="css/fumetto.css">
+
+<!-- Google Analytics: caricato dopo il primo rendering, per non rallentare l'avvio -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  addEventListener('load', function () {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-KHR1GHDRQS';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-KHR1GHDRQS');
+  });
+</script>
+
+</head>
+<body class="carica">
+<div id="zona-mappa">
+  <div id="mappa" aria-label="Mappa delle particelle percorse dal fuoco"></div>
+  <div id="avanzamento" role="progressbar" aria-label="Caricamento dei dati" aria-busy="true"></div>
+  <button id="apri" type="button" aria-expanded="true" aria-controls="pannello" aria-label="Chiudi il pannello" title="Chiudi il pannello"></button>
+  <div id="cerca-mappa" role="search">
+    <div class="barra">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="luogo" type="search" placeholder="Provincia o comune" aria-label="Provincia o comune" enterkeyhint="search">
+      <button type="button" id="reset" aria-label="Torna alla mappa della Sicilia" title="Torna alla mappa della Sicilia">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 3.5v4.8h4.8"/></svg>
+      </button>
+      <button type="button" id="filtri" aria-expanded="false" aria-controls="per-particella" aria-label="Cerca per foglio e particella" title="Cerca per foglio e particella">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 11h7v9h-7zM4 14h7v6H4z"/></svg>
+        <span class="testo">Foglio e particella</span>
+      </button>
+    </div>
+    <div id="per-particella" hidden>
+      <strong>Cerca per foglio e particella</strong>
+      <form id="ricerca">
+        <label>Foglio <input id="foglio" name="foglio" inputmode="numeric" required></label>
+        <label>Particella <input id="particella" name="particella" required></label>
+        <button type="submit">Cerca</button>
+      </form>
+      <label class="data">Data di riferimento <input type="date" id="data"></label>
+    </div>
+  </div>
+</div>
+
+<div id="maniglia" role="separator" aria-orientation="vertical" aria-label="Larghezza del pannello" aria-valuemin="350" aria-valuemax="550" tabindex="0" title="Trascina per allargare o stringere il pannello; doppio clic per tornare a 450 px"></div>
+
+<aside id="pannello">
+  <section id="vista-cerca" aria-label="Cerca"><h2>Cerca</h2></section>
+  <div id="contenuto">
+    <header id="testa">
+      <h1 id="titolo">Catasto delle terre bruciate</h1>
+      <div id="miniatura"></div>
+    </header>
+    <p class="sottotitolo"><a href="#" id="regione">Sicilia</a><span id="provincia"></span> › <span id="comune">…</span></p>
+
+    <!-- nascosti: li premono i pulsanti della mappa -->
+    <nav class="informazioni" aria-label="Informazioni" hidden>
+      <button type="button" data-info="p-metodo">Metodo</button>
+      <button type="button" data-info="p-legge">La legge</button>
+      <button type="button" data-info="p-guida">Guida</button>
+      <button type="button" data-info="p-fonti">Fonte dati</button>
+    </nav>
+
+    <div id="adempimento"></div>
+
+
+    <button type="button" id="posizione" hidden>Controlla dove mi trovo</button>
+
+    <p id="passato" class="allarme" role="status"></p>
+
+    <section id="scheda" aria-live="polite">
+      <p class="attesa">Carico i dati della mappa…</p>
+    </section>
+
+    <section id="riepilogo"></section>
+    <p id="aggiornamento"></p>
+  </div>
+</aside>
+
+<div id="legenda" role="group" aria-label="Filtra la mappa per vincolo">
+  <strong>Vincoli potenziali</strong>
+  <button type="button" data-voce="edificazione" aria-pressed="false"><i class="edificazione"></i><span>Divieto di edificazione</span><b></b></button>
+  <button type="button" data-voce="destinazione" aria-pressed="false"><i class="destinazione"></i><span>Destinazione vincolata</span><b></b></button>
+  <button type="button" data-voce="scaduto" aria-pressed="false"><i class="scaduto"></i><span>Scaduto</span><b></b></button>
+  <button type="button" data-voce="ripetute" aria-pressed="false"><i class="ripetute"></i><span>Bruciate più volte</span><b></b></button>
+  <button type="button" id="tutto" hidden>Mostra tutto</button>
+  <span class="linea"><i class="foglio"></i>Foglio catastale con incendi</span>
+  <span class="linea"><i class="perimetro"></i>Perimetro di un incendio</span>
+  <span class="linea"><i class="perimetro scelto"></i>Incendi della particella scelta</span>
+  <div class="note">
+    <p>La mappa non è una certificazione. Il vincolo va confermato con il catasto incendi approvato dal Comune.</p>
+    <p><button type="button" class="link" data-info="p-fonti">Fonti e licenze dei dati</button></p>
+  </div>
+</div>
+
+<nav id="schede-app" aria-label="Sezioni">
+  <button type="button" data-az="mappa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13L9 17l6 3 6-2.5v-13L15 7zM9 4v13M15 7v13"/></svg><span>Mappa</span></button>
+  <button type="button" data-az="scheda"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>Scheda</span></button>
+  <button type="button" data-az="cerca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Cerca</span></button>
+  <button type="button" data-az="legenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Legenda</span></button>
+  <button type="button" data-az="info"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>Info</span></button>
+</nav>
+
+<dialog id="info" aria-label="Informazioni">
+  <div class="testata">
+    <div role="tablist" aria-label="Informazioni">
+      <button type="button" role="tab" id="t-metodo" aria-controls="p-metodo">Metodo</button>
+      <button type="button" role="tab" id="t-legge" aria-controls="p-legge">La legge</button>
+      <button type="button" role="tab" id="t-guida" aria-controls="p-guida">Guida</button>
+      <button type="button" role="tab" id="t-fonti" aria-controls="p-fonti">Fonte dati</button>
+    </div>
+    <button type="button" class="chiudi" aria-label="Chiudi">✕</button>
+  </div>
+  <div class="corpo">
+
+    <section role="tabpanel" id="p-metodo" aria-labelledby="t-metodo">
+      <h2>Come si arriva al risultato</h2>
+      <p>La mappa sovrappone due cose: <strong>i perimetri degli incendi</strong> e <strong>le particelle del catasto</strong>. Dove si toccano, calcola quanta parte della particella è stata percorsa dal fuoco e fino a quando possono valere i vincoli di legge.</p>
+
+      <h3>1. Da dove vengono i dati</h3>
+      <ul>
+        <li><strong>Incendi:</strong> perimetri del Sistema Informativo Forestale (SIF) del Corpo Forestale della Regione Siciliana, anni 2010–2025.</li>
+        <li><strong>Particelle:</strong> cartografia catastale dell’Agenzia delle Entrate, licenza CC BY 4.0, aggiornata dalla fonte ogni sei mesi.</li>
+        <li><strong>Confine comunale:</strong> ricavato dai fogli catastali dell’Agenzia delle Entrate.</li>
+        <li><strong>Comuni commissariati:</strong> Allegato A del <a href="https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive/n-107serv-3-10032026" rel="noopener" target="_blank">D.A. 107/S.3/2026 del 10/03/2026</a>, 142 comuni, pagina della Regione Siciliana. Non stare nell’elenco non vuol dire avere il catasto incendi in regola.</li>
+      </ul>
+
+      <h3>2. Controllo e pulizia</h3>
+      <p>Si conta che i dati scaricati siano tutti quelli che la fonte dichiara. Le figure geometriche difettose vengono riparate: per esempio un contorno catastale non chiuso, che altrimenti avrebbe fatto sparire una particella. Strade e acque sono escluse dal calcolo dei vincoli.</p>
+
+      <h3>3. Intersezione</h3>
+      <p>Per ogni particella e ogni incendio si misura la superficie in comune, in metri quadrati, nel sistema di riferimento RDN2008 / UTM 33N. Se più incendi si sovrappongono, la superficie bruciata totale non viene contata due volte.</p>
+
+      <h3>4. Contatti di bordo</h3>
+      <p>Il catasto e i perimetri degli incendi non coincidono al metro. Se l’area in comune è una striscia che scompare togliendo 5 metri per lato, e non copre tutta la particella, la scheda la segnala come <em>contatto di bordo</em>: può essere un effetto dello scarto fra le mappe. La particella ha comunque il colore del suo vincolo, perché i Comuni includono spesso anche queste nei loro elenchi.</p>
+
+      <h3>5. Scadenze</h3>
+      <p>Il termine di ogni divieto si conta dalla data dell’incendio. Se la data manca, dal 31 dicembre di quell’anno. Il calcolo avviene nel tuo browser, alla data che scegli.</p>
+
+      <h3>6. Verifiche fatte (14 dicembre 2026)</h3>
+      <p>Confronto con gli elenchi delle particelle dei catasti incendi comunali. «Ritrovate» è la quota delle particelle del Comune presenti in mappa; «confermate» è la quota delle nostre presenti nell’elenco del Comune.</p>
+      <ul>
+        <li>Palermo (incendi 2022, 2023 e 2025): ritrovate 96,4%, confermate 83,8%.</li>
+        <li>Militello Rosmarino (2023): ritrovate 89,8%, confermate 99,7%.</li>
+        <li>Acate (2013–2019): ritrovate 98,8%, confermate 78,2%.</li>
+        <li>Ricalcolo di un campione di 25 particelle di Palermo con il programma QGIS: stessi risultati.</li>
+      </ul>
+      <p>Alcuni elenchi non sono definitivi, e i Comuni partono in genere dagli stessi perimetri: il confronto non prova che il terreno sia bruciato.</p>
+
+      <h3>Che cosa questa mappa non sa</h3>
+      <ul>
+        <li>Se la parte bruciata era bosco, pascolo o altro: per questo il vincolo è sempre <strong>potenziale</strong>.</li>
+        <li>Gli incendi precedenti al 2010 e quelli non ancora pubblicati dal SIF.</li>
+        <li>La precisione dei perimetri, rilevati anche con GPS non di precisione: non sostituiscono un rilievo topografico.</li>
+        <li>Che cosa ha approvato il Comune: fa fede il suo catasto incendi.</li>
+        <li>Quanto siano freschi i dati lo dice la data dell’ultimo controllo scritta nel pannello.</li>
+      </ul>
+    </section>
+
+    <section role="tabpanel" id="p-legge" aria-labelledby="t-legge" hidden>
+      <h2>Il testo della legge</h2>
+      <p>Legge 21 novembre 2000, n. 353, «Legge-quadro in materia di incendi boschivi», <strong>articolo 10</strong>. Testo vigente consultato su <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-11-21;353~art10!vig=" rel="noopener" target="_blank">Normattiva</a> il 14 dicembre 2026. Le doppie parentesi (( )) segnano le parti modificate. In caso di dubbio vale il testo pubblicato in Gazzetta Ufficiale.</p>
+      <blockquote>
+        <p><strong>Art. 10 – Divieti, prescrizioni e sanzioni</strong></p>
+        <p>1. Le zone boscate ed i pascoli i cui soprassuoli siano stati percorsi dal fuoco non possono avere una destinazione diversa da quella preesistente all'incendio per almeno quindici anni. È comunque consentita la costruzione di opere pubbliche necessarie alla salvaguardia della pubblica incolumità e dell'ambiente. In tutti gli atti di compravendita di aree e immobili situati nelle predette zone, stipulati entro quindici anni dagli eventi previsti dal presente comma, deve essere espressamente richiamato il vincolo di cui al primo periodo, pena la nullità dell'atto. Nei comuni sprovvisti di piano regolatore è vietata per dieci anni ogni edificazione su area boscata percorsa dal fuoco. È inoltre vietata per dieci anni, sui predetti soprassuoli, la realizzazione di edifici nonché di strutture e infrastrutture finalizzate ad insediamenti civili ed attività produttive, fatti salvi i casi in cui detta realizzazione sia stata prevista in data precedente l'incendio dagli strumenti urbanistici vigenti a tale data. Sono vietate per cinque anni, sui predetti soprassuoli, le attività di rimboschimento e di ingegneria ambientale sostenute con risorse finanziarie pubbliche, salvo specifica autorizzazione concessa dalla direzione generale competente in materia del Ministero dell'ambiente, per le aree naturali protette statali, o dalla regione competente, negli altri casi, per documentate situazioni di dissesto idrogeologico e nelle situazioni in cui sia urgente un intervento per la tutela di particolari valori ambientali e paesaggistici. Sono altresì vietati per dieci anni, limitatamente ai soprassuoli delle zone boscate percorsi dal fuoco, il pascolo e la caccia ed è, altresì, vietata, per tre anni, la raccolta dei prodotti del sottobosco. I contratti che costituiscono diritti reali di godimento su aree e immobili situati nelle zone di cui al primo periodo stipulati entro due anni dal fatto sono trasmessi, a cura dell'Agenzia delle entrate, entro trenta giorni dalla registrazione, al prefetto e al procuratore della Repubblica presso il tribunale competente. La disposizione di cui al periodo precedente si applica anche con riguardo ai contratti di affitto e di locazione relativi alle predette aree e immobili.</p>
+        <p>1-bis. La disposizione di cui al primo periodo del comma 1 non si applica al proprietario vittima del delitto, anche tentato, di estorsione, accertato con sentenza definitiva, quando la violenza o la minaccia è consistita nella commissione di uno dei delitti previsti dagli articoli 423-bis e 424 del codice penale e sempre che la vittima abbia riferito della richiesta estorsiva all'autorità giudiziaria o alla polizia giudiziaria.</p>
+        <p>2. I comuni provvedono, entro novanta giorni dalla data di approvazione del piano regionale di cui al comma 1 dell'articolo 3, a censire, tramite apposito catasto, i soprassuoli già percorsi dal fuoco nell'ultimo quinquennio, avvalendosi anche dei rilievi effettuati dal Corpo forestale dello Stato. ((I comuni, senza nuovi o maggiori oneri per la finanza pubblica, possono avvalersi, ai fini di cui al primo periodo, del supporto tecnico messo a disposizione dalle strutture organizzative della regione o da altri soggetti operanti nell'ambito territoriale della medesima regione muniti delle necessarie capacità tecniche)). Il catasto è aggiornato annualmente. L'elenco dei predetti soprassuoli deve essere esposto per trenta giorni all'albo pretorio comunale, per eventuali osservazioni. Decorso tale termine, i comuni valutano le osservazioni presentate ed approvano, entro i successivi sessanta giorni, gli elenchi definitivi e le relative perimetrazioni. È ammessa la revisione degli elenchi con la cancellazione delle prescrizioni relative ai divieti di cui al comma 1 solo dopo che siano trascorsi i periodi rispettivamente indicati, per ciascun divieto, dal medesimo comma 1.</p>
+        <p>3. Nel caso di trasgressioni al divieto di pascolo su soprassuoli delle zone boscate percorsi dal fuoco ai sensi del comma 1 si applica una sanzione amministrativa, per ogni capo, non inferiore a ((euro 45)) e non superiore a ((euro 90)) e nel caso di trasgressione al divieto di caccia sui medesimi soprassuoli si applica una sanzione amministrativa non inferiore a ((euro 300)) e non superiore a ((euro 600)). Nel caso di trasgressione al divieto di pascolo di cui al presente comma è sempre disposta la confisca degli animali se il proprietario ha commesso il fatto su soprassuoli delle zone boscate percorsi da incendio in relazione al quale il medesimo è stato condannato, nei dieci anni precedenti, per il reato di cui all'articolo 423-bis, primo comma, del codice penale.</p>
+        <p>4. Nel caso di trasgressioni al divieto di realizzazione di edifici nonché di strutture e infrastrutture finalizzate ad insediamenti civili ed attività produttive su soprassuoli percorsi dal fuoco ai sensi del comma 1, si applica l'articolo 20, primo comma, lettera c), della legge 28 febbraio 1985, n. 47. Il giudice, nella sentenza di condanna, dispone la demolizione dell'opera e il ripristino dello stato dei luoghi a spese del responsabile.</p>
+        <p>5. Nelle aree e nei periodi a rischio di incendio boschivo sono vietate tutte le azioni, individuate ai sensi dell'articolo 3, comma 3, lettera f), determinanti anche solo potenzialmente l'innesco di incendio. Nelle medesime aree sono, altresì obbligatori gli adempimenti individuati ai sensi del medesimo articolo 3, comma 3, lettera f), ((l'inottemperanza ai quali)) può determinare, anche solo potenzialmente, l'innesco di incendio.</p>
+        <p>6. Per le trasgressioni ai divieti di cui al comma 5 si applica la sanzione amministrativa del pagamento di una somma non inferiore a ((euro 5.000 e non superiore a euro 50.000)). Tali sanzioni sono raddoppiate nel caso in cui il responsabile appartenga a una delle categorie descritte all'articolo 7, commi 3 e 6.</p>
+        <p>7. In caso di trasgressioni ai divieti di cui al comma 5 da parte di esercenti attività turistiche, oltre alla sanzione di cui al comma 6, è disposta la revoca della licenza, dell'autorizzazione o del provvedimento amministrativo che consente l'esercizio dell'attività.</p>
+        <p>8. In ogni caso si applicano le disposizioni dell'articolo 18 della legge 8 luglio 1986, n. 349, sul diritto al risarcimento del danno ambientale, alla cui determinazione concorrono l'ammontare delle spese sostenute per la lotta attiva e la stima dei danni al soprassuolo e al suolo.</p>
+      </blockquote>
+
+      <h2>La spiegazione</h2>
+      <h3>L’idea di fondo</h3>
+      <p>Chi appicca un incendio non deve poterci guadagnare: sul terreno bruciato per anni non si può cambiare uso, costruire, pascolare o cacciare.</p>
+
+      <h3>I divieti, uno per uno</h3>
+      <table class="leggibile">
+        <thead><tr><th>Divieto</th><th>Durata</th><th>Dove</th></tr></thead>
+        <tbody>
+          <tr><td>Cambiare la destinazione d’uso. Restano consentite le opere pubbliche necessarie a incolumità e ambiente.</td><td>almeno 15 anni</td><td>boschi e pascoli</td></tr>
+          <tr><td>Realizzare edifici, strutture e infrastrutture per abitare o produrre, salvo che fossero già previsti dagli strumenti urbanistici prima dell’incendio.</td><td>10 anni</td><td>boschi e pascoli</td></tr>
+          <tr><td>Ogni edificazione nei Comuni senza piano regolatore.</td><td>10 anni</td><td>aree boscate</td></tr>
+          <tr><td>Rimboschimento e ingegneria ambientale con soldi pubblici, salvo autorizzazione.</td><td>5 anni</td><td>boschi e pascoli</td></tr>
+          <tr><td>Pascolo e caccia.</td><td>10 anni</td><td>solo boschi</td></tr>
+          <tr><td>Raccolta dei prodotti del sottobosco.</td><td>3 anni</td><td>la legge lo lega ai soprassuoli boscati</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Se si compra o si affitta</h3>
+      <p>Negli atti di compravendita fatti entro 15 anni dall’incendio il vincolo di destinazione deve essere scritto, <strong>altrimenti l’atto è nullo</strong>. Alcuni contratti (diritti reali di godimento, affitti, locazioni) stipulati entro due anni dal fatto vengono trasmessi a prefetto e procuratore della Repubblica.</p>
+
+      <h3>Il catasto degli incendi (comma 2)</h3>
+      <p>È il Comune a doverlo tenere e aggiornare ogni anno. L’elenco resta esposto all’albo pretorio per 30 giorni per le osservazioni, poi viene approvato in via definitiva. Un vincolo si cancella dall’elenco solo dopo che il suo periodo è trascorso.</p>
+
+      <h3>Sanzioni (commi 3 e 4)</h3>
+      <p>Pascolo vietato: da 45 a 90 euro per capo, con confisca degli animali in un caso particolare. Caccia vietata: da 300 a 600 euro. Chi costruisce in violazione risponde penalmente e il giudice dispone la demolizione e il ripristino a spese del responsabile.</p>
+
+      <h3>Un’eccezione (comma 1-bis)</h3>
+      <p>Il divieto di cambiare destinazione d’uso non vale per il proprietario vittima di un’estorsione, accertata con sentenza definitiva, attuata con l’incendio e che aveva denunciato la richiesta.</p>
+
+      <h3>Aree e periodi a rischio (commi 5–8)</h3>
+      <p>Vietano le azioni che possono innescare un incendio, con multe e, per le attività turistiche, la revoca della licenza. Valgono anche dove nulla è ancora bruciato e la mappa non li rappresenta.</p>
+
+      <p class="avviso">Questa spiegazione semplifica: non è un parere legale. Possono aggiungersi norme regionali e comunali.</p>
+    </section>
+
+    <section role="tabpanel" id="p-guida" aria-labelledby="t-guida" hidden>
+      <h2>Guida all’app</h2>
+      <h3>Trovare un terreno</h3>
+      <ul>
+        <li><strong>Per nome:</strong> nella barra in basso sulla mappa scrivi almeno tre lettere di una provincia o di un comune e scegli dall’elenco. Con una provincia scelta, mappa, cifre e suggerimenti riguardano quella provincia; i comuni delle altre restano elencati a parte. Foglio e particella suggeriscono solo ciò che esiste nel comune e, con un filtro della legenda attivo, solo ciò che è in mappa.</li>
+        <li><strong>Per foglio e particella:</strong> scelto il comune, usa il pulsante «Foglio e particella» della barra in basso (o quello in cima al pannello), scrivi i due numeri e premi «Cerca». Li trovi nella visura catastale o nell’atto. Se il foglio ha allegati, scegli quello giusto fra i pulsanti.</li>
+        <li><strong>Sulla mappa:</strong> ingrandisci e tocca la zona colorata.</li>
+        <li><strong>Barra in basso e strumenti:</strong> il pulsante «Foglio e particella» apre la ricerca e la data di riferimento. La barra a destra sulla mappa ha vista iniziale, posizione, i livelli (ortofoto e legenda), il link da condividere, schermo intero, tema chiaro/scuro e questa finestra; la freccia in alto la allarga con le etichette. Sul telefono la barra a schede in fondo porta a mappa, scheda, ricerca, legenda e info; la «i» in basso a destra mostra i crediti della mappa</li>
+        <li><strong>Larghezza del pannello:</strong> su computer trascina il suo bordo sinistro, da 350 a 550 px; doppio clic per tornare a 450.</li>
+        <li><strong>Dove sei:</strong> premi «Controlla dove mi trovo» nella barra degli strumenti e consenti l’accesso alla posizione. Funziona bene dal telefono all’aperto. Con un errore oltre 200 metri l’app non indica nessuna particella.</li>
+      </ul>
+
+      <h3>Ortofoto e fogli</h3>
+      <p>Nella mappa di un comune, l’interruttore «Ortofoto» (in «Livelli») sostituisce le strade con l’ortofoto del 2022: la foto può precedere gli incendi più recenti. Aprendo un comune e ingrandendo compaiono confini e numeri dei soli fogli catastali con particelle percorse dal fuoco.</p>
+
+      <h3>Leggere i colori</h3>
+      <ul>
+        <li><strong>Pagina del comune:</strong> in cima al pannello il nome e la posizione in Sicilia, poi le statistiche e l’analisi dell’intero periodo.</li>
+        <li><strong>Bordo blu (vista della Sicilia):</strong> comune commissariato con il D.A. 107/S.3/2026; la voce in legenda li isola. Il comune scelto si apre nella stessa pagina; con la freccia circolare della barra in basso, o il tasto indietro, si ritorna.</li>
+        <li><strong>Rosso:</strong> può essere attivo il divieto di edificazione.</li>
+        <li><strong>Arancione:</strong> resta il vincolo sulla destinazione d’uso.</li>
+        <li><strong>Grigio:</strong> vincoli scaduti.</li>
+        <li><strong>Bruciate più volte:</strong> mostra solo le particelle percorse dal fuoco in anni diversi, con il colore del loro vincolo.</li>
+        <li><strong>Filtro:</strong> tocca una voce della legenda per vedere solo quella; toccala di nuovo, o «Mostra tutto», per tornare indietro. Il numero accanto è quante particelle ci sono alla data scelta.</li>
+        <li><strong>Linea tratteggiata:</strong> il perimetro di un incendio. Toccala per vedere data, località, ettari e numero SIF.</li>
+        <li><strong>Linea blu:</strong> i perimetri degli incendi della particella scelta. Con il pulsante «Mappa» ne isoli uno.</li>
+      </ul>
+
+      <h3>La scheda della particella</h3>
+      <p>Mostra la superficie, la parte percorsa dal fuoco e, per <strong>ogni incendio</strong>, la data e le scadenze dei divieti. Incendi diversi possono aver toccato parti diverse della stessa particella. Se la parte in comune è solo una striscia sul bordo, la scheda lo segnala come <em>contatto di bordo</em>.</p>
+
+      <h3>Data di riferimento</h3>
+      <p>Di solito è oggi. Cambiala per sapere com’era o come sarà la situazione in un altro giorno, per esempio alla data di un atto.</p>
+
+      <h3>Condividere</h3>
+      <p>«Copia il link alla particella» salva un indirizzo che riapre la stessa scheda.</p>
+
+      <h3>Se non trovi nulla</h3>
+      <ul>
+        <li>«Nessun incendio nei dati disponibili» <strong>non vuol dire terreno libero da vincoli</strong>: l’incendio può essere precedente al 2010 o non ancora pubblicato.</li>
+        <li>«Non risulta nella cartografia» vuol dire che quel numero non c’è nel catasto usato: controlla foglio e particella.</li>
+      </ul>
+
+      <h3>La tua posizione</h3>
+      <p>Resta nel tuo browser e non viene salvata. Per disegnare lo sfondo, il browser scarica da OpenStreetMap le immagini della zona inquadrata.</p>
+    </section>
+
+    <section role="tabpanel" id="p-fonti" aria-labelledby="t-fonti" hidden>
+      <h2>Fonte dati</h2>
+      <table class="leggibile">
+        <thead><tr><th>Dato</th><th>Fonte</th><th>Licenza</th></tr></thead>
+        <tbody>
+          <tr><td>Perimetri degli incendi, 2010–2025</td><td><a href="https://sif.regione.sicilia.it/" rel="noopener" target="_blank">SIF, Corpo Forestale della Regione Siciliana</a></td><td>Nessuna licenza aperta dichiarata</td></tr>
+          <tr><td>Particelle, fogli e confine comunale</td><td><a href="https://www.agenziaentrate.gov.it/portale/download-massivo-cartografia-catastale" rel="noopener" target="_blank">Cartografia catastale, © Agenzia delle Entrate</a></td><td><a href="https://creativecommons.org/licenses/by/4.0/deed.it" rel="noopener" target="_blank">CC BY 4.0</a></td></tr>
+          <tr><td>Ortofoto (foto aerea del 2022)</td><td>AGEA, servita dal <a href="https://map.sitr.regione.sicilia.it/gis/rest/services/ortofoto/ortofoto_2022_20cm_sicilia/ImageServer" rel="noopener" target="_blank">SITR della Regione Siciliana</a></td><td>Non dichiarata dal servizio</td></tr>
+          <tr><td>Sfondo stradale (chiaro e scuro)</td><td><a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">© OpenStreetMap</a>, stile <a href="https://openfreemap.org/" rel="noopener" target="_blank">OpenFreeMap</a></td><td>ODbL</td></tr>
+          <tr><td>Comuni commissariati</td><td><a href="https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive/n-107serv-3-10032026" rel="noopener" target="_blank">D.A. 107/S.3/2026, Regione Siciliana</a></td><td>Atto pubblico</td></tr>
+          <tr><td>Tabella «Il comune in sintesi»</td><td>Metodo e dati di Salvatore Fiandaca (OpenDataSicilia), <a href="https://github.com/pigreco/sicilia_brucia_2010_2022" rel="noopener" target="_blank">sicilia_brucia_2010_2022</a></td><td><a href="https://creativecommons.org/licenses/by/4.0/deed.it" rel="noopener" target="_blank">CC BY 4.0</a></td></tr>
+          <tr><td>Confini ISTAT 2026 per la tabella in sintesi</td><td><a href="https://www.istat.it/notizia/confini-delle-unita-amministrative-a-fini-statistici-al-1-gennaio-2018-2/" rel="noopener" target="_blank">ISTAT</a></td><td><a href="https://www.istat.it/note-legali/" rel="noopener" target="_blank">CC BY 4.0</a></td></tr>
+          <tr><td>Testo della legge</td><td><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-11-21;353~art10" rel="noopener" target="_blank">Normattiva, L. 353/2000, art. 10</a></td><td>Fa fede la Gazzetta Ufficiale</td></tr>
+        </tbody>
+      </table>
+      <p>La data dell’ultimo controllo degli incendi è scritta nel pannello. La cartografia catastale è aggiornata dalla fonte ogni sei mesi.</p>
+      <p>Le immagini dello sfondo arrivano direttamente dai server di OpenStreetMap o, se accendi l’ortofoto, del SITR: chi le fornisce può vedere quale zona stai guardando.</p>
+    </section>
+  </div>
+</dialog>
+
+<script src="js/vendor/maplibre-gl.js"></script>
+<script src="js/vendor/pmtiles.js"></script>
+<script type="module" src="js/info.js"></script>
+<script type="module" src="js/vetro.js"></script>
+<script type="module" src="js/schede.js"></script>
+<script type="module" src="js/larghezza.js"></script>
+<script type="module" src="js/barra.js"></script>
+<script type="module" src="js/avvio.js"></script>
+</body>
+</html>
