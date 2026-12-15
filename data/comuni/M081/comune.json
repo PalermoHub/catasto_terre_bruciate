@@ -1,0 +1,17 @@
+{
+  "codice": "M081",
+  "nome": "Vita",
+  "bbox": [
+    12.80817,
+    37.83909,
+    12.86189,
+    37.87883
+  ],
+  "particelle": 5477,
+  "bruciate": 263,
+  "certe": 263,
+  "ettari": 37.6,
+  "incendi": 8,
+  "tile": true,
+  "generato": "2026-12-15"
+}

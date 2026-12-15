@@ -1,0 +1,17 @@
+{
+  "codice": "M100",
+  "nome": "Vizzini",
+  "bbox": [
+    14.6904,
+    37.12123,
+    14.87149,
+    37.25254
+  ],
+  "particelle": 21407,
+  "bruciate": 2387,
+  "certe": 2387,
+  "ettari": 1720.5,
+  "incendi": 82,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "L950",
+  "nome": "Villafranca Tirrena",
+  "bbox": [
+    15.42612,
+    38.18773,
+    15.48219,
+    38.24897
+  ],
+  "particelle": 13481,
+  "bruciate": 4644,
+  "certe": 4644,
+  "ettari": 523.5,
+  "incendi": 18,
+  "tile": true,
+  "generato": "2026-12-15"
+}

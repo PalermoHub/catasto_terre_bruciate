@@ -1,0 +1,17 @@
+{
+  "codice": "L959",
+  "nome": "Villalba",
+  "bbox": [
+    13.8107,
+    37.60266,
+    13.90462,
+    37.67522
+  ],
+  "particelle": 7037,
+  "bruciate": 96,
+  "certe": 96,
+  "ettari": 59.1,
+  "incendi": 5,
+  "tile": true,
+  "generato": "2026-12-15"
+}

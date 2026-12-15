@@ -1,0 +1,17 @@
+{
+  "codice": "L951",
+  "nome": "Villafrati",
+  "bbox": [
+    13.45156,
+    37.89215,
+    13.53854,
+    37.96824
+  ],
+  "particelle": 11068,
+  "bruciate": 2032,
+  "certe": 2032,
+  "ettari": 420.1,
+  "incendi": 20,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "M011",
+  "nome": "Villarosa",
+  "bbox": [
+    14.13255,
+    37.53267,
+    14.23727,
+    37.64525
+  ],
+  "particelle": 11994,
+  "bruciate": 367,
+  "certe": 367,
+  "ettari": 214.2,
+  "incendi": 9,
+  "tile": true,
+  "generato": "2026-12-15"
+}

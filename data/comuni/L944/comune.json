@@ -1,0 +1,17 @@
+{
+  "codice": "L944",
+  "nome": "Villafranca Sicula",
+  "bbox": [
+    13.25882,
+    37.53223,
+    13.30527,
+    37.59329
+  ],
+  "particelle": 7245,
+  "bruciate": 338,
+  "certe": 338,
+  "ettari": 73.4,
+  "incendi": 34,
+  "tile": true,
+  "generato": "2026-12-15"
+}

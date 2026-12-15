@@ -1,0 +1,17 @@
+{
+  "codice": "L916",
+  "nome": "Villabate",
+  "bbox": [
+    13.42987,
+    38.0645,
+    13.45578,
+    38.09243
+  ],
+  "particelle": 8352,
+  "bruciate": 278,
+  "certe": 278,
+  "ettari": 56.7,
+  "incendi": 5,
+  "tile": true,
+  "generato": "2026-12-15"
+}

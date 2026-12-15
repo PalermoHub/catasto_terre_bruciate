@@ -1,0 +1,17 @@
+{
+  "codice": "M088",
+  "nome": "Vittoria",
+  "bbox": [
+    14.38781,
+    36.87374,
+    14.59742,
+    37.05341
+  ],
+  "particelle": 102373,
+  "bruciate": 1728,
+  "certe": 1728,
+  "ettari": 380.1,
+  "incendi": 80,
+  "tile": true,
+  "generato": "2026-12-15"
+}
