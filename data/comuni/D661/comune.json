@@ -1,0 +1,17 @@
+{
+  "codice": "D661",
+  "nome": "Fondachelli-Fantina",
+  "bbox": [
+    15.14097,
+    37.95587,
+    15.22073,
+    38.05429
+  ],
+  "particelle": 20796,
+  "bruciate": 1442,
+  "certe": 1442,
+  "ettari": 288.0,
+  "incendi": 13,
+  "tile": true,
+  "generato": "2026-12-15"
+}

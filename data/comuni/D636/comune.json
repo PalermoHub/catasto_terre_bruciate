@@ -1,0 +1,17 @@
+{
+  "codice": "D636",
+  "nome": "Floridia",
+  "bbox": [
+    15.04004,
+    37.06383,
+    15.1727,
+    37.0982
+  ],
+  "particelle": 13831,
+  "bruciate": 167,
+  "certe": 167,
+  "ettari": 80.4,
+  "incendi": 8,
+  "tile": true,
+  "generato": "2026-12-15"
+}

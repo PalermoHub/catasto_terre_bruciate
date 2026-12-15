@@ -1,0 +1,17 @@
+{
+  "codice": "D768",
+  "nome": "Francofonte",
+  "bbox": [
+    14.77277,
+    37.16859,
+    14.95169,
+    37.2746
+  ],
+  "particelle": 35480,
+  "bruciate": 1200,
+  "certe": 1200,
+  "ettari": 300.5,
+  "incendi": 30,
+  "tile": true,
+  "generato": "2026-12-15"
+}

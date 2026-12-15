@@ -1,0 +1,17 @@
+{
+  "codice": "D793",
+  "nome": "Frazzan\u00f2",
+  "bbox": [
+    14.72788,
+    38.04766,
+    14.76569,
+    38.08192
+  ],
+  "particelle": 4646,
+  "bruciate": 1191,
+  "certe": 1191,
+  "ettari": 243.7,
+  "incendi": 29,
+  "tile": true,
+  "generato": "2026-12-15"
+}

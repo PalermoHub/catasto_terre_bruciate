@@ -1,0 +1,17 @@
+{
+  "codice": "D844",
+  "nome": "Gaggi",
+  "bbox": [
+    15.20948,
+    37.84496,
+    15.23861,
+    37.88295
+  ],
+  "particelle": 4674,
+  "bruciate": 1199,
+  "certe": 1199,
+  "ettari": 285.6,
+  "incendi": 27,
+  "tile": true,
+  "generato": "2026-12-15"
+}

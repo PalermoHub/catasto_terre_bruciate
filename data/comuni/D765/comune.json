@@ -1,0 +1,17 @@
+{
+  "codice": "D765",
+  "nome": "Francavilla di Sicilia",
+  "bbox": [
+    15.04208,
+    37.88952,
+    15.18744,
+    37.98003
+  ],
+  "particelle": 15474,
+  "bruciate": 2287,
+  "certe": 2287,
+  "ettari": 1050.7,
+  "incendi": 78,
+  "tile": true,
+  "generato": "2026-12-15"
+}

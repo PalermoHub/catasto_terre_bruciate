@@ -1,0 +1,17 @@
+{
+  "codice": "D635",
+  "nome": "Floresta",
+  "bbox": [
+    14.87027,
+    37.93491,
+    14.95735,
+    37.99539
+  ],
+  "particelle": 5061,
+  "bruciate": 61,
+  "certe": 61,
+  "ettari": 18.9,
+  "incendi": 5,
+  "tile": true,
+  "generato": "2026-12-15"
+}

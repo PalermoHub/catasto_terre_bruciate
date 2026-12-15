@@ -1,0 +1,17 @@
+{
+  "codice": "D825",
+  "nome": "Furnari",
+  "bbox": [
+    15.08745,
+    38.07675,
+    15.13659,
+    38.13055
+  ],
+  "particelle": 10773,
+  "bruciate": 252,
+  "certe": 252,
+  "ettari": 45.0,
+  "incendi": 8,
+  "tile": true,
+  "generato": "2026-12-15"
+}

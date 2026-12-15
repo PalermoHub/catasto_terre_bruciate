@@ -1,0 +1,17 @@
+{
+  "codice": "D733",
+  "nome": "Forza d\u2019Agr\u00f2",
+  "bbox": [
+    15.28059,
+    37.9054,
+    15.34613,
+    37.94916
+  ],
+  "particelle": 6409,
+  "bruciate": 679,
+  "certe": 679,
+  "ettari": 125.5,
+  "incendi": 26,
+  "tile": true,
+  "generato": "2026-12-15"
+}

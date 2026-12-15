@@ -1,0 +1,17 @@
+{
+  "codice": "D824",
+  "nome": "Furci Siculo",
+  "bbox": [
+    15.26812,
+    37.95696,
+    15.38683,
+    38.03292
+  ],
+  "particelle": 13600,
+  "bruciate": 1693,
+  "certe": 1693,
+  "ettari": 148.1,
+  "incendi": 17,
+  "tile": true,
+  "generato": "2026-12-15"
+}
