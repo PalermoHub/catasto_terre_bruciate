@@ -1,0 +1,17 @@
+{
+  "codice": "I754",
+  "nome": "Siracusa",
+  "bbox": [
+    15.08296,
+    36.94771,
+    15.33671,
+    37.12021
+  ],
+  "particelle": 66671,
+  "bruciate": 1348,
+  "certe": 1348,
+  "ettari": 763.4,
+  "incendi": 85,
+  "tile": true,
+  "generato": "2026-12-15"
+}

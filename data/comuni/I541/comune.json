@@ -1,0 +1,17 @@
+{
+  "codice": "I541",
+  "nome": "Sclafani Bagni",
+  "bbox": [
+    13.70745,
+    37.68419,
+    13.88675,
+    37.87279
+  ],
+  "particelle": 10675,
+  "bruciate": 2533,
+  "certe": 2533,
+  "ettari": 3508.1,
+  "incendi": 44,
+  "tile": true,
+  "generato": "2026-12-15"
+}

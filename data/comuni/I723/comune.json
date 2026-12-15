@@ -1,0 +1,17 @@
+{
+  "codice": "I723",
+  "nome": "Siculiana",
+  "bbox": [
+    13.30859,
+    37.32365,
+    13.44354,
+    37.39179
+  ],
+  "particelle": 10540,
+  "bruciate": 1991,
+  "certe": 1991,
+  "ettari": 1275.3,
+  "incendi": 107,
+  "tile": true,
+  "generato": "2026-12-15"
+}

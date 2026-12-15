@@ -1,0 +1,17 @@
+{
+  "codice": "I548",
+  "nome": "Scordia",
+  "bbox": [
+    14.81436,
+    37.27962,
+    14.89216,
+    37.32523
+  ],
+  "particelle": 20721,
+  "bruciate": 0,
+  "certe": 0,
+  "ettari": 0.0,
+  "incendi": 0,
+  "tile": false,
+  "generato": "2026-12-15"
+}

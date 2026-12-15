@@ -1,0 +1,17 @@
+{
+  "codice": "I644",
+  "nome": "Serradifalco",
+  "bbox": [
+    13.82159,
+    37.4034,
+    13.97573,
+    37.49853
+  ],
+  "particelle": 14202,
+  "bruciate": 143,
+  "certe": 143,
+  "ettari": 79.6,
+  "incendi": 5,
+  "tile": true,
+  "generato": "2026-12-15"
+}

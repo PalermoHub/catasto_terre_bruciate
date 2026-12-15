@@ -1,0 +1,17 @@
+{
+  "codice": "I785",
+  "nome": "Solarino",
+  "bbox": [
+    15.0704,
+    37.08923,
+    15.14863,
+    37.11648
+  ],
+  "particelle": 8390,
+  "bruciate": 162,
+  "certe": 162,
+  "ettari": 44.3,
+  "incendi": 7,
+  "tile": true,
+  "generato": "2026-12-15"
+}

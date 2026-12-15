@@ -1,0 +1,17 @@
+{
+  "codice": "I747",
+  "nome": "Sinagra",
+  "bbox": [
+    14.80075,
+    38.05826,
+    14.89413,
+    38.10797
+  ],
+  "particelle": 15633,
+  "bruciate": 2145,
+  "certe": 2145,
+  "ettari": 363.0,
+  "incendi": 24,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "I538",
+  "nome": "Scillato",
+  "bbox": [
+    13.86373,
+    37.83293,
+    13.97355,
+    37.88945
+  ],
+  "particelle": 4445,
+  "bruciate": 784,
+  "certe": 784,
+  "ettari": 1203.4,
+  "incendi": 19,
+  "tile": true,
+  "generato": "2026-12-15"
+}
