@@ -1,0 +1,17 @@
+{
+  "codice": "B385",
+  "nome": "Calatafimi Segesta",
+  "bbox": [
+    12.78429,
+    37.82094,
+    12.9587,
+    37.98649
+  ],
+  "particelle": 43364,
+  "bruciate": 5218,
+  "certe": 5218,
+  "ettari": 1924.3,
+  "incendi": 144,
+  "tile": true,
+  "generato": "2026-12-15"
+}

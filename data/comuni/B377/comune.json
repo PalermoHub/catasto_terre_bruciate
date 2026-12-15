@@ -1,0 +1,17 @@
+{
+  "codice": "B377",
+  "nome": "Calamonaci",
+  "bbox": [
+    13.26404,
+    37.47624,
+    13.37593,
+    37.56324
+  ],
+  "particelle": 7444,
+  "bruciate": 1170,
+  "certe": 1170,
+  "ettari": 627.3,
+  "incendi": 79,
+  "tile": true,
+  "generato": "2026-12-15"
+}

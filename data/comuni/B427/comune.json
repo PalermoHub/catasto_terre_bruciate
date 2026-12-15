@@ -1,0 +1,17 @@
+{
+  "codice": "B427",
+  "nome": "Caltabellotta",
+  "bbox": [
+    13.09728,
+    37.48451,
+    13.2686,
+    37.65196
+  ],
+  "particelle": 31361,
+  "bruciate": 4795,
+  "certe": 4795,
+  "ettari": 1955.6,
+  "incendi": 117,
+  "tile": true,
+  "generato": "2026-12-15"
+}

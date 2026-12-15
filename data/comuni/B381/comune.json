@@ -1,0 +1,17 @@
+{
+  "codice": "B381",
+  "nome": "Calascibetta",
+  "bbox": [
+    14.15837,
+    37.57778,
+    14.32434,
+    37.69122
+  ],
+  "particelle": 19859,
+  "bruciate": 1943,
+  "certe": 1943,
+  "ettari": 941.1,
+  "incendi": 30,
+  "tile": true,
+  "generato": "2026-12-15"
+}

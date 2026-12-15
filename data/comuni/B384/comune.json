@@ -1,0 +1,17 @@
+{
+  "codice": "B384",
+  "nome": "Calatabiano",
+  "bbox": [
+    15.16601,
+    37.78805,
+    15.25804,
+    37.84783
+  ],
+  "particelle": 11303,
+  "bruciate": 1299,
+  "certe": 1299,
+  "ettari": 325.8,
+  "incendi": 57,
+  "tile": true,
+  "generato": "2026-12-15"
+}
