@@ -37,7 +37,7 @@ export function schedaAtlante({ comuni, primoAnno, ultimoAnno }, codice, elenco2
     return riga;
   }));
   const fonte = nodo('p', 'Misure sui perimetri degli incendi, non sulle particelle: differiscono dalle altre cifre della pagina. ' +
-    'Metodo dell’atlante di S. Fiandaca (OpenDataSicilia), ', 'fonti');
-  fonte.append(Object.assign(nodo('a', 'CC BY 4.0'), { href: FONTE, target: '_blank', rel: 'noopener' }), '.');
+    'Metodo dell’atlante di Totò Fiandaca (OpenDataSicilia), repository ', 'fonti');
+  fonte.append(Object.assign(nodo('a', 'sicilia_brucia_2010_2022'), { href: FONTE, target: '_blank', rel: 'noopener' }), ', CC BY 4.0.');
   return [nodo('h3', `Il comune in sintesi, ${primoAnno}–${ultimoAnno}`), tabella, fonte];
 }
