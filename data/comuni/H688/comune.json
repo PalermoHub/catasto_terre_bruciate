@@ -1,0 +1,17 @@
+{
+  "codice": "H688",
+  "nome": "Salaparuta",
+  "bbox": [
+    12.9294,
+    37.7275,
+    13.02826,
+    37.79821
+  ],
+  "particelle": 13740,
+  "bruciate": 1512,
+  "certe": 1512,
+  "ettari": 547.2,
+  "incendi": 35,
+  "tile": true,
+  "generato": "2026-12-15"
+}

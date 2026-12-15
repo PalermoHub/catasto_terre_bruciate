@@ -1,0 +1,17 @@
+{
+  "codice": "H428",
+  "nome": "Roccapalumba",
+  "bbox": [
+    13.61024,
+    37.76482,
+    13.67997,
+    37.8386
+  ],
+  "particelle": 10042,
+  "bruciate": 2037,
+  "certe": 2037,
+  "ettari": 664.8,
+  "incendi": 26,
+  "tile": true,
+  "generato": "2026-12-15"
+}

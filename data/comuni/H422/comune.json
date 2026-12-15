@@ -1,0 +1,17 @@
+{
+  "codice": "H422",
+  "nome": "Roccamena",
+  "bbox": [
+    13.11954,
+    37.77967,
+    13.20928,
+    37.86333
+  ],
+  "particelle": 6713,
+  "bruciate": 158,
+  "certe": 158,
+  "ettari": 145.2,
+  "incendi": 13,
+  "tile": true,
+  "generato": "2026-12-15"
+}

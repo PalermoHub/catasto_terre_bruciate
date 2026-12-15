@@ -1,0 +1,17 @@
+{
+  "codice": "H418",
+  "nome": "Roccalumera",
+  "bbox": [
+    15.34351,
+    37.96416,
+    15.40487,
+    38.015
+  ],
+  "particelle": 9204,
+  "bruciate": 795,
+  "certe": 795,
+  "ettari": 79.7,
+  "incendi": 27,
+  "tile": true,
+  "generato": "2026-12-15"
+}

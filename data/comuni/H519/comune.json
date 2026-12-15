@@ -1,0 +1,17 @@
+{
+  "codice": "H519",
+  "nome": "Rometta",
+  "bbox": [
+    15.3885,
+    38.1144,
+    15.46008,
+    38.24084
+  ],
+  "particelle": 25485,
+  "bruciate": 2343,
+  "certe": 2343,
+  "ettari": 279.3,
+  "incendi": 24,
+  "tile": true,
+  "generato": "2026-12-15"
+}

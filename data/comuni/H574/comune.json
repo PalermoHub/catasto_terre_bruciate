@@ -1,0 +1,17 @@
+{
+  "codice": "H574",
+  "nome": "Rosolini",
+  "bbox": [
+    14.83632,
+    36.79835,
+    14.97787,
+    36.97594
+  ],
+  "particelle": 20340,
+  "bruciate": 281,
+  "certe": 281,
+  "ettari": 298.4,
+  "incendi": 11,
+  "tile": true,
+  "generato": "2026-12-15"
+}

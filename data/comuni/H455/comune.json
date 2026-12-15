@@ -1,0 +1,17 @@
+{
+  "codice": "H455",
+  "nome": "Roccella Valdemone",
+  "bbox": [
+    14.95345,
+    37.89623,
+    15.03848,
+    37.9858
+  ],
+  "particelle": 7344,
+  "bruciate": 2527,
+  "certe": 2527,
+  "ettari": 1318.2,
+  "incendi": 70,
+  "tile": true,
+  "generato": "2026-12-15"
+}

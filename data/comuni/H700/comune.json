@@ -1,0 +1,17 @@
+{
+  "codice": "H700",
+  "nome": "Salemi",
+  "bbox": [
+    12.66602,
+    37.74337,
+    12.8813,
+    37.90074
+  ],
+  "particelle": 52126,
+  "bruciate": 4202,
+  "certe": 4202,
+  "ettari": 2265.0,
+  "incendi": 122,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "H479",
+  "nome": "Rod\u00ec Milici",
+  "bbox": [
+    15.13734,
+    38.0039,
+    15.23107,
+    38.12592
+  ],
+  "particelle": 16202,
+  "bruciate": 1968,
+  "certe": 1968,
+  "ettari": 252.9,
+  "incendi": 46,
+  "tile": true,
+  "generato": "2026-12-15"
+}
