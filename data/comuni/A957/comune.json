@@ -1,0 +1,17 @@
+{
+  "codice": "A957",
+  "nome": "Bompensiere",
+  "bbox": [
+    13.75929,
+    37.43384,
+    13.81281,
+    37.4989
+  ],
+  "particelle": 4363,
+  "bruciate": 187,
+  "certe": 187,
+  "ettari": 45.3,
+  "incendi": 4,
+  "tile": true,
+  "generato": "2026-12-15"
+}

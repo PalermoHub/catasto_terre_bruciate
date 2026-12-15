@@ -1,0 +1,17 @@
+{
+  "codice": "A958",
+  "nome": "Bompietro",
+  "bbox": [
+    14.06432,
+    37.62786,
+    14.18246,
+    37.76176
+  ],
+  "particelle": 15378,
+  "bruciate": 2320,
+  "certe": 2320,
+  "ettari": 496.8,
+  "incendi": 14,
+  "tile": true,
+  "generato": "2026-12-15"
+}

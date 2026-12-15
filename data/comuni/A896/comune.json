@@ -1,0 +1,17 @@
+{
+  "codice": "A896",
+  "nome": "Bivona",
+  "bbox": [
+    13.33221,
+    37.48206,
+    13.46543,
+    37.66129
+  ],
+  "particelle": 16472,
+  "bruciate": 2446,
+  "certe": 2446,
+  "ettari": 1980.7,
+  "incendi": 135,
+  "tile": true,
+  "generato": "2026-12-15"
+}

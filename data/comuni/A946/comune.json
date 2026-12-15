@@ -1,0 +1,17 @@
+{
+  "codice": "A946",
+  "nome": "Bolognetta",
+  "bbox": [
+    13.43516,
+    37.94815,
+    13.52512,
+    38.01365
+  ],
+  "particelle": 13285,
+  "bruciate": 2535,
+  "certe": 2535,
+  "ettari": 457.0,
+  "incendi": 32,
+  "tile": true,
+  "generato": "2026-12-15"
+}

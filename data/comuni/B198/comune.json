@@ -1,0 +1,17 @@
+{
+  "codice": "B198",
+  "nome": "Brolo",
+  "bbox": [
+    14.8084,
+    38.12617,
+    14.85871,
+    38.16523
+  ],
+  "particelle": 7698,
+  "bruciate": 65,
+  "certe": 65,
+  "ettari": 36.8,
+  "incendi": 11,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "A991",
+  "nome": "Borgetto",
+  "bbox": [
+    13.12057,
+    38.00815,
+    13.19981,
+    38.076
+  ],
+  "particelle": 15604,
+  "bruciate": 4222,
+  "certe": 4222,
+  "ettari": 1562.2,
+  "incendi": 102,
+  "tile": true,
+  "generato": "2026-12-15"
+}

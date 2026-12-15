@@ -1,0 +1,17 @@
+{
+  "codice": "B202",
+  "nome": "Bronte",
+  "bbox": [
+    14.71402,
+    37.71066,
+    14.99403,
+    37.95348
+  ],
+  "particelle": 42227,
+  "bruciate": 2799,
+  "certe": 2799,
+  "ettari": 2171.9,
+  "incendi": 152,
+  "tile": true,
+  "generato": "2026-12-15"
+}
