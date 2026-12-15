@@ -1,0 +1,17 @@
+{
+  "codice": "E536",
+  "nome": "Leonforte",
+  "bbox": [
+    14.30862,
+    37.56535,
+    14.41474,
+    37.70789
+  ],
+  "particelle": 24460,
+  "bruciate": 655,
+  "certe": 655,
+  "ettari": 434.3,
+  "incendi": 15,
+  "tile": true,
+  "generato": "2026-12-15"
+}

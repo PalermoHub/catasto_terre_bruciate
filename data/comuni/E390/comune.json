@@ -1,0 +1,17 @@
+{
+  "codice": "E390",
+  "nome": "Joppolo Giancaxio",
+  "bbox": [
+    13.54198,
+    37.34018,
+    13.59159,
+    37.42596
+  ],
+  "particelle": 4975,
+  "bruciate": 223,
+  "certe": 223,
+  "ettari": 187.4,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "E523",
+  "nome": "Leni",
+  "bbox": [
+    14.79582,
+    38.53847,
+    14.84915,
+    38.56893
+  ],
+  "particelle": 8312,
+  "bruciate": 27,
+  "certe": 27,
+  "ettari": 1.4,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "E571",
+  "nome": "Librizzi",
+  "bbox": [
+    14.92051,
+    38.06242,
+    15.01108,
+    38.1071
+  ],
+  "particelle": 12419,
+  "bruciate": 665,
+  "certe": 665,
+  "ettari": 92.8,
+  "incendi": 23,
+  "tile": true,
+  "generato": "2026-12-15"
+}

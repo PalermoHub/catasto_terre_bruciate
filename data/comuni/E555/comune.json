@@ -1,0 +1,17 @@
+{
+  "codice": "E555",
+  "nome": "Letoianni",
+  "bbox": [
+    15.2805,
+    37.87544,
+    15.33591,
+    37.90955
+  ],
+  "particelle": 5294,
+  "bruciate": 472,
+  "certe": 472,
+  "ettari": 68.3,
+  "incendi": 10,
+  "tile": true,
+  "generato": "2026-12-15"
+}

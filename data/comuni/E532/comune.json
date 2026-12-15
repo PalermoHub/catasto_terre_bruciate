@@ -1,0 +1,17 @@
+{
+  "codice": "E532",
+  "nome": "Lentini",
+  "bbox": [
+    14.77835,
+    37.24794,
+    15.03318,
+    37.39688
+  ],
+  "particelle": 48032,
+  "bruciate": 399,
+  "certe": 399,
+  "ettari": 90.9,
+  "incendi": 10,
+  "tile": true,
+  "generato": "2026-12-15"
+}

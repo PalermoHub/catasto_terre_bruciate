@@ -1,0 +1,17 @@
+{
+  "codice": "E431",
+  "nome": "Lampedusa e Linosa",
+  "bbox": [
+    12.32019,
+    35.49294,
+    12.88392,
+    35.87595
+  ],
+  "particelle": 9889,
+  "bruciate": 1,
+  "certe": 1,
+  "ettari": 0.1,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}

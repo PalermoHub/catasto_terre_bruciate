@@ -1,0 +1,17 @@
+{
+  "codice": "E459",
+  "nome": "Lascari",
+  "bbox": [
+    13.91313,
+    37.97917,
+    13.9632,
+    38.02158
+  ],
+  "particelle": 8893,
+  "bruciate": 1226,
+  "certe": 1226,
+  "ettari": 339.5,
+  "incendi": 16,
+  "tile": true,
+  "generato": "2026-12-15"
+}

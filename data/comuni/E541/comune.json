@@ -1,0 +1,17 @@
+{
+  "codice": "E541",
+  "nome": "Lercara Friddi",
+  "bbox": [
+    13.54108,
+    37.7054,
+    13.66837,
+    37.78376
+  ],
+  "particelle": 12637,
+  "bruciate": 1280,
+  "certe": 1280,
+  "ettari": 772.4,
+  "incendi": 13,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "E374",
+  "nome": "Itala",
+  "bbox": [
+    15.40298,
+    38.02595,
+    15.45668,
+    38.0748
+  ],
+  "particelle": 8022,
+  "bruciate": 2657,
+  "certe": 2657,
+  "ettari": 328.6,
+  "incendi": 8,
+  "tile": true,
+  "generato": "2026-12-15"
+}
