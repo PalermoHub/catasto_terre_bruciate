@@ -1,0 +1,17 @@
+{
+  "codice": "L331",
+  "nome": "Trapani",
+  "bbox": [
+    12.48782,
+    37.83683,
+    12.80082,
+    38.03415
+  ],
+  "particelle": 38438,
+  "bruciate": 391,
+  "certe": 391,
+  "ettari": 868.8,
+  "incendi": 19,
+  "tile": true,
+  "generato": "2026-12-15"
+}

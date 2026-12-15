@@ -1,0 +1,17 @@
+{
+  "codice": "L271",
+  "nome": "Torregrotta",
+  "bbox": [
+    15.34031,
+    38.18359,
+    15.36667,
+    38.21798
+  ],
+  "particelle": 5510,
+  "bruciate": 28,
+  "certe": 28,
+  "ettari": 4.5,
+  "incendi": 4,
+  "tile": true,
+  "generato": "2026-12-15"
+}

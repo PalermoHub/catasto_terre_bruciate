@@ -1,0 +1,17 @@
+{
+  "codice": "L355",
+  "nome": "Trecastagni",
+  "bbox": [
+    15.04155,
+    37.59592,
+    15.09249,
+    37.69816
+  ],
+  "particelle": 12244,
+  "bruciate": 448,
+  "certe": 448,
+  "ettari": 76.4,
+  "incendi": 22,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "L431",
+  "nome": "Tripi",
+  "bbox": [
+    15.0449,
+    37.96859,
+    15.12629,
+    38.10613
+  ],
+  "particelle": 14148,
+  "bruciate": 735,
+  "certe": 735,
+  "ettari": 263.6,
+  "incendi": 33,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "L308",
+  "nome": "Tortorici",
+  "bbox": [
+    14.78332,
+    37.92629,
+    14.88079,
+    38.05866
+  ],
+  "particelle": 36746,
+  "bruciate": 2290,
+  "certe": 2290,
+  "ettari": 403.8,
+  "incendi": 135,
+  "tile": true,
+  "generato": "2026-12-15"
+}

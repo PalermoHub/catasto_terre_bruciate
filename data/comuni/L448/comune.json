@@ -1,0 +1,17 @@
+{
+  "codice": "L448",
+  "nome": "Troina",
+  "bbox": [
+    14.5301,
+    37.67244,
+    14.74464,
+    37.83696
+  ],
+  "particelle": 18579,
+  "bruciate": 1555,
+  "certe": 1555,
+  "ettari": 1740.3,
+  "incendi": 36,
+  "tile": true,
+  "generato": "2026-12-15"
+}

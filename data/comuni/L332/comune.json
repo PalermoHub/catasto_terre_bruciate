@@ -1,0 +1,17 @@
+{
+  "codice": "L332",
+  "nome": "Trappeto",
+  "bbox": [
+    13.02535,
+    38.05921,
+    13.08527,
+    38.0853
+  ],
+  "particelle": 5866,
+  "bruciate": 129,
+  "certe": 129,
+  "ettari": 9.3,
+  "incendi": 3,
+  "tile": true,
+  "generato": "2026-12-15"
+}

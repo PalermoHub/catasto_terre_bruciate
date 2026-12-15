@@ -1,0 +1,17 @@
+{
+  "codice": "L282",
+  "nome": "Torretta",
+  "bbox": [
+    13.20495,
+    38.10011,
+    13.27612,
+    38.19976
+  ],
+  "particelle": 9795,
+  "bruciate": 737,
+  "certe": 737,
+  "ettari": 583.5,
+  "incendi": 64,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "L369",
+  "nome": "Tremestieri Etneo",
+  "bbox": [
+    15.05538,
+    37.53451,
+    15.1026,
+    37.59912
+  ],
+  "particelle": 7272,
+  "bruciate": 232,
+  "certe": 232,
+  "ettari": 33.6,
+  "incendi": 8,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "L317",
+  "nome": "Trabia",
+  "bbox": [
+    13.5829,
+    37.95576,
+    13.66442,
+    38.02055
+  ],
+  "particelle": 16987,
+  "bruciate": 535,
+  "certe": 535,
+  "ettari": 196.8,
+  "incendi": 27,
+  "tile": true,
+  "generato": "2026-12-15"
+}
