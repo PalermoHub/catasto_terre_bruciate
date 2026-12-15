@@ -1,0 +1,17 @@
+{
+  "codice": "M281",
+  "nome": "Petrosino",
+  "bbox": [
+    12.46662,
+    37.66579,
+    12.60347,
+    37.74306
+  ],
+  "particelle": 28548,
+  "bruciate": 0,
+  "certe": 0,
+  "ettari": 0.0,
+  "incendi": 0,
+  "tile": false,
+  "generato": "2026-12-15"
+}

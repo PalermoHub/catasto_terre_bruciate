@@ -1,0 +1,17 @@
+{
+  "codice": "M211",
+  "nome": "Acquedolci",
+  "bbox": [
+    14.55314,
+    38.02688,
+    14.61682,
+    38.06886
+  ],
+  "particelle": 9268,
+  "bruciate": 278,
+  "certe": 278,
+  "ettari": 63.6,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}

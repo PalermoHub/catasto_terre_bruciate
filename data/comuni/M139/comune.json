@@ -1,0 +1,17 @@
+{
+  "codice": "M139",
+  "nome": "Zafferana Etnea",
+  "bbox": [
+    14.99407,
+    37.6489,
+    15.13043,
+    37.75984
+  ],
+  "particelle": 17935,
+  "bruciate": 658,
+  "certe": 658,
+  "ettari": 151.5,
+  "incendi": 54,
+  "tile": true,
+  "generato": "2026-12-15"
+}

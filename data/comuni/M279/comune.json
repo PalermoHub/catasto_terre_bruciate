@@ -1,0 +1,17 @@
+{
+  "codice": "M279",
+  "nome": "Priolo Gargallo",
+  "bbox": [
+    15.11584,
+    37.10326,
+    15.24471,
+    37.17818
+  ],
+  "particelle": 11893,
+  "bruciate": 386,
+  "certe": 386,
+  "ettari": 431.8,
+  "incendi": 19,
+  "tile": true,
+  "generato": "2026-12-15"
+}

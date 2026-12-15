@@ -1,0 +1,17 @@
+{
+  "codice": "M283",
+  "nome": "Maniace",
+  "bbox": [
+    14.73654,
+    37.8411,
+    14.85128,
+    37.90318
+  ],
+  "particelle": 7833,
+  "bruciate": 195,
+  "certe": 195,
+  "ettari": 136.0,
+  "incendi": 31,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "M268",
+  "nome": "Blufi",
+  "bbox": [
+    14.04315,
+    37.6901,
+    14.19485,
+    37.7676
+  ],
+  "particelle": 8017,
+  "bruciate": 1890,
+  "certe": 1890,
+  "ettari": 352.5,
+  "incendi": 14,
+  "tile": true,
+  "generato": "2026-12-15"
+}

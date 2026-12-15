@@ -1,0 +1,17 @@
+{
+  "codice": "M257",
+  "nome": "Portopalo di Capo Passero",
+  "bbox": [
+    15.06603,
+    36.6443,
+    15.15413,
+    36.69162
+  ],
+  "particelle": 7327,
+  "bruciate": 96,
+  "certe": 96,
+  "ettari": 24.9,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}

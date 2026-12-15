@@ -1,0 +1,17 @@
+{
+  "codice": "M286",
+  "nome": "Torrenova",
+  "bbox": [
+    14.65611,
+    38.06704,
+    14.71443,
+    38.12626
+  ],
+  "particelle": 7982,
+  "bruciate": 157,
+  "certe": 157,
+  "ettari": 47.0,
+  "incendi": 11,
+  "tile": true,
+  "generato": "2026-12-15"
+}

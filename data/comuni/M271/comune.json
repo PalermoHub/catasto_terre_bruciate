@@ -1,0 +1,17 @@
+{
+  "codice": "M271",
+  "nome": "Mazzarrone",
+  "bbox": [
+    14.52463,
+    37.05127,
+    14.61085,
+    37.12176
+  ],
+  "particelle": 12939,
+  "bruciate": 2,
+  "certe": 2,
+  "ettari": 0.8,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}

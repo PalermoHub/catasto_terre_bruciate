@@ -1,0 +1,17 @@
+{
+  "codice": "M287",
+  "nome": "Ragalna",
+  "bbox": [
+    14.90558,
+    37.60244,
+    14.9954,
+    37.73281
+  ],
+  "particelle": 14058,
+  "bruciate": 2298,
+  "certe": 2298,
+  "ettari": 690.3,
+  "incendi": 152,
+  "tile": true,
+  "generato": "2026-12-15"
+}
