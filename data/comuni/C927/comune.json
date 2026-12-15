@@ -1,0 +1,17 @@
+{
+  "codice": "C927",
+  "nome": "Comiso",
+  "bbox": [
+    14.52923,
+    36.90229,
+    14.64973,
+    37.0406
+  ],
+  "particelle": 36195,
+  "bruciate": 1368,
+  "certe": 1368,
+  "ettari": 538.8,
+  "incendi": 54,
+  "tile": true,
+  "generato": "2026-12-15"
+}

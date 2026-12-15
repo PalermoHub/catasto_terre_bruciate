@@ -1,0 +1,17 @@
+{
+  "codice": "C956",
+  "nome": "Condr\u00f2",
+  "bbox": [
+    15.31661,
+    38.14367,
+    15.34738,
+    38.19896
+  ],
+  "particelle": 4795,
+  "bruciate": 2929,
+  "certe": 2929,
+  "ettari": 351.8,
+  "incendi": 8,
+  "tile": true,
+  "generato": "2026-12-15"
+}

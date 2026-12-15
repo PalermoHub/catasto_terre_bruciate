@@ -1,0 +1,17 @@
+{
+  "codice": "D009",
+  "nome": "Corleone",
+  "bbox": [
+    13.17797,
+    37.70933,
+    13.46246,
+    37.88441
+  ],
+  "particelle": 44616,
+  "bruciate": 1574,
+  "certe": 1574,
+  "ettari": 3053.1,
+  "incendi": 33,
+  "tile": true,
+  "generato": "2026-12-15"
+}

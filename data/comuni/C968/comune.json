@@ -1,0 +1,17 @@
+{
+  "codice": "C968",
+  "nome": "Contessa Entellina",
+  "bbox": [
+    13.01241,
+    37.68696,
+    13.23736,
+    37.79471
+  ],
+  "particelle": 15130,
+  "bruciate": 2657,
+  "certe": 2657,
+  "ettari": 2575.1,
+  "incendi": 59,
+  "tile": true,
+  "generato": "2026-12-15"
+}

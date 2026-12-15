@@ -1,0 +1,17 @@
+{
+  "codice": "C871",
+  "nome": "Collesano",
+  "bbox": [
+    13.82676,
+    37.87382,
+    13.97628,
+    37.99184
+  ],
+  "particelle": 17499,
+  "bruciate": 2262,
+  "certe": 2262,
+  "ettari": 2277.6,
+  "incendi": 91,
+  "tile": true,
+  "generato": "2026-12-15"
+}

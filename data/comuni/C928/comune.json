@@ -1,0 +1,17 @@
+{
+  "codice": "C928",
+  "nome": "Comitini",
+  "bbox": [
+    13.62396,
+    37.3666,
+    13.69336,
+    37.45457
+  ],
+  "particelle": 5463,
+  "bruciate": 293,
+  "certe": 293,
+  "ettari": 218.3,
+  "incendi": 26,
+  "tile": true,
+  "generato": "2026-12-15"
+}

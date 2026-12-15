@@ -1,0 +1,17 @@
+{
+  "codice": "C708",
+  "nome": "Cinisi",
+  "bbox": [
+    13.07679,
+    38.11379,
+    13.14994,
+    38.19182
+  ],
+  "particelle": 22919,
+  "bruciate": 1637,
+  "certe": 1637,
+  "ettari": 369.9,
+  "incendi": 28,
+  "tile": true,
+  "generato": "2026-12-15"
+}
