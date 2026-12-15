@@ -1,0 +1,17 @@
+{
+  "codice": "I028",
+  "nome": "San Mauro Castelverde",
+  "bbox": [
+    14.13912,
+    37.84676,
+    14.29282,
+    38.02052
+  ],
+  "particelle": 22500,
+  "bruciate": 5303,
+  "certe": 5303,
+  "ettari": 4164.5,
+  "incendi": 55,
+  "tile": true,
+  "generato": "2026-12-15"
+}

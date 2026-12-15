@@ -1,0 +1,17 @@
+{
+  "codice": "I169",
+  "nome": "Santa Caterina Villarmosa",
+  "bbox": [
+    14.01199,
+    37.53066,
+    14.16443,
+    37.63655
+  ],
+  "particelle": 18876,
+  "bruciate": 1096,
+  "certe": 1096,
+  "ettari": 265.5,
+  "incendi": 7,
+  "tile": true,
+  "generato": "2026-12-15"
+}

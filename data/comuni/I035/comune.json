@@ -1,0 +1,17 @@
+{
+  "codice": "I035",
+  "nome": "San Michele di Ganzaria",
+  "bbox": [
+    14.38132,
+    37.25093,
+    14.47616,
+    37.29947
+  ],
+  "particelle": 10309,
+  "bruciate": 838,
+  "certe": 838,
+  "ettari": 456.9,
+  "incendi": 39,
+  "tile": true,
+  "generato": "2026-12-15"
+}

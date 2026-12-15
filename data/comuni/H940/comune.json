@@ -1,0 +1,17 @@
+{
+  "codice": "H940",
+  "nome": "San Gregorio di Catania",
+  "bbox": [
+    15.0968,
+    37.53962,
+    15.12289,
+    37.57583
+  ],
+  "particelle": 5031,
+  "bruciate": 278,
+  "certe": 278,
+  "ettari": 77.8,
+  "incendi": 5,
+  "tile": true,
+  "generato": "2026-12-15"
+}

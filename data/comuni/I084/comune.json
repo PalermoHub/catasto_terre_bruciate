@@ -1,0 +1,17 @@
+{
+  "codice": "I084",
+  "nome": "San Pier Niceto",
+  "bbox": [
+    15.31809,
+    38.08074,
+    15.40582,
+    38.21472
+  ],
+  "particelle": 19456,
+  "bruciate": 3940,
+  "certe": 3940,
+  "ettari": 246.1,
+  "incendi": 10,
+  "tile": true,
+  "generato": "2026-12-15"
+}

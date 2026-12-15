@@ -1,0 +1,17 @@
+{
+  "codice": "I098",
+  "nome": "San Pietro Clarenza",
+  "bbox": [
+    15.00963,
+    37.54944,
+    15.0393,
+    37.58441
+  ],
+  "particelle": 5536,
+  "bruciate": 6,
+  "certe": 6,
+  "ettari": 0.4,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}

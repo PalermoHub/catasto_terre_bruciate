@@ -1,0 +1,17 @@
+{
+  "codice": "I147",
+  "nome": "San Salvatore di Fitalia",
+  "bbox": [
+    14.75728,
+    38.03913,
+    14.81323,
+    38.09176
+  ],
+  "particelle": 10765,
+  "bruciate": 766,
+  "certe": 766,
+  "ettari": 143.3,
+  "incendi": 15,
+  "tile": true,
+  "generato": "2026-12-15"
+}

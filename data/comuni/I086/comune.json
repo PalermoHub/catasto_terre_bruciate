@@ -1,0 +1,17 @@
+{
+  "codice": "I086",
+  "nome": "San Piero Patti",
+  "bbox": [
+    14.92087,
+    37.98609,
+    15.0111,
+    38.07397
+  ],
+  "particelle": 22486,
+  "bruciate": 1469,
+  "certe": 1469,
+  "ettari": 463.3,
+  "incendi": 28,
+  "tile": true,
+  "generato": "2026-12-15"
+}

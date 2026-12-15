@@ -1,0 +1,17 @@
+{
+  "codice": "H982",
+  "nome": "San Marco d\u2019Alunzio",
+  "bbox": [
+    14.67712,
+    38.02753,
+    14.74409,
+    38.09431
+  ],
+  "particelle": 11102,
+  "bruciate": 1096,
+  "certe": 1096,
+  "ettari": 523.9,
+  "incendi": 61,
+  "tile": true,
+  "generato": "2026-12-15"
+}
