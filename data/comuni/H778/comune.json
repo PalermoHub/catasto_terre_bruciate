@@ -1,0 +1,17 @@
+{
+  "codice": "H778",
+  "nome": "San Biagio Platani",
+  "bbox": [
+    13.4799,
+    37.47853,
+    13.6053,
+    37.55586
+  ],
+  "particelle": 14044,
+  "bruciate": 1902,
+  "certe": 1902,
+  "ettari": 697.6,
+  "incendi": 48,
+  "tile": true,
+  "generato": "2026-12-15"
+}

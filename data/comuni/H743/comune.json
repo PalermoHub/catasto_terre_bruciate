@@ -1,0 +1,17 @@
+{
+  "codice": "H743",
+  "nome": "Sambuca di Sicilia",
+  "bbox": [
+    13.00249,
+    37.61144,
+    13.21527,
+    37.70143
+  ],
+  "particelle": 20450,
+  "bruciate": 2518,
+  "certe": 2518,
+  "ettari": 1851.7,
+  "incendi": 121,
+  "tile": true,
+  "generato": "2026-12-15"
+}

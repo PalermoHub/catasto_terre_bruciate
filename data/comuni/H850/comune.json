@@ -1,0 +1,17 @@
+{
+  "codice": "H850",
+  "nome": "San Fratello",
+  "bbox": [
+    14.55826,
+    37.90282,
+    14.67493,
+    38.04779
+  ],
+  "particelle": 13860,
+  "bruciate": 38,
+  "certe": 38,
+  "ettari": 22.1,
+  "incendi": 2,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "H914",
+  "nome": "San Giovanni Gemini",
+  "bbox": [
+    13.60307,
+    37.59013,
+    13.69183,
+    37.64791
+  ],
+  "particelle": 12175,
+  "bruciate": 1233,
+  "certe": 1233,
+  "ettari": 344.5,
+  "incendi": 39,
+  "tile": true,
+  "generato": "2026-12-15"
+}

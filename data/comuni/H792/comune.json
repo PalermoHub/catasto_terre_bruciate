@@ -1,0 +1,17 @@
+{
+  "codice": "H792",
+  "nome": "San Cataldo",
+  "bbox": [
+    13.86376,
+    37.46212,
+    14.01007,
+    37.56384
+  ],
+  "particelle": 22825,
+  "bruciate": 649,
+  "certe": 649,
+  "ettari": 210.4,
+  "incendi": 32,
+  "tile": true,
+  "generato": "2026-12-15"
+}

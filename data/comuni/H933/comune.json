@@ -1,0 +1,17 @@
+{
+  "codice": "H933",
+  "nome": "San Giuseppe Iato",
+  "bbox": [
+    13.11688,
+    37.92627,
+    13.23989,
+    38.01054
+  ],
+  "particelle": 14097,
+  "bruciate": 199,
+  "certe": 199,
+  "ettari": 268.2,
+  "incendi": 30,
+  "tile": true,
+  "generato": "2026-12-15"
+}

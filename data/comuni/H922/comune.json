@@ -1,0 +1,17 @@
+{
+  "codice": "H922",
+  "nome": "San Giovanni La Punta",
+  "bbox": [
+    15.07562,
+    37.54432,
+    15.11579,
+    37.6009
+  ],
+  "particelle": 12639,
+  "bruciate": 21,
+  "certe": 21,
+  "ettari": 1.6,
+  "incendi": 2,
+  "tile": true,
+  "generato": "2026-12-15"
+}

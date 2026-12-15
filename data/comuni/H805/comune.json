@@ -1,0 +1,17 @@
+{
+  "codice": "H805",
+  "nome": "San Cono",
+  "bbox": [
+    14.35175,
+    37.2774,
+    14.38437,
+    37.30574
+  ],
+  "particelle": 4530,
+  "bruciate": 134,
+  "certe": 134,
+  "ettari": 17.1,
+  "incendi": 9,
+  "tile": true,
+  "generato": "2026-12-15"
+}

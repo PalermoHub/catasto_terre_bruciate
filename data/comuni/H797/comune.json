@@ -1,0 +1,17 @@
+{
+  "codice": "H797",
+  "nome": "San Cipirello",
+  "bbox": [
+    13.14474,
+    37.90196,
+    13.2104,
+    37.97087
+  ],
+  "particelle": 9050,
+  "bruciate": 299,
+  "certe": 299,
+  "ettari": 256.8,
+  "incendi": 10,
+  "tile": true,
+  "generato": "2026-12-15"
+}

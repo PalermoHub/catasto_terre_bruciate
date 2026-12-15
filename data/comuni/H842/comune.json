@@ -1,0 +1,17 @@
+{
+  "codice": "H842",
+  "nome": "San Filippo del Mela",
+  "bbox": [
+    15.25326,
+    38.15926,
+    15.2941,
+    38.20769
+  ],
+  "particelle": 8299,
+  "bruciate": 18,
+  "certe": 18,
+  "ettari": 5.1,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}
