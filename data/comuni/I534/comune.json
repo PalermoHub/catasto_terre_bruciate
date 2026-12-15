@@ -1,0 +1,17 @@
+{
+  "codice": "I534",
+  "nome": "Sciara",
+  "bbox": [
+    13.72333,
+    37.88774,
+    13.80908,
+    37.96211
+  ],
+  "particelle": 8006,
+  "bruciate": 386,
+  "certe": 386,
+  "ettari": 436.7,
+  "incendi": 44,
+  "tile": true,
+  "generato": "2026-12-15"
+}

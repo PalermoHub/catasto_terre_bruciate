@@ -1,0 +1,17 @@
+{
+  "codice": "I535",
+  "nome": "Scicli",
+  "bbox": [
+    14.59424,
+    36.71001,
+    14.77383,
+    36.83965
+  ],
+  "particelle": 48432,
+  "bruciate": 214,
+  "certe": 214,
+  "ettari": 101.2,
+  "incendi": 10,
+  "tile": true,
+  "generato": "2026-12-15"
+}

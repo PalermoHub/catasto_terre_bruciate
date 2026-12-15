@@ -1,0 +1,17 @@
+{
+  "codice": "I492",
+  "nome": "Scaletta Zanclea",
+  "bbox": [
+    15.43802,
+    38.03916,
+    15.47758,
+    38.06534
+  ],
+  "particelle": 5998,
+  "bruciate": 2460,
+  "certe": 2460,
+  "ettari": 244.7,
+  "incendi": 13,
+  "tile": true,
+  "generato": "2026-12-15"
+}

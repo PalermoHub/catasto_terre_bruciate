@@ -1,0 +1,17 @@
+{
+  "codice": "I407",
+  "nome": "San Vito Lo Capo",
+  "bbox": [
+    12.7107,
+    38.05749,
+    12.81132,
+    38.18969
+  ],
+  "particelle": 16964,
+  "bruciate": 7015,
+  "certe": 7015,
+  "ettari": 4208.9,
+  "incendi": 44,
+  "tile": true,
+  "generato": "2026-12-15"
+}

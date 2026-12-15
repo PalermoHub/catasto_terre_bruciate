@@ -1,0 +1,17 @@
+{
+  "codice": "I477",
+  "nome": "Savoca",
+  "bbox": [
+    15.31307,
+    37.93346,
+    15.35589,
+    37.97587
+  ],
+  "particelle": 8897,
+  "bruciate": 2385,
+  "certe": 2385,
+  "ettari": 305.9,
+  "incendi": 34,
+  "tile": true,
+  "generato": "2026-12-15"
+}

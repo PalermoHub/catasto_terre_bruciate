@@ -1,0 +1,17 @@
+{
+  "codice": "I420",
+  "nome": "Saponara",
+  "bbox": [
+    15.42099,
+    38.143,
+    15.47792,
+    38.24126
+  ],
+  "particelle": 15645,
+  "bruciate": 444,
+  "certe": 444,
+  "ettari": 99.0,
+  "incendi": 11,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "I533",
+  "nome": "Sciacca",
+  "bbox": [
+    12.99063,
+    37.46408,
+    13.22456,
+    37.63459
+  ],
+  "particelle": 54092,
+  "bruciate": 1344,
+  "certe": 1344,
+  "ettari": 955.1,
+  "incendi": 94,
+  "tile": true,
+  "generato": "2026-12-15"
+}
