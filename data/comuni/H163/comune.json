@@ -1,0 +1,17 @@
+{
+  "codice": "H163",
+  "nome": "Ragusa",
+  "bbox": [
+    14.43896,
+    36.77227,
+    14.87669,
+    37.04328
+  ],
+  "particelle": 79633,
+  "bruciate": 1876,
+  "certe": 1876,
+  "ettari": 2581.3,
+  "incendi": 88,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "H154",
+  "nome": "Raddusa",
+  "bbox": [
+    14.48751,
+    37.45273,
+    14.56241,
+    37.52438
+  ],
+  "particelle": 3872,
+  "bruciate": 1,
+  "certe": 1,
+  "ettari": 4.9,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}

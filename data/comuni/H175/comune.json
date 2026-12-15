@@ -1,0 +1,17 @@
+{
+  "codice": "H175",
+  "nome": "Randazzo",
+  "bbox": [
+    14.70592,
+    37.68083,
+    15.02401,
+    37.96111
+  ],
+  "particelle": 26615,
+  "bruciate": 4877,
+  "certe": 4877,
+  "ettari": 4323.1,
+  "incendi": 332,
+  "tile": true,
+  "generato": "2026-12-15"
+}

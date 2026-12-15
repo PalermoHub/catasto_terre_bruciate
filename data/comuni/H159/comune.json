@@ -1,0 +1,17 @@
+{
+  "codice": "H159",
+  "nome": "Raffadali",
+  "bbox": [
+    13.49228,
+    37.36265,
+    13.5609,
+    37.44134
+  ],
+  "particelle": 20991,
+  "bruciate": 26,
+  "certe": 26,
+  "ettari": 8.5,
+  "incendi": 6,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "H148",
+  "nome": "Racalmuto",
+  "bbox": [
+    13.68723,
+    37.35034,
+    13.82655,
+    37.44062
+  ],
+  "particelle": 25960,
+  "bruciate": 645,
+  "certe": 645,
+  "ettari": 275.4,
+  "incendi": 26,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "H151",
+  "nome": "Raccuia",
+  "bbox": [
+    14.88149,
+    37.98082,
+    14.96188,
+    38.07233
+  ],
+  "particelle": 12314,
+  "bruciate": 1277,
+  "certe": 1277,
+  "ettari": 332.0,
+  "incendi": 12,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "H168",
+  "nome": "Ramacca",
+  "bbox": [
+    14.5325,
+    37.35581,
+    14.8879,
+    37.54938
+  ],
+  "particelle": 29472,
+  "bruciate": 3,
+  "certe": 3,
+  "ettari": 2.5,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}
