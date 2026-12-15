@@ -1,0 +1,17 @@
+{
+  "codice": "F214",
+  "nome": "Milo",
+  "bbox": [
+    15.04567,
+    37.70498,
+    15.14538,
+    37.7668
+  ],
+  "particelle": 7388,
+  "bruciate": 486,
+  "certe": 486,
+  "ettari": 79.7,
+  "incendi": 15,
+  "tile": true,
+  "generato": "2026-12-15"
+}

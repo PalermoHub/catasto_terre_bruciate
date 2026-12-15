@@ -1,0 +1,17 @@
+{
+  "codice": "F246",
+  "nome": "Misilmeri",
+  "bbox": [
+    13.37439,
+    37.95364,
+    13.49034,
+    38.08652
+  ],
+  "particelle": 45172,
+  "bruciate": 3362,
+  "certe": 3362,
+  "ettari": 1799.1,
+  "incendi": 128,
+  "tile": true,
+  "generato": "2026-12-15"
+}

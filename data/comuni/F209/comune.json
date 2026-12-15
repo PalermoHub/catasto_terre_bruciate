@@ -1,0 +1,17 @@
+{
+  "codice": "F209",
+  "nome": "Militello in Val di Catania",
+  "bbox": [
+    14.73484,
+    37.2283,
+    14.8595,
+    37.32629
+  ],
+  "particelle": 22771,
+  "bruciate": 833,
+  "certe": 833,
+  "ettari": 205.8,
+  "incendi": 19,
+  "tile": true,
+  "generato": "2026-12-15"
+}

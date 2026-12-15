@@ -1,0 +1,17 @@
+{
+  "codice": "F210",
+  "nome": "Militello Rosmarino",
+  "bbox": [
+    14.62443,
+    37.93364,
+    14.68559,
+    38.07396
+  ],
+  "particelle": 7292,
+  "bruciate": 1202,
+  "certe": 1202,
+  "ettari": 253.4,
+  "incendi": 14,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "F184",
+  "nome": "Mezzojuso",
+  "bbox": [
+    13.42777,
+    37.82315,
+    13.53689,
+    37.90806
+  ],
+  "particelle": 12706,
+  "bruciate": 1192,
+  "certe": 1192,
+  "ettari": 492.3,
+  "incendi": 31,
+  "tile": true,
+  "generato": "2026-12-15"
+}

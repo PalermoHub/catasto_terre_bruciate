@@ -1,0 +1,17 @@
+{
+  "codice": "F217",
+  "nome": "Mineo",
+  "bbox": [
+    14.48909,
+    37.21584,
+    14.75729,
+    37.38594
+  ],
+  "particelle": 36296,
+  "bruciate": 737,
+  "certe": 737,
+  "ettari": 430.8,
+  "incendi": 35,
+  "tile": true,
+  "generato": "2026-12-15"
+}

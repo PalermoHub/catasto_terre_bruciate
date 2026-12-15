@@ -1,0 +1,17 @@
+{
+  "codice": "F206",
+  "nome": "Milazzo",
+  "bbox": [
+    15.2093,
+    38.16847,
+    15.27306,
+    38.27171
+  ],
+  "particelle": 21906,
+  "bruciate": 0,
+  "certe": 0,
+  "ettari": 0.0,
+  "incendi": 0,
+  "tile": false,
+  "generato": "2026-12-15"
+}

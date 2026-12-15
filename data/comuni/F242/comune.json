@@ -1,0 +1,17 @@
+{
+  "codice": "F242",
+  "nome": "Mirto",
+  "bbox": [
+    14.72069,
+    38.07067,
+    14.77286,
+    38.10875
+  ],
+  "particelle": 5276,
+  "bruciate": 310,
+  "certe": 310,
+  "ettari": 42.1,
+  "incendi": 15,
+  "tile": true,
+  "generato": "2026-12-15"
+}

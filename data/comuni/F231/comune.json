@@ -1,0 +1,17 @@
+{
+  "codice": "F231",
+  "nome": "Mirabella Imbaccari",
+  "bbox": [
+    14.42157,
+    37.29485,
+    14.50227,
+    37.34836
+  ],
+  "particelle": 6847,
+  "bruciate": 23,
+  "certe": 23,
+  "ettari": 24.4,
+  "incendi": 13,
+  "tile": true,
+  "generato": "2026-12-15"
+}
