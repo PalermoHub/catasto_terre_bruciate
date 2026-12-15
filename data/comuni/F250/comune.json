@@ -1,0 +1,17 @@
+{
+  "codice": "F250",
+  "nome": "Misterbianco",
+  "bbox": [
+    14.96568,
+    37.45272,
+    15.05643,
+    37.55066
+  ],
+  "particelle": 22557,
+  "bruciate": 0,
+  "certe": 0,
+  "ettari": 0.0,
+  "incendi": 0,
+  "tile": false,
+  "generato": "2026-12-15"
+}

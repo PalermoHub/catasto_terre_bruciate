@@ -1,0 +1,17 @@
+{
+  "codice": "F377",
+  "nome": "Monreale",
+  "bbox": [
+    12.92862,
+    37.7776,
+    13.42432,
+    38.10854
+  ],
+  "particelle": 94404,
+  "bruciate": 13616,
+  "certe": 13616,
+  "ettari": 8659.7,
+  "incendi": 485,
+  "tile": true,
+  "generato": "2026-12-15"
+}

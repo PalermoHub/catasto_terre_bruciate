@@ -1,0 +1,17 @@
+{
+  "codice": "F251",
+  "nome": "Mistretta",
+  "bbox": [
+    14.29285,
+    37.8365,
+    14.45822,
+    37.96811
+  ],
+  "particelle": 19056,
+  "bruciate": 2403,
+  "certe": 2403,
+  "ettari": 1725.0,
+  "incendi": 44,
+  "tile": true,
+  "generato": "2026-12-15"
+}

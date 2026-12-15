@@ -1,0 +1,17 @@
+{
+  "codice": "F299",
+  "nome": "Porto Empedocle",
+  "bbox": [
+    13.46149,
+    37.27627,
+    13.55113,
+    37.3428
+  ],
+  "particelle": 11694,
+  "bruciate": 438,
+  "certe": 438,
+  "ettari": 131.4,
+  "incendi": 8,
+  "tile": true,
+  "generato": "2026-12-15"
+}

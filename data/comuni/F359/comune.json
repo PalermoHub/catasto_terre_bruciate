@@ -1,0 +1,17 @@
+{
+  "codice": "F359",
+  "nome": "Monforte San Giorgio",
+  "bbox": [
+    15.32791,
+    38.07589,
+    15.44341,
+    38.21593
+  ],
+  "particelle": 15677,
+  "bruciate": 851,
+  "certe": 851,
+  "ettari": 84.9,
+  "incendi": 8,
+  "tile": true,
+  "generato": "2026-12-15"
+}

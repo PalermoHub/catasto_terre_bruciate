@@ -1,0 +1,17 @@
+{
+  "codice": "F258",
+  "nome": "Modica",
+  "bbox": [
+    14.71248,
+    36.70368,
+    14.93827,
+    37.03854
+  ],
+  "particelle": 84929,
+  "bruciate": 176,
+  "certe": 176,
+  "ettari": 132.5,
+  "incendi": 12,
+  "tile": true,
+  "generato": "2026-12-15"
+}

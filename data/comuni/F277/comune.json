@@ -1,0 +1,17 @@
+{
+  "codice": "F277",
+  "nome": "Moio Alcantara",
+  "bbox": [
+    15.02385,
+    37.89369,
+    15.06053,
+    37.92693
+  ],
+  "particelle": 5036,
+  "bruciate": 992,
+  "certe": 992,
+  "ettari": 420.5,
+  "incendi": 20,
+  "tile": true,
+  "generato": "2026-12-15"
+}

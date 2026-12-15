@@ -1,0 +1,17 @@
+{
+  "codice": "F368",
+  "nome": "Mongiuffi Melia",
+  "bbox": [
+    15.22185,
+    37.87944,
+    15.28943,
+    37.93604
+  ],
+  "particelle": 13169,
+  "bruciate": 5570,
+  "certe": 5570,
+  "ettari": 1265.7,
+  "incendi": 81,
+  "tile": true,
+  "generato": "2026-12-15"
+}
