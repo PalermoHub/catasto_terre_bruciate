@@ -1,16 +1,14 @@
-# Ogni giorno: controlla le fonti, rigenera solo i comuni cambiati, ripubblica il sito.
-# In git va solo data/stato.json; i dati costruiti restano nella cache di Actions
-# (se la cache si perde si rigenera tutto).
-name: Aggiorna e pubblica
+# Pubblica il sito su GitHub Pages a ogni push su main (o a mano da «Run workflow»).
+# Non scarica né elabora nulla: i dati costruiti stanno in data/ e li prepariamo in locale
+# (l'aggiornamento delle fonti è annuale; la regione blocca comunque le richieste dai server GitHub).
+name: Pubblica il sito
 on:
-  schedule:
-    - cron: "17 3 * * *"
   push:
     branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -19,108 +17,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  aggiorna:
+  pubblica:
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 20
     environment:
       name: github-pages
       url: ${{ steps.pubblica.outputs.page_url }}
-    env:
-      TIPPECANOE: "2.53.0"
     steps:
       - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.13"
-
-      - uses: actions/cache@v6
-        id: tippecanoe
-        with:
-          path: ~/tippecanoe
-          key: tippecanoe-${{ env.TIPPECANOE }}-ubuntu-24.04
-
-      - name: Strumenti
-        run: |
-          sudo apt-get update -q
-          sudo apt-get install -yq gdal-bin libsqlite3-dev zlib1g-dev
-          pip install -q duckdb==1.5.2
-          if [ ! -x ~/tippecanoe/tippecanoe ]; then
-            git clone -q --depth 1 --branch "$TIPPECANOE" https://github.com/felt/tippecanoe ~/tippecanoe
-            make -C ~/tippecanoe -j"$(nproc)"
-          fi
-          echo "$HOME/tippecanoe" >> "$GITHUB_PATH"
-
-      - name: Catasto già scaricato
-        uses: actions/cache/restore@v6
-        with:
-          path: dati/grezzi/ade
-          key: catasto-${{ hashFiles('data/stato.json') }}
-          restore-keys: catasto-
-
-      - name: Dati già costruiti
-        uses: actions/cache/restore@v6
-        with:
-          path: |
-            data/comuni
-            data/comuni.json
-            data/comuni.geojson
-          key: dati-${{ github.run_id }}
-          restore-keys: dati-
-
-      - name: Perimetri degli incendi
-        run: python3 scripts/scarica_perimetri.py
-
-      - name: Catasto
-        run: |
-          prima=$(sha256sum dati/grezzi/ade/SICILIA.zip 2>/dev/null || true)
-          scripts/scarica_catasto.sh
-          [ "$prima" = "$(sha256sum dati/grezzi/ade/SICILIA.zip)" ] || echo "CATASTO_NUOVO=1" >> "$GITHUB_ENV"
-
-      - name: Salva il catasto
-        if: env.CATASTO_NUOVO == '1'
-        uses: actions/cache/save@v6
-        with:
-          path: dati/grezzi/ade
-          key: catasto-${{ github.run_id }}
-
-      - name: Elaborazione dei comuni cambiati
-        id: elabora
-        run: |
-          esito=0
-          python3 scripts/elabora_sicilia.py --processi "$(nproc)" || esito=$?
-          echo "esito=$esito" >> "$GITHUB_OUTPUT"
-          # 2 = qualche comune fallito ma nessuno senza dati: si pubblica e poi si segnala
-          [ "$esito" = 0 ] || [ "$esito" = 2 ]
-
-      - name: Confini ISTAT già scaricati
-        uses: actions/cache@v6
-        with:
-          path: dati/grezzi/istat
-          key: istat-${{ hashFiles('scripts/scarica_confini.sh') }}
-
-      - name: Tabella per comune e incendi per anno
-        run: |
-          scripts/scarica_confini.sh
-          python3 scripts/atlante.py
-
-      - name: Cifre della vista regionale
-        run: node scripts/riassunto_sicilia.mjs
-
-      - name: Test delle regole
-        run: node --test tests/*.test.mjs
-
-      - name: Salva i dati costruiti
-        uses: actions/cache/save@v6
-        with:
-          path: |
-            data/comuni
-            data/comuni.json
-            data/comuni.geojson
-          key: dati-${{ github.run_id }}
-
       - name: Composizione del sito
         run: |
+          test -f data/comuni.geojson && test -f data/atlante.json && test -d data/comuni \
+            || { echo "::error::Mancano i dati costruiti in data/: vanno generati in locale e committati."; exit 1; }
           mkdir -p _sito/img
           cp -r index.html css js data _sito/
           cp img/favicon.ico img/social-card.png img/opendatasicilia.png _sito/img/
@@ -135,16 +44,3 @@ jobs:
 
       - id: pubblica
         uses: actions/deploy-pages@v5
-
-      - name: Registra il controllo
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/stato.json
-          git diff --cached --quiet || { git commit -qm "Aggiorna lo stato del controllo delle fonti" && git pull -q --rebase && git push -q; }
-
-      - name: Segnala i comuni falliti
-        if: steps.elabora.outputs.esito == '2'
-        run: |
-          echo "::error::Alcuni comuni non sono stati rigenerati: vedere il passo di elaborazione."
-          exit 1

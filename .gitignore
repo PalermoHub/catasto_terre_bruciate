@@ -1,4 +1,4 @@
-# Lista bianca: si pubblica solo ciò che serve al sito e al suo aggiornamento.
+# Lista bianca: si pubblica solo ciò che serve al sito (data/ inclusa: i dati si costruiscono in locale).
 /*
 !/.gitignore
 !/README.md
@@ -15,9 +15,6 @@
 /img/guida/11-*
 /img/guida/21-*
 !/data/
-/data/*
-!/data/stato.json
-!/data/commissariati.json
 !/scripts/
 /scripts/*
 !/scripts/scarica_perimetri.py
