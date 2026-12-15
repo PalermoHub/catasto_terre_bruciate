@@ -6,16 +6,16 @@
 <title>Catasto delle terre bruciate · Sicilia</title>
 <meta name="description" content="Questo terreno in Sicilia è stato percorso dal fuoco? E quali vincoli possono essere attivi?">
 <meta name="keywords" content="catasto incendi, terre bruciate, Sicilia, particelle catastali, aree percorse dal fuoco, vincoli, legge 353/2000, divieto di edificazione, incendi boschivi, catasto incendi, comuni commissariati, open data, OpenDataSicilia, PalermoHub, SIF, Corpo Forestale">
-<meta name="author" content="OpenDataSicilia">
+<meta name="author" content="Giovan Battista Vitrano per OpenDataSicilia.it">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#7a2e12">
-<link rel="canonical" href="https://palermohub.github.io/catasto_terre_bruciate/">
+<link rel="canonical" href="https://palermohub.opendatasicilia.it/terre_percorse_fuoco.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Catasto delle terre bruciate · OpenDataSicilia">
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Catasto delle terre bruciate · Sicilia">
 <meta property="og:description" content="Questo terreno in Sicilia è stato percorso dal fuoco? Particelle catastali, ettari bruciati 2010–2025 e vincoli della L. 353/2000 per tutti i 391 comuni.">
-<meta property="og:url" content="https://palermohub.github.io/catasto_terre_bruciate/">
+<meta property="og:url" content="https://palermohub.opendatasicilia.it/terre_percorse_fuoco.html">
 <meta property="og:image" content="https://palermohub.github.io/catasto_terre_bruciate/img/social-card.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -136,6 +136,17 @@
   <button type="button" data-az="info"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>Info</span></button>
 </nav>
 
+<dialog id="galleria" aria-label="Immagini della guida">
+  <figure>
+    <img alt="">
+    <figcaption></figcaption>
+  </figure>
+  <button type="button" class="g-chiudi" aria-label="Chiudi">×</button>
+  <button type="button" class="g-prec" aria-label="Immagine precedente">‹</button>
+  <button type="button" class="g-succ" aria-label="Immagine successiva">›</button>
+  <p class="g-conta" aria-live="polite"></p>
+</dialog>
+
 <dialog id="info" aria-label="Informazioni">
   <div class="testata">
     <div role="tablist" aria-label="Informazioni">
@@ -143,6 +154,7 @@
       <button type="button" role="tab" id="t-legge" aria-controls="p-legge">La legge</button>
       <button type="button" role="tab" id="t-guida" aria-controls="p-guida">Guida</button>
       <button type="button" role="tab" id="t-fonti" aria-controls="p-fonti">Fonte dati</button>
+      <button type="button" role="tab" id="t-credits" aria-controls="p-credits">Credits</button>
     </div>
     <button type="button" class="chiudi" aria-label="Chiudi">✕</button>
   </div>
@@ -255,8 +267,18 @@
         <li><strong>Dove sei:</strong> premi «Controlla dove mi trovo» nella barra degli strumenti e consenti l’accesso alla posizione. Funziona bene dal telefono all’aperto. Con un errore oltre 200 metri l’app non indica nessuna particella.</li>
       </ul>
 
+      <h3>Schede sotto il cursore e live zoom</h3>
+      <p>In fondo alla legenda due interruttori, accesi all’inizio, con la scelta ricordata nel browser:</p>
+      <ul>
+        <li><strong>Tooltip in mappa:</strong> con il mouse, la scheda breve compare passando sopra un comune, una particella o il perimetro di un incendio (fino a tre incendi sovrapposti). Sul telefono e sul tablet non c’è il passaggio del cursore: si tocca. Spento, restano solo i clic.</li>
+        <li><strong>Live zoom:</strong> a ogni filtro della legenda la mappa si stringe su ciò che resta (comuni in Sicilia, perimetri nel comune). Spento, la mappa resta dove l’hai messa.</li>
+      </ul>
+      <p>Un clic dentro il perimetro di un incendio ne apre i dettagli, anche se sotto non c’è nessuna particella. La mappa tiene sempre il nord in alto: rotazione e inclinazione sono disattivate.</p>
+      <figure class="foto-guida"><a href="img/guida/03-fumetto-incendio.png" data-galleria data-didascalia="Con il mouse sul perimetro di un incendio compare la scheda breve (fino a tre incendi); un clic apre i dettagli."><img src="img/guida/03-fumetto-incendio.png" alt="Scheda breve di un incendio sotto il cursore" loading="lazy" width="640" height="400"></a><figcaption>Con il mouse sul perimetro di un incendio compare la scheda breve (fino a tre incendi); un clic apre i dettagli. <span>Tocca per ingrandire.</span></figcaption></figure>
+
       <h3>Ortofoto e fogli</h3>
       <p>Nella mappa di un comune, l’interruttore «Ortofoto» (in «Livelli») sostituisce le strade con l’ortofoto del 2022: la foto può precedere gli incendi più recenti. Aprendo un comune e ingrandendo compaiono confini e numeri dei soli fogli catastali con particelle percorse dal fuoco.</p>
+      <figure class="foto-guida"><a href="img/guida/02-comune.png" data-galleria data-didascalia="Pagina di un comune: statistiche nel pannello, particelle colorate per vincolo e perimetri tratteggiati degli incendi."><img src="img/guida/02-comune.png" alt="Pagina di un comune con particelle e perimetri" loading="lazy" width="640" height="400"></a><figcaption>Pagina di un comune: statistiche nel pannello, particelle colorate per vincolo e perimetri tratteggiati degli incendi. <span>Tocca per ingrandire.</span></figcaption></figure>
 
       <h3>Leggere i colori</h3>
       <ul>
@@ -267,12 +289,51 @@
         <li><strong>Grigio:</strong> vincoli scaduti.</li>
         <li><strong>Bruciate più volte:</strong> mostra solo le particelle percorse dal fuoco in anni diversi, con il colore del loro vincolo.</li>
         <li><strong>Filtro:</strong> tocca una voce della legenda per vedere solo quella; toccala di nuovo, o «Mostra tutto», per tornare indietro. Il numero accanto è quante particelle ci sono alla data scelta.</li>
+        <li><strong>Filtro dai grafici:</strong> nelle statistiche del comune, «Quando finiscono i vincoli» e «Bruciate più volte» sono filtri: tocca una barra per isolare in mappa quelle particelle (si somma alla legenda), toccala di nuovo o usa «Mostra tutto» per tornare indietro.</li>
         <li><strong>Linea tratteggiata:</strong> il perimetro di un incendio. Toccala per vedere data, località, ettari e numero SIF.</li>
         <li><strong>Linea blu:</strong> i perimetri degli incendi della particella scelta. Con il pulsante «Mappa» ne isoli uno.</li>
       </ul>
+      <figure class="foto-guida"><a href="img/guida/01-sicilia.png" data-galleria data-didascalia="Vista della Sicilia: i comuni sono colorati per quota di particelle percorse dal fuoco; in legenda filtri e interruttori."><img src="img/guida/01-sicilia.png" alt="Mappa della Sicilia con legenda e interruttori" loading="lazy" width="640" height="400"></a><figcaption>Vista della Sicilia: i comuni sono colorati per quota di particelle percorse dal fuoco; in legenda filtri e interruttori. <span>Tocca per ingrandire.</span></figcaption></figure>
+
+      <h3>Leggere i grafici</h3>
+      <p>Le statistiche stanno nel pannello a destra (sul telefono nel foglio «Scheda»). In Sicilia o in una provincia sommano i comuni mostrati; aprendo un comune riguardano solo quel comune. Ogni grafico ha sotto la «Tabella dei valori», con gli stessi numeri in forma leggibile da tastiera e da lettori di schermo. Le barre mostrano il valore al passaggio del mouse, al tocco o con la tastiera.</p>
+
+      <h4>Quando finiscono i vincoli</h4>
+      <p>Due grafici a barre, uno per il divieto di edificazione (10 anni) e uno per la destinazione d’uso non modificabile (15 anni). Ogni barra è un anno e dice quanti ettari escono dal vincolo in quell’anno, contando dalla data dell’incendio <em>più recente</em> di ogni particella. Una barra alta segnala un anno in cui molti terreni tornano liberi, per esempio dopo una stagione di incendi grandi. Valgono solo se il terreno era bosco o pascolo.</p>
+      <figure class="foto-guida grafico"><a href="img/guida/10-grafico-vincolo-edificazione.png" data-galleria data-didascalia="Divieto di edificazione: ettari che escono dal vincolo anno per anno. Qui il picco è nel 2033."><img src="img/guida/10-grafico-vincolo-edificazione.png" alt="Barre degli ettari che escono dal divieto di edificazione, per anno" loading="lazy" width="402" height="151"></a><figcaption>Divieto di edificazione: ettari che escono dal vincolo anno per anno. Qui il picco è nel 2033. <span>Tocca per ingrandire.</span></figcaption></figure>
+
+      <h4>Bruciate più volte</h4>
+      <p>Gli ettari divisi per numero di anni diversi in cui la stessa particella è stata percorsa dal fuoco: 1, 2, 3, oppure 4 e più. Più il terreno brucia spesso, più è probabile che si tratti di zone a rischio ricorrente. Attenzione: «più volte» non vuol dire nello stesso punto della particella.</p>
+      <figure class="foto-guida grafico"><a href="img/guida/12-grafico-ripetute.png" data-galleria data-didascalia="Ettari per numero di anni diversi di incendio: la prima barra è il terreno bruciato una sola volta."><img src="img/guida/12-grafico-ripetute.png" alt="Barre degli ettari per numero di anni di incendio" loading="lazy" width="402" height="151"></a><figcaption>Ettari per numero di anni diversi di incendio: la prima barra è il terreno bruciato una sola volta. <span>Tocca per ingrandire.</span></figcaption></figure>
+
+      <h4>Ettari per anno</h4>
+      <p>Gli ettari di particelle percorsi dal fuoco in ciascun anno dal 2010. Il suggerimento sulla barra dice anche quanti incendi (perimetri SIF) ci sono stati. Una particella bruciata in anni diversi conta in ciascuno: la somma delle barre supera quindi il totale in alto, dove ogni particella conta una volta sola.</p>
+      <figure class="foto-guida grafico"><a href="img/guida/14-grafico-anni.png" data-galleria data-didascalia="Ettari bruciati per anno in Sicilia: il 2021 è l’anno peggiore."><img src="img/guida/14-grafico-anni.png" alt="Barre degli ettari bruciati per anno" loading="lazy" width="402" height="151"></a><figcaption>Ettari bruciati per anno in Sicilia: il 2021 è l’anno peggiore. <span>Tocca per ingrandire.</span></figcaption></figure>
+
+      <h4>Anni peggiori (mappa di calore)</h4>
+      <p>Una riga per provincia (per una provincia scelta, per i dodici comuni più colpiti) e una colonna per anno. Più la cella è scura, più ettari hanno bruciato. Il colore sale con la radice quadrata del valore, così un anno terribile non appiattisce tutti gli altri, ed è lo stesso in tutte le righe: si possono confrontare. Si legge a colpo d’occhio se un anno è stato cattivo ovunque (colonna scura) o solo in un territorio (cella isolata). Tocca una cella per leggerne il valore, il nome di una riga per aprire quel territorio.</p>
+      <figure class="foto-guida grafico"><a href="img/guida/13-grafico-calore.png" data-galleria data-didascalia="Mappa di calore: righe le province, colonne gli anni; più scuro, più ettari bruciati."><img src="img/guida/13-grafico-calore.png" alt="Mappa di calore delle province per anno" loading="lazy" width="402" height="289"></a><figcaption>Mappa di calore: righe le province, colonne gli anni; più scuro, più ettari bruciati. <span>Tocca per ingrandire.</span></figcaption></figure>
+
+      <h4>In quali mesi</h4>
+      <p>Quanti incendi sono iniziati in ogni mese, da gennaio (G) a dicembre (D). Serve a vedere la stagione del fuoco: in Sicilia si concentra in estate. Gli incendi senza data non sono compresi e il grafico lo dichiara.</p>
+      <figure class="foto-guida grafico"><a href="img/guida/15-grafico-mesi.png" data-galleria data-didascalia="Incendi per mese di inizio: il picco è in agosto."><img src="img/guida/15-grafico-mesi.png" alt="Barre degli incendi per mese" loading="lazy" width="402" height="151"></a><figcaption>Incendi per mese di inizio: il picco è in agosto. <span>Tocca per ingrandire.</span></figcaption></figure>
+
+      <h4>Pochi incendi, molti ettari (curva di concentrazione)</h4>
+      <p>In orizzontale la quota degli incendi, dal più esteso in giù; in verticale la quota cumulata degli ettari. La linea tratteggiata è il caso in cui tutti gli incendi fossero uguali: più la curva si stacca verso l’alto, più il danno è concentrato in pochi eventi grandi. Per esempio, se l’1% degli incendi fa un quarto degli ettari, conviene attrezzarsi per i grandi eventi più che per i piccoli. I punti più grandi sono le soglie 1%, 5%, 10%, 20% e 50%; tocca un punto per leggere la frase completa. Nel comune compare dai 10 incendi in su.</p>
+      <figure class="foto-guida grafico"><a href="img/guida/16-grafico-concentrazione.png" data-galleria data-didascalia="Curva di concentrazione: pochi incendi molto estesi fanno gran parte degli ettari."><img src="img/guida/16-grafico-concentrazione.png" alt="Curva di concentrazione degli incendi" loading="lazy" width="402" height="324"></a><figcaption>Curva di concentrazione: pochi incendi molto estesi fanno gran parte degli ettari. <span>Tocca per ingrandire.</span></figcaption></figure>
+
+      <h4>Classifiche dei comuni</h4>
+      <p>«I più percorsi dal fuoco» ordina i comuni per ettari; «Quota di territorio percorsa» li ordina per ettari rispetto alla superficie del comune, e fa emergere i comuni piccoli che gli ettari assoluti nascondono. Il quadratino blu segna i commissariati; la riga intera apre il comune.</p>
+      <figure class="foto-guida grafico"><a href="img/guida/17-classifica-territorio.png" data-galleria data-didascalia="Quota di territorio percorsa: San Vito Lo Capo e Condrò hanno bruciato più di due terzi del territorio."><img src="img/guida/17-classifica-territorio.png" alt="Classifica dei comuni per quota di territorio percorsa" loading="lazy" width="402" height="135"></a><figcaption>Quota di territorio percorsa: San Vito Lo Capo e Condrò hanno bruciato più di due terzi del territorio. <span>Tocca per ingrandire.</span></figcaption></figure>
+
+      <h4>Nel comune: i grafici sono filtri</h4>
+      <p>Nella pagina di un comune, «Quando finiscono i vincoli» e «Bruciate più volte» non sono solo grafici: tocca una barra e la mappa mostra solo quelle particelle (per esempio quelle che escono dal divieto di edificazione nel 2033). Il filtro si somma a quello della legenda; toccala di nuovo o usa «Mostra tutto» per tornare indietro. In fondo, «Gli incendi più estesi» elenca i maggiori con un pulsante «Mappa» per isolarli.</p>
+      <figure class="foto-guida grafico"><a href="img/guida/20-comune-scadenze.png" data-galleria data-didascalia="Palermo, divieto di edificazione: ogni barra, toccata, filtra la mappa."><img src="img/guida/20-comune-scadenze.png" alt="Barre delle scadenze nella pagina di un comune" loading="lazy" width="402" height="151"></a><figcaption>Palermo, divieto di edificazione: ogni barra, toccata, filtra la mappa. <span>Tocca per ingrandire.</span></figcaption></figure>
+      <figure class="foto-guida grafico"><a href="img/guida/22-comune-filtro-grafico.png" data-galleria data-didascalia="Dopo il tocco sulla barra del 2033 la mappa mostra solo le particelle che escono dal vincolo in quell’anno (Palermo)."><img src="img/guida/22-comune-filtro-grafico.png" alt="Palermo con la barra 2033 selezionata e la mappa filtrata" loading="lazy" width="1440" height="900"></a><figcaption>Dopo il tocco sulla barra del 2033 la mappa mostra solo le particelle che escono dal vincolo in quell’anno (Palermo). <span>Tocca per ingrandire.</span></figcaption></figure>
 
       <h3>La scheda della particella</h3>
       <p>Mostra la superficie, la parte percorsa dal fuoco e, per <strong>ogni incendio</strong>, la data e le scadenze dei divieti. Incendi diversi possono aver toccato parti diverse della stessa particella. Se la parte in comune è solo una striscia sul bordo, la scheda lo segnala come <em>contatto di bordo</em>.</p>
+      <figure class="foto-guida"><a href="img/guida/04-scheda-particella.png" data-galleria data-didascalia="La scheda della particella: superficie, parte bruciata e, per ogni incendio, le scadenze dei divieti."><img src="img/guida/04-scheda-particella.png" alt="Scheda di una particella" loading="lazy" width="640" height="400"></a><figcaption>La scheda della particella: superficie, parte bruciata e, per ogni incendio, le scadenze dei divieti. <span>Tocca per ingrandire.</span></figcaption></figure>
 
       <h3>Data di riferimento</h3>
       <p>Di solito è oggi. Cambiala per sapere com’era o come sarà la situazione in un altro giorno, per esempio alla data di un atto.</p>
@@ -308,12 +369,39 @@
       <p>La data dell’ultimo controllo degli incendi è scritta nel pannello. La cartografia catastale è aggiornata dalla fonte ogni sei mesi.</p>
       <p>Le immagini dello sfondo arrivano direttamente dai server di OpenStreetMap o, se accendi l’ortofoto, del SITR: chi le fornisce può vedere quale zona stai guardando.</p>
     </section>
+
+    <section role="tabpanel" id="p-credits" aria-labelledby="t-credits" hidden>
+      <h2>Credits</h2>
+      <h3>OpenDataSicilia</h3>
+      <p>© 2026 <a href="https://opendatasicilia.it" rel="noopener" target="_blank" title="OpenDataSicilia">OpenDataSicilia · opendatasicilia.it</a><br>Applicazione: licenza MIT.</p>
+
+      <h3>Sviluppo</h3>
+      <p>Web app progettata e sviluppata da <a href="https://www.linkedin.com/in/gbvitrano/" rel="noopener" target="_blank" title="Profilo LinkedIn di Giovan Battista Vitrano">@gbvitrano</a> in collaborazione con <a href="https://claude.ai/" rel="noopener" target="_blank" title="Claude AI, Anthropic">Claude AI (Anthropic)</a>, che ha affiancato le scelte architetturali, l’ottimizzazione del codice e lo sviluppo delle funzionalità di analisi e visualizzazione geospaziale.</p>
+
+      <h3>Strumenti usati</h3>
+      <table class="leggibile">
+        <thead><tr><th>Strumento</th><th>A cosa serve</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://maplibre.org/" rel="noopener" target="_blank" title="MapLibre GL JS">MapLibre GL JS</a></td><td>La mappa nel browser (licenza BSD a 3 clausole).</td></tr>
+          <tr><td><a href="https://docs.protomaps.com/pmtiles/" rel="noopener" target="_blank" title="PMTiles">PMTiles</a></td><td>Le particelle di ogni comune in un unico file, lette a pezzi senza un server di mappe.</td></tr>
+          <tr><td><a href="https://github.com/felt/tippecanoe" rel="noopener" target="_blank" title="Tippecanoe">Tippecanoe</a></td><td>Creazione dei tasselli vettoriali delle particelle.</td></tr>
+          <tr><td><a href="https://gdal.org/" rel="noopener" target="_blank" title="GDAL">GDAL / ogr2ogr</a></td><td>Lettura e conversione di catasto e perimetri, con il cambio di sistema di riferimento.</td></tr>
+          <tr><td><a href="https://duckdb.org/" rel="noopener" target="_blank" title="DuckDB">DuckDB Spatial</a></td><td>Incrocio fra particelle e perimetri degli incendi, con le aree in comune.</td></tr>
+          <tr><td><a href="https://qgis.org/" rel="noopener" target="_blank" title="QGIS">QGIS</a></td><td>Verifica indipendente di un campione di coppie particella-incendio.</td></tr>
+          <tr><td><a href="https://playwright.dev/" rel="noopener" target="_blank" title="Playwright">Playwright</a></td><td>Prove automatiche e immagini di anteprima.</td></tr>
+          <tr><td><a href="https://openfreemap.org/" rel="noopener" target="_blank" title="OpenFreeMap">OpenFreeMap</a> · <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank" title="OpenStreetMap">OpenStreetMap</a></td><td>Sfondo stradale (ODbL).</td></tr>
+          <tr><td><a href="https://claude.ai/" rel="noopener" target="_blank" title="Claude AI">Claude AI</a></td><td>Assistente per architettura, codice, test e documentazione.</td></tr>
+        </tbody>
+      </table>
+    </section>
   </div>
+  <button type="button" class="in-cima" aria-label="Torna in cima" title="Torna in cima" hidden>↑</button>
 </dialog>
 
 <script src="js/vendor/maplibre-gl.js"></script>
 <script src="js/vendor/pmtiles.js"></script>
 <script type="module" src="js/info.js"></script>
+<script type="module" src="js/galleria.js"></script>
 <script type="module" src="js/vetro.js"></script>
 <script type="module" src="js/schede.js"></script>
 <script type="module" src="js/larghezza.js"></script>

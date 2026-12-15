@@ -9,6 +9,10 @@
 /img/*
 !/img/favicon.ico
 !/img/social-card.png
+!/img/opendatasicilia.png
+!/img/guida/
+/img/guida/11-*
+/img/guida/21-*
 !/data/
 /data/*
 !/data/stato.json

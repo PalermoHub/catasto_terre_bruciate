@@ -104,8 +104,8 @@ export function fumettoComune(c, { classe, commissariato, provincia, primoAnno, 
 const VINCOLI_SCHEDA = [['edificazione', 'Edificazione', 10], ['destinazione', 'Destinazione', 15]];
 
 /** Fumetto di uno o più incendi toccati sulla mappa (vista del comune). */
-export function fumettoIncendi(lista, { rif, particelle, bottone }) {
-  const corpo = nodo('div', undefined, 'fm');
+export function fumettoIncendi(lista, { rif, particelle, bottone, lieve }) {
+  const corpo = nodo('div', undefined, lieve ? 'fm fm-lieve' : 'fm');
   for (const { oid, i } of lista) {
     const sc = nodo('section', undefined, 'fm-incendio');
     const testa = nodo('div', undefined, 'fm-testa');
@@ -137,10 +137,12 @@ export function fumettoIncendi(lista, { rif, particelle, bottone }) {
       sc.append(stati, nodo('p', 'Potenziali: valgono solo su bosco o pascolo.', 'fm-nota'));
     }
     const piede = nodo('div', undefined, 'fm-piede');
-    piede.append(nodo('small', i.id ? `n. SIF ${i.id}` : ''), bottone(oid));
+    piede.append(nodo('small', i.id ? `n. SIF ${i.id}` : ''));
+    if (bottone) piede.append(bottone(oid));
     sc.append(piede);
     corpo.append(sc);
   }
+  if (lieve) corpo.append(nodo('p', 'Clicca per i dettagli e per vederlo sulla mappa', 'fm-invito'));
   return corpo;
 }
 

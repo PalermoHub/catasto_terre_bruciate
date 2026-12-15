@@ -123,7 +123,8 @@ jobs:
         run: |
           mkdir -p _sito/img
           cp -r index.html css js data _sito/
-          cp img/favicon.ico _sito/img/
+          cp img/favicon.ico img/social-card.png img/opendatasicilia.png _sito/img/
+          cp -r img/guida _sito/img/
           du -sh _sito
           # limite di GitHub Pages: 1 GB per sito
           test "$(du -sb _sito | cut -f1)" -lt 1000000000

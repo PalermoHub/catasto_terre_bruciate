@@ -4,14 +4,17 @@ import { creaRicerca, leggiPanoramica, comuneDi, apriComune } from './comuni.js'
 import { PROVINCE, fogli, particelle } from './ricerca.js';
 import { suggeritore } from './suggeritore.js';
 import { leggiCommissariati, riquadroStato } from './commissariati.js';
-import { analisi, posizione as classifica } from './analisi.js';
+import { analisi, posizione as classifica, riassunto, fineVincoli, volteBruciata } from './analisi.js';
+import { DURATA, graficoRicorrenza, graficoScadenze } from './grafici_vincoli.js';
 import { miniatura } from './miniatura.js';
-import { barre } from './grafico.js';
+import { barre, segnaScelta } from './grafico.js';
+import { graficoConcentrazione, leggiConcentrazione } from './grafici_regione.js';
 import { leggiAtlante, schedaAtlante } from './atlante.js';
 import { attribuzioneChiusa, controlloBarra, controlloLogo, MARGINI } from './strumenti.js';
 import { stile, sfondo, livelloOrtofoto } from './sfondo.js';
 import { etichetteFogli } from './fogli.js';
 import { fumettoIncendi, fumettoParticella } from './fumetto.js';
+import { creaInterruttori } from './interruttori.js';
 
 const parametri = new URLSearchParams(location.hash.slice(1));
 const CODICE = parametri.get('c') ?? parametri.get('p').slice(0, 4);
@@ -93,6 +96,9 @@ const sorgenteParticelle = comune.tile
 const strato = comune.tile ? { 'source-layer': 'particelle' } : {};
 const mappa = new maplibregl.Map({
   attributionControl: { compact: true }, // crediti dietro il pulsante «i»
+  maxPitch: 0, // niente inclinazione
+  bearing: 0,
+  pitch: 0,
   container: 'mappa',
   hash: 'map', // zoom e centro nel link (map=z/lat/lon), accanto a c, p, d, pr
   bounds: [[o, s], [e, n]],
@@ -127,6 +133,11 @@ const mappa = new maplibregl.Map({
   ]),
 });
 attribuzioneChiusa(mappa);
+// mappa sempre col nord in alto e vista dall'alto: niente rotazione né inclinazione
+mappa.dragRotate.disable();
+mappa.touchZoomRotate.disableRotation();
+mappa.touchPitch.disable();
+mappa.keyboard.disableRotation();
 mappa.addControl(controlloLogo(), 'bottom-right'); // per primo: resta nell'angolo, sopra l'attribuzione
 window.mappa = mappa; // per le prove automatiche
 const posizione = new maplibregl.GeolocateControl({
@@ -148,7 +159,15 @@ let filtro = null; // categoria isolata dalla legenda
 let stati = new Map(); // riferimento della particella -> categoria alla data scelta
 let ripetute = new Set(); // particelle percorse dal fuoco in almeno due anni diversi
 
-const nelFiltro = (r) => (filtro === 'ripetute' ? ripetute.has(r) : stati.get(r) === filtro);
+// particelle scelte con un clic su una barra dei grafici: si sommano alla legenda (entrambe devono valere)
+let sceltaImpostata = false; // lo stato «scelta» sulle particelle va riportato a vero quando la scelta si toglie
+let restringi = null; // { chiave, etichetta, scadenza?: id, insieme: Set di riferimenti }
+
+const filtroAttivo = () => Boolean(filtro || restringi);
+const nelFiltro = (r) => (!filtro || (filtro === 'ripetute' ? ripetute.has(r) : stati.get(r) === filtro))
+  && (!restringi || restringi.insieme.has(r));
+const nomeFiltro = () => [filtro && document.querySelector(`#legenda [data-voce="${filtro}"] span`).textContent,
+  restringi?.etichetta].filter(Boolean).join(' · ');
 
 // incendi della particella scelta (oids) ed eventuale incendio indicato
 function evidenzia(oids = [], attivo = -1) {
@@ -185,30 +204,54 @@ function bottoneIncendio(oid) {
 }
 
 const fumetto = new maplibregl.Popup({ maxWidth: '280px', offset: 10 });
-const quanteParticelle = (oid) => Object.values(dati.particelle).filter((p) => p.incendi.some((v) => v[0] === oid)).length;
+const conteParticelle = new Map();
+const quanteParticelle = (oid) => {
+  if (!conteParticelle.has(oid)) conteParticelle.set(oid, Object.values(dati.particelle).filter((p) => p.incendi.some((v) => v[0] === oid)).length);
+  return conteParticelle.get(oid);
+};
 function descriviIncendi(oids, punto) {
   const lista = oids.map((oid) => ({ oid, i: dati.incendi[oid] })).sort((a, b) => b.i.anno - a.i.anno);
   fumetto.setLngLat(punto).setDOMContent(fumettoIncendi(lista, { rif: rif(), particelle: quanteParticelle, bottone: bottoneIncendio })).addTo(mappa);
 }
 
 // il filtro è solo visivo: clic, ricerca e posizione continuano a vedere tutte le particelle
-function applicaFiltro() {
+const interruttori = creaInterruttori({ allaChiusuraTooltip: () => { ultimaParticella = null; leggero.remove(); } });
+$('#legenda .note').before(interruttori.elemento);
+
+function applicaFiltro(adatta = false) {
   // «più volte» non è un vincolo: tiene i colori dei vincoli e nasconde le altre particelle
   const tinte = Object.entries(COLORI).filter(([k]) => !filtro || filtro === 'ripetute' || k === filtro).flat();
   const colore = ['match', ['coalesce', ['feature-state', 'stato'], ''], ...tinte, 'rgba(0,0,0,0)'];
-  mappa.setPaintProperty('vincoli', 'fill-color', filtro === 'ripetute'
-    ? ['case', ['boolean', ['feature-state', 'ripetuta'], false], colore, 'rgba(0,0,0,0)'] : colore);
+  const dellaLegenda = filtro === 'ripetute'
+    ? ['case', ['boolean', ['feature-state', 'ripetuta'], false], colore, 'rgba(0,0,0,0)'] : colore;
+  mappa.setPaintProperty('vincoli', 'fill-color', restringi
+    ? ['case', ['boolean', ['feature-state', 'scelta'], false], dellaLegenda, 'rgba(0,0,0,0)'] : dellaLegenda);
+  if (restringi || sceltaImpostata) {
+    for (const r of stati.keys()) {
+      mappa.setFeatureState({ source: 'particelle', ...(comune.tile && { sourceLayer: 'particelle' }), id: r },
+        { scelta: !restringi || restringi.insieme.has(r) });
+    }
+    sceltaImpostata = Boolean(restringi);
+  }
   const anno = ['<=', ['get', 'anno'], Number(rif().slice(0, 4))];
-  if (filtro) {
+  if (filtroAttivo()) {
     const oid = new Set();
+    // i perimetri che spiegano il vincolo scelto; per «più volte» e per le sole barre degli anni, tutti quelli avvenuti
+    const vincolo = [filtro, restringi?.scadenza].find((k) => k && k !== 'ripetute');
     for (const r of stati.keys()) {
       if (!nelFiltro(r)) continue;
       const voci = dati.particelle[r].incendi;
-      (filtro === 'ripetute'
-        ? voci.filter((v) => avvenuto(dati.incendi[v[0]], rif())).map((v) => v[0])
-        : incendiDi(filtro, voci, dati.incendi, rif())).forEach((x) => oid.add(x));
+      (vincolo
+        ? incendiDi(vincolo, voci, dati.incendi, rif())
+        : voci.filter((v) => avvenuto(dati.incendi[v[0]], rif())).map((v) => v[0])).forEach((x) => oid.add(x));
     }
     mappa.setFilter('incendi', ['in', ['get', 'oid'], ['literal', [...oid]]]);
+    // live zoom: la mappa si stringe sui perimetri rimasti
+    if (adatta && interruttori.liveZoom() && oid.size) {
+      const punti = perimetri.features.filter((f) => oid.has(f.properties.oid))
+        .flatMap((f) => f.geometry.coordinates.flat(f.geometry.type === 'Polygon' ? 1 : 2));
+      if (punti.length) mappa.fitBounds(punti.reduce((b, p) => b.extend(p), new maplibregl.LngLatBounds(punti[0], punti[0])), { padding: 40, maxZoom: 16 });
+    }
   } else mappa.setFilter('incendi', anno);
   mappa.setFilter('tocco', mappa.getFilter('incendi'));
   for (const b of document.querySelectorAll('#legenda [data-voce]')) {
@@ -219,7 +262,7 @@ function applicaFiltro() {
     b.setAttribute('aria-pressed', String(filtro === b.dataset.voce));
     b.disabled = !quante && filtro !== b.dataset.voce;
   }
-  $('#tutto').hidden = !filtro;
+  $('#tutto').hidden = !filtroAttivo();
   riepilogo();
 }
 
@@ -238,10 +281,36 @@ function colora() {
 for (const b of document.querySelectorAll('#legenda [data-voce]')) {
   b.addEventListener('click', () => {
     filtro = filtro === b.dataset.voce ? null : b.dataset.voce;
-    applicaFiltro();
+    applicaFiltro(true);
   });
 }
-$('#tutto').addEventListener('click', () => { filtro = null; applicaFiltro(); });
+$('#tutto').addEventListener('click', () => { filtro = null; restringi = null; applicaFiltro(); });
+
+/** Clic su una barra dei grafici: isola quelle particelle in mappa; un secondo clic sulla stessa barra toglie la scelta. */
+function sceltaDaGrafico(chiave) {
+  if (restringi?.chiave === chiave) restringi = null;
+  else {
+    const [tipo, valore] = chiave.split(':');
+    const insieme = new Set();
+    let etichetta;
+    if (tipo === 'volte') {
+      const n = Number(valore);
+      for (const [r, scheda] of Object.entries(dati.particelle)) {
+        const volte = volteBruciata(scheda.incendi, dati.incendi);
+        if (n === 4 ? volte >= 4 : volte === n) insieme.add(r);
+      }
+      etichetta = n === 4 ? 'Bruciate in 4 anni o più' : `Bruciate in ${n} ${n === 1 ? 'anno' : 'anni'}`;
+    } else {
+      const oggiIso = oggi();
+      for (const [r, scheda] of Object.entries(dati.particelle)) {
+        if (fineVincoli(scheda.incendi, dati.incendi, oggiIso)[tipo].startsWith(valore)) insieme.add(r);
+      }
+      etichetta = `${tipo === 'edificazione' ? 'Divieto di edificazione' : 'Destinazione d’uso'} fino al ${valore}`;
+    }
+    restringi = { chiave, etichetta, insieme, scadenza: tipo === 'volte' ? undefined : tipo };
+  }
+  applicaFiltro(true);
+}
 
 function scriviHash() {
   const p = new URLSearchParams({ c: CODICE });
@@ -465,6 +534,24 @@ const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'lug
 // sotto i 10 ettari serve il decimale, altrimenti un incendio piccolo diventa «0 ha»
 const ettariScritti = (v) => (v > 0 && v < 0.1 ? 'meno di 0,1' : numero(v, v < 10 ? 1 : 0));
 
+/** Quando finiscono i vincoli e quante volte ha bruciato lo stesso terreno; le scadenze contano da oggi. */
+function vincoliGrafici(a) {
+  const al = oggi();
+  const r = riassunto(dati, al, primoAnno, ultimoAnno);
+  const ha = (v) => `${ettariScritti(v)} ha`;
+  const scadenze = (id) => (r.scadenze[id].some((v) => v > 0)
+    ? graficoScadenze(r.scadenze[id], Number(al.slice(0, 4)), ha, id, sceltaDaGrafico) : nodo('p', 'Nessun vincolo ancora attivo.', 'fonti'));
+  return [nodo('h3', 'Quando finiscono i vincoli'),
+    nodo('p', `Ettari che escono dal vincolo in ciascun anno, contando da oggi (${giorno(al)}). Una particella con più ` +
+      'incendi esce alla scadenza dell’ultimo; valgono solo se il terreno era bosco o pascolo. ' +
+      'Tocca una barra per vedere in mappa solo quelle particelle.', 'fonti'),
+    nodo('h4', `Divieto di edificazione (${DURATA.edificazione} anni)`), scadenze('edificazione'),
+    nodo('h4', `Destinazione d’uso non modificabile (${DURATA.destinazione} anni)`), scadenze('destinazione'),
+    ...(a.ripetute ? [nodo('h3', 'Bruciate più volte'),
+      nodo('p', 'Ettari per numero di anni diversi in cui la particella è stata percorsa dal fuoco. Tocca una barra per vederle in mappa.', 'fonti'),
+      graficoRicorrenza(r.ricorrenza.ettari, ha, sceltaDaGrafico)] : [])];
+}
+
 /** Cifre, confronto e grafici del comune sull'intero periodo (non dipendono dalla data di riferimento). */
 function statistiche() {
   const a = analisi(dati, primoAnno, ultimoAnno);
@@ -514,6 +601,10 @@ function statistiche() {
       barre(a.mesi.map((v, i) => ({ breve: MESI[i][0].toUpperCase(), nome: MESI[i], valore: v })),
         (v) => `${numero(v)} ${v === 1 ? 'incendio' : 'incendi'}`, ['Mese', 'Incendi'])] : []),
     ...(a.senzaData ? [nodo('p', `Incendi senza data, non compresi nei mesi: ${numero(a.senzaData)}.`, 'fonti')] : []),
+    ...(a.concentrazione.n >= 10 ? [nodo('h3', 'Pochi incendi, molti ettari'),
+      nodo('p', `Quota degli ettari fatta dagli incendi più estesi, su ${numero(a.concentrazione.n)} incendi.`, 'fonti'),
+      graficoConcentrazione(a.concentrazione), nodo('p', leggiConcentrazione(a.concentrazione), 'fonti')] : []),
+    ...vincoliGrafici(a),
     nodo('h3', 'Gli incendi più estesi'),
     maggiori,
     nodo('p', 'Escluse le strade e le acque; compresi i contatti di bordo. Negli ettari per anno il terreno bruciato più volte ' +
@@ -532,17 +623,22 @@ function riepilogo() {
     const elenco = $('#riepilogo .analisi');
     if (!p || !elenco || elenco.querySelector('.posto')) return;
     elenco.prepend(nodo('li', `È ${p.sicilia}° su ${p.comuni} comuni in Sicilia per ettari percorsi, ` +
-      `${p.provincia}° su ${p.inProvincia} nella sua provincia.`, 'posto'));
+      `${p.provincia}° su ${p.inProvincia} nella sua provincia.`, 'posto'),
+    ...(p.quota ? [nodo('li', `Il ${p.quota < 1 ? 'meno dell’1' : numero(p.quota, p.quota < 10 ? 1 : 0)}% del territorio è in particelle percorse dal fuoco: ` +
+      `${p.quotaSicilia}° in Sicilia, ${p.quotaProvincia}° nella provincia.`)] : []));
   });
   Promise.all([leggiAtlante(), leggiCommissariati().catch(() => null)]).then(([atlante, elenco2026]) => {
     const posto = $('#riepilogo .scheda-atlante');
     if (atlante && posto && !posto.children.length) posto.append(...schedaAtlante(atlante, CODICE, elenco2026));
   });
-  if (filtro) {
+  segnaScelta($('#riepilogo'), restringi?.chiave);
+  if (filtroAttivo()) {
     const mostrate = [...stati.keys()].filter(nelFiltro).map((r) => dati.particelle[r]);
-    const nome = document.querySelector(`#legenda [data-voce="${filtro}"] span`).textContent;
-    $('#riepilogo').prepend(nodo('p', `In mappa solo «${nome}» al ${giorno(rif())}: ${numero(mostrate.length)} particelle, ` +
-      `${numero(mostrate.reduce((t, s) => t + s.bruciati, 0) / 1e4)} ettari percorsi dal fuoco.`, 'avviso'));
+    const avviso = nodo('p', `In mappa solo «${nomeFiltro()}» al ${giorno(rif())}: ${numero(mostrate.length)} particelle, ` +
+      `${numero(mostrate.reduce((t, s) => t + s.bruciati, 0) / 1e4)} ettari percorsi dal fuoco. `, 'avviso');
+    avviso.append(Object.assign(nodo('button', 'Mostra tutto', 'piccolo'), { type: 'button',
+      onclick: () => { filtro = null; restringi = null; applicaFiltro(); } }));
+    $('#riepilogo').prepend(avviso);
   }
 }
 
@@ -569,12 +665,12 @@ statoDati();
 const campoFoglio = $('#foglio'), campoParticella = $('#particella');
 // l'elenco propone solo fogli e particelle toccati da un incendio (quelli in schede.json), ristretti dalla legenda se filtra
 const bruciata = (codice, n) => riferimento(CODICE, codice, n) in dati.particelle;
-const ammessa = () => (filtro ? (codice, n) => nelFiltro(riferimento(CODICE, codice, n)) : bruciata);
-const gruppoFiltro = () => (filtro ? `Solo «${$(`#legenda [data-voce="${filtro}"] span`).textContent}»` : undefined);
+const ammessa = () => (filtroAttivo() ? (codice, n) => nelFiltro(riferimento(CODICE, codice, n)) : bruciata);
+const gruppoFiltro = () => (filtroAttivo() ? `Solo «${nomeFiltro()}»` : undefined);
 const MOSTRATI = 40;
 const inizioDi = (testo) => testo.trim().toUpperCase().replace(/^0+(?=.)/, '');
 // un elenco vuoto per colpa della legenda non deve sembrare «non esiste»
-const senzaRisultati = (tutti, testo, nascosto, assente) => (filtro && tutti.some((v) => v.startsWith(inizioDi(testo)))
+const senzaRisultati = (tutti, testo, nascosto, assente) => (filtroAttivo() && tutti.some((v) => v.startsWith(inizioDi(testo)))
   ? `${nascosto} ${gruppoFiltro().replace('Solo ', '')}: tocca «Mostra tutto» nella legenda.` : assente);
 const daElenco = (valori, testo, voce) => {
   if (!testo.trim()) return []; // a campo vuoto nessun elenco: i suggerimenti partono dalla prima cifra
@@ -657,8 +753,19 @@ mappa.on('load', () => {
     }
   }
 });
+// incendi sul punto: i perimetri sotto il cursore (linea larga per il dito) e quelli che lo contengono
+function incendiSotto(e) {
+  const oids = new Set(mappa.queryRenderedFeatures(e.point, { layers: ['tocco'] }).map((f) => f.properties.oid));
+  for (const f of perimetri.features) {
+    const oid = f.properties.oid;
+    if (!oids.has(oid) && avvenuto(dati.incendi[oid], rif()) && dentro(f.geometry, e.lngLat.toArray())) oids.add(oid);
+  }
+  return [...oids];
+}
+const incendiSullaLinea = (e) => [...new Set(mappa.queryRenderedFeatures(e.point, { layers: ['tocco'] }).map((f) => f.properties.oid))];
+
 mappa.on('click', (e) => {
-  const linee = [...new Set(mappa.queryRenderedFeatures(e.point, { layers: ['tocco'] }).map((f) => f.properties.oid))];
+  const linee = incendiSotto(e);
   const [trovata] = particelleIn([e.point.x, e.point.y]);
   if (linee.length) {
     if (trovata) mostra(trovata.r);
@@ -688,7 +795,18 @@ const NOMI_STATO = { edificazione: 'Divieto di edificazione potenziale', destina
 let ultimaParticella = null;
 const mouse = matchMedia('(hover: hover) and (pointer: fine)');
 function suParticella(e) {
-  if (!mouse.matches || fumetto.isOpen() || mappa.getZoom() < 14) { ultimaParticella = null; return leggero.remove(); }
+  if (!mouse.matches || !interruttori.tooltip() || fumetto.isOpen()) { ultimaParticella = null; return leggero.remove(); }
+  // sopra il perimetro di un incendio: scheda breve dell'incendio
+  const sulla = incendiSullaLinea(e).filter((oid) => avvenuto(dati.incendi[oid], rif()));
+  if (sulla.length) {
+    const chiave = `i${sulla.join(',')}`;
+    if (chiave !== ultimaParticella) {
+      ultimaParticella = chiave;
+      const lista = sulla.slice(0, 3).map((oid) => ({ oid, i: dati.incendi[oid] })).sort((a, b) => b.i.anno - a.i.anno);
+      leggero.setDOMContent(fumettoIncendi(lista, { rif: rif(), particelle: quanteParticelle, lieve: true }));
+    }
+    return leggero.setLngLat(e.lngLat).addTo(mappa);
+  }
   const f = mappa.queryRenderedFeatures(e.point, { layers: ['vincoli'] })[0];
   if (!f) { ultimaParticella = null; return leggero.remove(); }
   const r = f.properties.r;

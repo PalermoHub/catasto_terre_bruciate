@@ -3,11 +3,15 @@ import { leggiPanoramica, creaRicerca, comuneDi, apriComune } from './comuni.js'
 import { PROVINCE } from './ricerca.js';
 import { miniatura } from './miniatura.js';
 import { barre } from './grafico.js';
+import { ANNI_SCADENZA, quotaBruciata } from './analisi.js';
+import { graficoConcentrazione, graficoMesi, leggiConcentrazione, mappaCalore } from './grafici_regione.js';
+import { DURATA, graficoRicorrenza, graficoScadenze } from './grafici_vincoli.js';
 import { leggiAtlante } from './atlante.js';
 import { stile, sfondo, livelloOrtofoto } from './sfondo.js';
 import { attribuzioneChiusa, controlloBarra, controlloLogo, MARGINI } from './strumenti.js';
 import { ETICHETTA, leggiCommissariati, statistiche } from './commissariati.js';
 import { fumettoComune } from './fumetto.js';
+import { creaInterruttori } from './interruttori.js';
 
 export const CLASSI = [
   [0, '#eee8dc', 'nessuna particella'],
@@ -83,48 +87,96 @@ if (comuni.riassunto) {
     return riga;
   }));
   const ripetuti = somma((c) => c.ettariRipetuti);
+  const annoRif = Number(al.slice(0, 4));
+  const ha = (n) => `${numero(n)} ha`;
+  const scadenze = (id) => graficoScadenze(
+    Array.from({ length: ANNI_SCADENZA }, (_, i) => somma((c) => c.scadenze[id][i])), annoRif, ha);
+  const ricorrenza = [0, 1, 2, 3].map((i) => ({ ettari: somma((c) => c.ricorrenza.ettari[i]),
+    particelle: somma((c) => c.ricorrenza.particelle[i]) }));
   // gli incendi si contano sui perimetri: sommando i comuni, chi attraversa un confine varrebbe due volte
   const perAnno = atlante?.incendi[PROVINCIA];
   const anni = voci[0].anni.map((_, i) => ({ anno: primoAnno + i, ettari: somma((c) => c.anni[i]),
     incendi: perAnno?.[primoAnno + i - atlante.primoAnno] }));
+  // righe della mappa di calore: le province per la Sicilia, i comuni più colpiti per una provincia
+  const righeCalore = PROVINCIA
+    ? [...voci].filter((c) => c.certe).sort((a, b) => b.ettari - a.ettari).slice(0, 12)
+      .map((c) => ({ nome: c.nome, href: `#c=${c.codice}`, valori: c.anni }))
+    : Object.entries(PROVINCE).map(([sigla, nome]) => ({ nome, href: `#pr=${sigla}`,
+      valori: voci[0].anni.map((_, i) => comuni.features.reduce((t, f) => t + (f.properties.provincia === sigla ? f.properties.anni[i] : 0), 0)) }))
+      .sort((a, b) => b.valori.reduce((t, v) => t + v, 0) - a.valori.reduce((t, v) => t + v, 0));
+  const conc = comuni.concentrazione?.[PROVINCIA];
   approfondimenti.push(
     nodo('h3', `Vincoli potenziali al ${giorno(al)}`), tabella,
     nodo('p', 'Valgono solo se il terreno era bosco o pascolo: vanno confermati con il catasto incendi del Comune.', 'fonti'),
+    nodo('h3', 'Quando finiscono i vincoli'),
+    nodo('p', 'Ettari che escono dal vincolo in ciascun anno, contando dalla data dell’incendio più recente di ogni particella.', 'fonti'),
+    nodo('h4', `Divieto di edificazione (${DURATA.edificazione} anni)`),
+    scadenze('edificazione'),
+    nodo('h4', `Destinazione d’uso non modificabile (${DURATA.destinazione} anni)`),
+    scadenze('destinazione'),
+    nodo('p', 'Una particella con più incendi esce dal vincolo alla scadenza dell’ultimo. ' +
+      'Valgono solo se il terreno era bosco o pascolo.', 'fonti'),
     nodo('h3', 'Bruciate più volte'),
     nodo('p', `${quota(ripetuti)} degli ettari (${numero(ripetuti)} ha, ${numero(somma((c) => c.ripetute))} particelle) ` +
       'è di particelle toccate dal fuoco in anni diversi, non necessariamente nello stesso punto.'),
+    graficoRicorrenza(ricorrenza.map((v) => v.ettari), ha),
+    nodo('p', `Anni diversi in cui la particella è stata percorsa dal fuoco: ${numero(ricorrenza[3].particelle)} particelle ` +
+      `(${numero(ricorrenza[3].ettari)} ha) sono bruciate in 4 anni o più.`, 'fonti'),
+    nodo('h3', PROVINCIA ? 'Anni peggiori nei comuni più colpiti' : 'Anni peggiori per provincia'),
+    nodo('p', 'Ettari percorsi in ciascun anno: più scuro, più fuoco. I colori sono confrontabili fra le righe.', 'fonti'),
+    mappaCalore(righeCalore, primoAnno, ha),
     nodo('h3', 'Ettari per anno'),
     barre(anni.map((v) => ({ breve: `’${String(v.anno).slice(2)}`, nome: String(v.anno), valore: v.ettari,
       incendi: v.incendi })),
       (n) => `${numero(n)} ha`, ['Anno', 'Ettari']),
     nodo('p', 'Una particella bruciata in più anni conta in ciascuno: la somma degli anni supera il totale. ' +
-      'Gli incendi (in tabella) sono i perimetri censiti dal SIF in quell’anno.', 'fonti'));
+      'Gli incendi (in tabella) sono i perimetri censiti dal SIF in quell’anno.', 'fonti'),
+    ...(conc ? [nodo('h3', 'In quali mesi'), graficoMesi(conc.mesi),
+      nodo('p', `Incendi per mese di inizio${conc.senzaData ? `; ${numero(conc.senzaData)} senza data non sono compresi` : ''}.`, 'fonti'),
+      nodo('h3', 'Pochi incendi, molti ettari'),
+      nodo('p', `Quota degli ettari fatta dagli incendi più estesi, su ${numero(conc.n)} incendi che toccano particelle ` +
+        'catastali. Serve a decidere dove mettere le risorse: sui grandi eventi o sulla moltitudine dei piccoli.', 'fonti'),
+      graficoConcentrazione(conc), nodo('p', leggiConcentrazione(conc), 'fonti')] : []));
 }
-// classifica a barre: la riga intera apre il comune; il colore sfuma con gli ettari
-const primi = nodo('ol', undefined, 'classifica');
-const massimo = cifre.primi[0]?.ettari || 1;
-for (const [i, c] of cifre.primi.entries()) {
-  const commissariato = elenco.insieme.has(c.codice);
-  const a = Object.assign(nodo('a'), { href: `#c=${c.codice}`,
-    title: commissariato ? `${c.nome}: ${ETICHETTA}` : c.nome });
-  const barra = nodo('i');
-  const pieno = nodo('b');
-  pieno.style.width = `${(c.ettari / massimo) * 100}%`;
-  pieno.style.background = `color-mix(in srgb, #8e2410 ${Math.round((c.ettari / massimo) * 100)}%, #e9b98a)`;
-  barra.append(pieno);
-  a.append(nodo('em', String(i + 1)), nodo('span', c.nome, commissariato ? 'commissariato' : ''), barra,
-    nodo('strong', `${numero(c.ettari)} ha`));
-  const voce = nodo('li');
-  voce.append(a);
-  primi.append(voce);
+// classifica a barre: la riga intera apre il comune; il colore sfuma con la misura
+function classifica(lista, misura, scrivi) {
+  const elenco = nodo('ol', undefined, 'classifica');
+  const massimo = misura(lista[0] ?? {}) || 1;
+  for (const [i, c] of lista.entries()) {
+    const commissariato = elenco2.has(c.codice);
+    const a = Object.assign(nodo('a'), { href: `#c=${c.codice}`,
+      title: commissariato ? `${c.nome}: ${ETICHETTA}` : c.nome });
+    const barra = nodo('i');
+    const pieno = nodo('b');
+    const parte = misura(c) / massimo;
+    pieno.style.width = `${parte * 100}%`;
+    pieno.style.background = `color-mix(in srgb, #8e2410 ${Math.round(parte * 100)}%, #e9b98a)`;
+    barra.append(pieno);
+    a.append(nodo('em', String(i + 1)), nodo('span', c.nome, commissariato ? 'commissariato' : ''), barra,
+      nodo('strong', scrivi(c)));
+    const voce = nodo('li');
+    voce.append(a);
+    elenco.append(voce);
+  }
+  return elenco;
 }
+const elenco2 = elenco.insieme;
+const primi = classifica(cifre.primi, (c) => c.ettari, (c) => `${numero(c.ettari)} ha`);
+// le prime della quota: sotto i 100 ettari di superficie una percentuale alta direbbe poco
+const perQuota = voci.filter((c) => c.certe && c.superficie).sort((a, b) => quotaBruciata(b) - quotaBruciata(a)).slice(0, 10);
+const percento = (c) => `${numero(quotaBruciata(c))}%`;
 $('#riepilogo').replaceChildren(
   nodo('h2', `${ambito}, ${periodo}`), tessere, ...approfondimenti,
   nodo('h3', 'I più percorsi dal fuoco'),
   nodo('p', 'Ettari di particelle percorsi, dal comune più colpito in giù. Il quadratino blu indica i commissariati. ' +
     'Clicca per aprire il comune.'),
   primi,
-  nodo('p', 'Escluse le strade e le acque; compresi i contatti di bordo.', 'fonti'));
+  nodo('h3', 'Quota di territorio percorsa'),
+  nodo('p', 'Ettari percorsi in rapporto alla superficie del comune: mette in evidenza i comuni piccoli ' +
+    'che gli ettari assoluti nascondono.'),
+  classifica(perQuota, quotaBruciata, percento),
+  nodo('p', 'Superficie: territorio coperto dai fogli catastali del comune, comprese strade e acque. ' +
+    'Escluse le strade e le acque dagli ettari percorsi; compresi i contatti di bordo.', 'fonti'));
 const decreto = nodo('p', 'Commissariati: ', 'fonti');
 decreto.append(Object.assign(nodo('a', elenco.fonte_nome), { href: elenco.fonte, target: '_blank', rel: 'noopener' }),
   ` (${numero(elenco.codici.length)} comuni).`);
@@ -160,7 +212,8 @@ const soloCommissariati = Object.assign(nodo('button'), { type: 'button' });
 soloCommissariati.setAttribute('aria-pressed', 'false');
 soloCommissariati.title = 'Comuni a cui la Regione ha nominato un commissario perché il catasto incendi non risultava aggiornato al 2024. Il Comune può aver approvato gli elenchi dopo: verifica con la Regione.';
 soloCommissariati.append(nodo('i', undefined, 'bordo-commissariato'), nodo('span', ETICHETTA), nodo('b', numero(cifre.commissariati)));
-$('#legenda').append(soloCommissariati, tutte, note);
+const interruttori = creaInterruttori({ allaChiusuraTooltip: () => { ultimo = null; fumetto.remove(); } });
+$('#legenda').append(soloCommissariati, tutte, interruttori.elemento, note);
 
 // stessa regola dei colori della mappa: 0 = nessuna particella, poi le soglie di CLASSI
 const indiceClasse = ['case', ['==', ['get', 'certe'], 0], 0,
@@ -170,7 +223,7 @@ const notaFiltro = Object.assign(nodo('p', undefined, 'filtro-attivo'), { hidden
 notaFiltro.setAttribute('role', 'status');
 const togli = Object.assign(nodo('button', 'Togli il filtro'), { type: 'button' });
 $('#riepilogo').before(notaFiltro);
-function applicaFiltri() {
+function applicaFiltri(adatta = false) {
   bottoniClasse.forEach((b, i) => b.setAttribute('aria-pressed', String(classeScelta === i)));
   soloCommissariati.setAttribute('aria-pressed', String(soloComm));
   tutte.hidden = classeScelta === null && !soloComm;
@@ -186,6 +239,12 @@ function applicaFiltri() {
   if (!mappa.getLayer('comuni')) return;
   const condizioni = [classeScelta !== null && ['==', indiceClasse, classeScelta], soloComm && commissariati].filter(Boolean);
   mappa.setPaintProperty('comuni', 'fill-opacity', condizioni.length ? ['case', ['all', ...condizioni], opacita, 0.08] : opacita);
+  if (adatta && interruttori.liveZoom() && condizioni.length) {
+    // live zoom: la mappa si stringe sui comuni rimasti
+    const punti = comuni.features.filter((f) => nellAmbito(f.properties) && (classeScelta === null || classeDi(f.properties) === classeScelta)
+      && (!soloComm || elenco.codici.includes(f.properties.codice))).flatMap((f) => [[f.properties.bbox[0], f.properties.bbox[1]], [f.properties.bbox[2], f.properties.bbox[3]]]);
+    if (punti.length) mappa.fitBounds(punti.reduce((b, p) => b.extend(p), new maplibregl.LngLatBounds(punti[0], punti[0])), { padding: MARGINI, maxZoom: 12 });
+  }
 }
 // sul telefono la legenda copre mezza mappa: dopo la scelta si chiude e un'etichetta sulla mappa dice quale filtro è attivo
 const sulTelefono = matchMedia('(max-width: 720px)');
@@ -193,8 +252,8 @@ const chiudiLegenda = () => { if (sulTelefono.matches && !document.body.classLis
 const chipFiltro = Object.assign(nodo('button'), { type: 'button', id: 'chip-filtro', hidden: true });
 document.body.append(chipFiltro);
 chipFiltro.addEventListener('click', () => tutte.click());
-bottoniClasse.forEach((b, i) => b.addEventListener('click', () => { classeScelta = classeScelta === i ? null : i; applicaFiltri(); if (classeScelta !== null) chiudiLegenda(); }));
-soloCommissariati.addEventListener('click', () => { soloComm = !soloComm; applicaFiltri(); if (soloComm) chiudiLegenda(); });
+bottoniClasse.forEach((b, i) => b.addEventListener('click', () => { classeScelta = classeScelta === i ? null : i; applicaFiltri(true); if (classeScelta !== null) chiudiLegenda(); }));
+soloCommissariati.addEventListener('click', () => { soloComm = !soloComm; applicaFiltri(true); if (soloComm) chiudiLegenda(); });
 tutte.addEventListener('click', () => { classeScelta = null; soloComm = false; applicaFiltri(); });
 togli.addEventListener('click', () => tutte.click());
 
@@ -211,6 +270,9 @@ const limiti = caselle.reduce((b, p) => b.extend(p), new maplibregl.LngLatBounds
 const LIMITI_SCORRIMENTO = [[3.4, 32.4], [23.9, 44.4]];
 const mappa = new maplibregl.Map({
   attributionControl: { compact: true }, // crediti dietro il pulsante «i»
+  maxPitch: 0, // niente inclinazione
+  bearing: 0,
+  pitch: 0,
   container: 'mappa',
   hash: 'map', // zoom e centro nel link (map=z/lat/lon), accanto a c, p, d, pr
   bounds: limiti,
@@ -229,6 +291,11 @@ const mappa = new maplibregl.Map({
   ]),
 });
 attribuzioneChiusa(mappa);
+// mappa sempre col nord in alto e vista dall'alto: niente rotazione né inclinazione
+mappa.dragRotate.disable();
+mappa.touchZoomRotate.disableRotation();
+mappa.touchPitch.disable();
+mappa.keyboard.disableRotation();
 mappa.addControl(controlloLogo(), 'bottom-right'); // per primo: resta nell'angolo, sopra l'attribuzione
 let barra; // la barra nasce dopo lo sfondo, che la avvisa già alla prima applicazione
 const orto = sfondo(mappa, (si) => barra?.segna('ortofoto', si));
@@ -242,6 +309,7 @@ const primoAnno = comuni.riassunto?.primoAnno ?? stato.perimetri.ultimo_anno - (
 const geometrie = new Map(comuni.features.map((f) => [f.properties.codice, f.geometry]));
 let ultimo = null; // il fumetto si ricostruisce solo cambiando comune
 mappa.on('mousemove', 'comuni', (e) => {
+  if (!interruttori.tooltip()) return;
   const c = e.features[0].properties;
   mappa.getCanvas().style.cursor = 'pointer';
   if (c.codice !== ultimo) {

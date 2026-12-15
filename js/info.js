@@ -10,6 +10,7 @@ function scegli(linguetta, fuoco = false) {
     document.getElementById(l.getAttribute('aria-controls')).hidden = !attiva;
   }
   finestra.querySelector('.corpo').scrollTop = 0;
+  finestra.querySelector('.in-cima').hidden = true;
   if (fuoco) linguetta.focus();
 }
 
@@ -31,3 +32,12 @@ linguette.forEach((l, i) => {
 finestra.querySelector('.chiudi').addEventListener('click', () => finestra.close());
 // clic sullo sfondo: il bersaglio è la finestra stessa, non il suo contenuto
 finestra.addEventListener('click', (e) => e.target === finestra && finestra.close());
+
+// «Torna in cima»: compare dopo un po' di scorrimento del testo
+const corpo = finestra.querySelector('.corpo');
+const inCima = finestra.querySelector('.in-cima');
+corpo.addEventListener('scroll', () => { inCima.hidden = corpo.scrollTop < 300; }, { passive: true });
+inCima.addEventListener('click', () => {
+  corpo.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  finestra.querySelector('[aria-selected="true"]').focus();
+});

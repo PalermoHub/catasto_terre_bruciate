@@ -45,11 +45,14 @@ test('gli incendi senza data si contano a parte', () => {
 
 test('posto in classifica nell’ambito; nessun posto senza fuoco', () => {
   const comuni = [
-    { codice: 'A', provincia: 'PA', ettari: 5, certe: 1 },
-    { codice: 'B', provincia: 'CT', ettari: 9, certe: 1 },
-    { codice: 'C', provincia: 'PA', ettari: 0, certe: 0 },
+    { codice: 'A', provincia: 'PA', ettari: 5, certe: 1, superficie: 10 },
+    { codice: 'B', provincia: 'CT', ettari: 9, certe: 1, superficie: 100 },
+    { codice: 'C', provincia: 'PA', ettari: 0, certe: 0, superficie: 50 },
   ];
-  assert.deepEqual(posizione(comuni, 'A'), { sicilia: 2, comuni: 3, provincia: 1, inProvincia: 2 });
+  // A è seconda per ettari ma prima per quota di territorio (50% contro 9%)
+  assert.deepEqual(posizione(comuni, 'A'), { sicilia: 2, comuni: 3, provincia: 1, inProvincia: 2,
+    quota: 50, quotaSicilia: 1, quotaProvincia: 1 });
+  assert.equal(posizione(comuni, 'B').quotaSicilia, 2);
   assert.equal(posizione(comuni, 'C'), null);
 });
 
