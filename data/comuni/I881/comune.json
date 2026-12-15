@@ -1,0 +1,17 @@
+{
+  "codice": "I881",
+  "nome": "Spadafora",
+  "bbox": [
+    15.37131,
+    38.18059,
+    15.41236,
+    38.22955
+  ],
+  "particelle": 11312,
+  "bruciate": 2988,
+  "certe": 2988,
+  "ettari": 249.5,
+  "incendi": 10,
+  "tile": true,
+  "generato": "2026-12-15"
+}

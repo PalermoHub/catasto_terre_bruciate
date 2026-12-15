@@ -1,0 +1,17 @@
+{
+  "codice": "I864",
+  "nome": "Sortino",
+  "bbox": [
+    14.95169,
+    37.09491,
+    15.13322,
+    37.18481
+  ],
+  "particelle": 20303,
+  "bruciate": 1454,
+  "certe": 1454,
+  "ettari": 1897.0,
+  "incendi": 58,
+  "tile": true,
+  "generato": "2026-12-15"
+}

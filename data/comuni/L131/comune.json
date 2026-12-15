@@ -1,0 +1,17 @@
+{
+  "codice": "L131",
+  "nome": "Terrasini",
+  "bbox": [
+    13.05235,
+    38.08009,
+    13.10918,
+    38.15958
+  ],
+  "particelle": 15349,
+  "bruciate": 839,
+  "certe": 839,
+  "ettari": 250.5,
+  "incendi": 17,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "L016",
+  "nome": "Sutera",
+  "bbox": [
+    13.68824,
+    37.47688,
+    13.78823,
+    37.56142
+  ],
+  "particelle": 10669,
+  "bruciate": 2558,
+  "certe": 2558,
+  "ettari": 854.7,
+  "incendi": 38,
+  "tile": true,
+  "generato": "2026-12-15"
+}

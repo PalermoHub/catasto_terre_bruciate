@@ -1,0 +1,17 @@
+{
+  "codice": "I891",
+  "nome": "Sperlinga",
+  "bbox": [
+    14.26076,
+    37.69088,
+    14.36702,
+    37.80103
+  ],
+  "particelle": 9707,
+  "bruciate": 947,
+  "certe": 947,
+  "ettari": 1194.4,
+  "incendi": 15,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "I824",
+  "nome": "Sommatino",
+  "bbox": [
+    13.96007,
+    37.28556,
+    14.0546,
+    37.35059
+  ],
+  "particelle": 12013,
+  "bruciate": 707,
+  "certe": 707,
+  "ettari": 514.1,
+  "incendi": 22,
+  "tile": true,
+  "generato": "2026-12-15"
+}

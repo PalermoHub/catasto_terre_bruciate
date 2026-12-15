@@ -1,0 +1,17 @@
+{
+  "codice": "L112",
+  "nome": "Termini Imerese",
+  "bbox": [
+    13.62125,
+    37.90983,
+    13.84612,
+    38.00172
+  ],
+  "particelle": 46425,
+  "bruciate": 4522,
+  "certe": 4522,
+  "ettari": 944.2,
+  "incendi": 136,
+  "tile": true,
+  "generato": "2026-12-15"
+}

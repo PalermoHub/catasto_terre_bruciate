@@ -1,0 +1,17 @@
+{
+  "codice": "L042",
+  "nome": "Taormina",
+  "bbox": [
+    15.2228,
+    37.81776,
+    15.3057,
+    37.87828
+  ],
+  "particelle": 12103,
+  "bruciate": 1833,
+  "certe": 1833,
+  "ettari": 316.8,
+  "incendi": 36,
+  "tile": true,
+  "generato": "2026-12-15"
+}
