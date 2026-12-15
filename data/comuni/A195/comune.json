@@ -1,0 +1,17 @@
+{
+  "codice": "A195",
+  "nome": "Alia",
+  "bbox": [
+    13.66524,
+    37.71173,
+    13.79345,
+    37.80953
+  ],
+  "particelle": 15820,
+  "bruciate": 2456,
+  "certe": 2456,
+  "ettari": 776.5,
+  "incendi": 43,
+  "tile": true,
+  "generato": "2026-12-15"
+}

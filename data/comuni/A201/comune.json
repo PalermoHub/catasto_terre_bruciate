@@ -1,0 +1,17 @@
+{
+  "codice": "A201",
+  "nome": "Al\u00ec Terme",
+  "bbox": [
+    15.40225,
+    37.9954,
+    15.44295,
+    38.03728
+  ],
+  "particelle": 6020,
+  "bruciate": 685,
+  "certe": 685,
+  "ettari": 66.9,
+  "incendi": 21,
+  "tile": true,
+  "generato": "2026-12-15"
+}

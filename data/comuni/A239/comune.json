@@ -1,0 +1,17 @@
+{
+  "codice": "A239",
+  "nome": "Altofonte",
+  "bbox": [
+    13.26953,
+    37.99184,
+    13.3587,
+    38.06717
+  ],
+  "particelle": 18901,
+  "bruciate": 4285,
+  "certe": 4285,
+  "ettari": 1722.0,
+  "incendi": 149,
+  "tile": true,
+  "generato": "2026-12-15"
+}

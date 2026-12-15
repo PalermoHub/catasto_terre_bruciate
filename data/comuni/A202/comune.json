@@ -1,0 +1,17 @@
+{
+  "codice": "A202",
+  "nome": "Alimena",
+  "bbox": [
+    14.05592,
+    37.61127,
+    14.17628,
+    37.73686
+  ],
+  "particelle": 11349,
+  "bruciate": 1410,
+  "certe": 1410,
+  "ettari": 617.3,
+  "incendi": 12,
+  "tile": true,
+  "generato": "2026-12-15"
+}

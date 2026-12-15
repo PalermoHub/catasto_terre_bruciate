@@ -1,0 +1,17 @@
+{
+  "codice": "A194",
+  "nome": "Al\u00ec",
+  "bbox": [
+    15.36648,
+    38.01244,
+    15.43614,
+    38.07393
+  ],
+  "particelle": 7579,
+  "bruciate": 759,
+  "certe": 759,
+  "ettari": 170.0,
+  "incendi": 30,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "A313",
+  "nome": "Antillo",
+  "bbox": [
+    15.18179,
+    37.91799,
+    15.26618,
+    38.00775
+  ],
+  "particelle": 11709,
+  "bruciate": 1239,
+  "certe": 1239,
+  "ettari": 372.6,
+  "incendi": 37,
+  "tile": true,
+  "generato": "2026-12-15"
+}

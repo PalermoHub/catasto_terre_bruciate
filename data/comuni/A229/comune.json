@@ -1,0 +1,17 @@
+{
+  "codice": "A229",
+  "nome": "Altavilla Milicia",
+  "bbox": [
+    13.52854,
+    37.98543,
+    13.60817,
+    38.05206
+  ],
+  "particelle": 19004,
+  "bruciate": 2450,
+  "certe": 2450,
+  "ettari": 1010.7,
+  "incendi": 31,
+  "tile": true,
+  "generato": "2026-12-15"
+}

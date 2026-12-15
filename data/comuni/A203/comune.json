@@ -1,0 +1,17 @@
+{
+  "codice": "A203",
+  "nome": "Aliminusa",
+  "bbox": [
+    13.74898,
+    37.83494,
+    13.81497,
+    37.89288
+  ],
+  "particelle": 7311,
+  "bruciate": 2665,
+  "certe": 2665,
+  "ettari": 580.2,
+  "incendi": 15,
+  "tile": true,
+  "generato": "2026-12-15"
+}
