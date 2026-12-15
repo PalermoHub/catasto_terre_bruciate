@@ -1,0 +1,17 @@
+{
+  "codice": "B287",
+  "nome": "Buscemi",
+  "bbox": [
+    14.81677,
+    37.03556,
+    14.94844,
+    37.12805
+  ],
+  "particelle": 12255,
+  "bruciate": 3059,
+  "certe": 3059,
+  "ettari": 716.5,
+  "incendi": 63,
+  "tile": true,
+  "generato": "2026-12-15"
+}

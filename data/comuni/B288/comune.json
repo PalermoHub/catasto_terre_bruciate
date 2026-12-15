@@ -1,0 +1,17 @@
+{
+  "codice": "B288",
+  "nome": "Buseto Palizzolo",
+  "bbox": [
+    12.66498,
+    37.94293,
+    12.81186,
+    38.04301
+  ],
+  "particelle": 19162,
+  "bruciate": 1729,
+  "certe": 1729,
+  "ettari": 2112.0,
+  "incendi": 37,
+  "tile": true,
+  "generato": "2026-12-15"
+}

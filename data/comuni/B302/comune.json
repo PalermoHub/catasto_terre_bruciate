@@ -1,0 +1,17 @@
+{
+  "codice": "B302",
+  "nome": "Butera",
+  "bbox": [
+    13.98215,
+    37.10276,
+    14.29941,
+    37.29115
+  ],
+  "particelle": 39486,
+  "bruciate": 2325,
+  "certe": 2325,
+  "ettari": 2516.7,
+  "incendi": 79,
+  "tile": true,
+  "generato": "2026-12-15"
+}

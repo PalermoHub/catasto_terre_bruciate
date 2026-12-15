@@ -1,0 +1,17 @@
+{
+  "codice": "B237",
+  "nome": "Buccheri",
+  "bbox": [
+    14.79348,
+    37.10302,
+    14.91882,
+    37.22354
+  ],
+  "particelle": 15843,
+  "bruciate": 1413,
+  "certe": 1413,
+  "ettari": 333.2,
+  "incendi": 36,
+  "tile": true,
+  "generato": "2026-12-15"
+}

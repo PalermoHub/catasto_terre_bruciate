@@ -1,0 +1,17 @@
+{
+  "codice": "B275",
+  "nome": "Burgio",
+  "bbox": [
+    13.2509,
+    37.58379,
+    13.35144,
+    37.6622
+  ],
+  "particelle": 11792,
+  "bruciate": 1622,
+  "certe": 1622,
+  "ettari": 986.9,
+  "incendi": 105,
+  "tile": true,
+  "generato": "2026-12-15"
+}
