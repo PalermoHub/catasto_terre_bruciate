@@ -1,0 +1,17 @@
+{
+  "codice": "H070",
+  "nome": "Prizzi",
+  "bbox": [
+    13.36631,
+    37.67088,
+    13.54156,
+    37.81151
+  ],
+  "particelle": 31062,
+  "bruciate": 3643,
+  "certe": 3643,
+  "ettari": 1522.4,
+  "incendi": 42,
+  "tile": true,
+  "generato": "2026-12-15"
+}

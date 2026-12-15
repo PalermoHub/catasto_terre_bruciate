@@ -1,0 +1,17 @@
+{
+  "codice": "G597",
+  "nome": "Piedimonte Etneo",
+  "bbox": [
+    15.01717,
+    37.76067,
+    15.19598,
+    37.83909
+  ],
+  "particelle": 13145,
+  "bruciate": 1009,
+  "certe": 1009,
+  "ettari": 190.1,
+  "incendi": 44,
+  "tile": true,
+  "generato": "2026-12-15"
+}

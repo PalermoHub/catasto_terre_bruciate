@@ -1,0 +1,17 @@
+{
+  "codice": "G699",
+  "nome": "Piraino",
+  "bbox": [
+    14.83699,
+    38.13074,
+    14.90485,
+    38.17293
+  ],
+  "particelle": 20947,
+  "bruciate": 2690,
+  "certe": 2690,
+  "ettari": 336.9,
+  "incendi": 37,
+  "tile": true,
+  "generato": "2026-12-15"
+}

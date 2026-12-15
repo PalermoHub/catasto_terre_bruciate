@@ -1,0 +1,17 @@
+{
+  "codice": "G792",
+  "nome": "Polizzi Generosa",
+  "bbox": [
+    13.86852,
+    37.67036,
+    14.04511,
+    37.8803
+  ],
+  "particelle": 19804,
+  "bruciate": 2427,
+  "certe": 2427,
+  "ettari": 1551.3,
+  "incendi": 73,
+  "tile": true,
+  "generato": "2026-12-15"
+}

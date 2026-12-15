@@ -1,0 +1,17 @@
+{
+  "codice": "G767",
+  "nome": "Poggioreale",
+  "bbox": [
+    13.01356,
+    37.75035,
+    13.1002,
+    37.82059
+  ],
+  "particelle": 9854,
+  "bruciate": 2190,
+  "certe": 2190,
+  "ettari": 1192.6,
+  "incendi": 49,
+  "tile": true,
+  "generato": "2026-12-15"
+}

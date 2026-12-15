@@ -1,0 +1,17 @@
+{
+  "codice": "G953",
+  "nome": "Pozzallo",
+  "bbox": [
+    14.82008,
+    36.70693,
+    14.8962,
+    36.76071
+  ],
+  "particelle": 12059,
+  "bruciate": 0,
+  "certe": 0,
+  "ettari": 0.0,
+  "incendi": 0,
+  "tile": false,
+  "generato": "2026-12-15"
+}

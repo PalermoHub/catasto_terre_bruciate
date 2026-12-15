@@ -1,0 +1,17 @@
+{
+  "codice": "G624",
+  "nome": "Pietraperzia",
+  "bbox": [
+    14.05617,
+    37.33179,
+    14.20343,
+    37.4817
+  ],
+  "particelle": 21905,
+  "bruciate": 528,
+  "certe": 528,
+  "ettari": 273.6,
+  "incendi": 33,
+  "tile": true,
+  "generato": "2026-12-15"
+}

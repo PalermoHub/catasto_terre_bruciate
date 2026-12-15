@@ -1,0 +1,17 @@
+{
+  "codice": "G797",
+  "nome": "Pollina",
+  "bbox": [
+    14.05525,
+    37.95631,
+    14.17936,
+    38.03017
+  ],
+  "particelle": 14502,
+  "bruciate": 1397,
+  "certe": 1397,
+  "ettari": 568.5,
+  "incendi": 62,
+  "tile": true,
+  "generato": "2026-12-15"
+}
