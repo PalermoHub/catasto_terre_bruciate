@@ -1,0 +1,17 @@
+{
+  "codice": "G377",
+  "nome": "Patti",
+  "bbox": [
+    14.93213,
+    38.07215,
+    15.06397,
+    38.15767
+  ],
+  "particelle": 21742,
+  "bruciate": 3954,
+  "certe": 3954,
+  "ettari": 1764.6,
+  "incendi": 39,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "G371",
+  "nome": "Patern\u00f2",
+  "bbox": [
+    14.77389,
+    37.42424,
+    14.93614,
+    37.61159
+  ],
+  "particelle": 44294,
+  "bruciate": 155,
+  "certe": 155,
+  "ettari": 147.7,
+  "incendi": 14,
+  "tile": true,
+  "generato": "2026-12-15"
+}

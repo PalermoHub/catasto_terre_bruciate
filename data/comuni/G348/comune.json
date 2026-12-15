@@ -1,0 +1,17 @@
+{
+  "codice": "G348",
+  "nome": "Partinico",
+  "bbox": [
+    12.98202,
+    37.94664,
+    13.15387,
+    38.08369
+  ],
+  "particelle": 85569,
+  "bruciate": 4213,
+  "certe": 4213,
+  "ettari": 572.2,
+  "incendi": 50,
+  "tile": true,
+  "generato": "2026-12-15"
+}

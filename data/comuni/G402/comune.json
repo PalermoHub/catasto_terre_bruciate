@@ -1,0 +1,17 @@
+{
+  "codice": "G402",
+  "nome": "Pedara",
+  "bbox": [
+    15.02756,
+    37.59052,
+    15.0776,
+    37.68284
+  ],
+  "particelle": 13922,
+  "bruciate": 667,
+  "certe": 667,
+  "ettari": 173.2,
+  "incendi": 17,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "G347",
+  "nome": "Partanna",
+  "bbox": [
+    12.82846,
+    37.6675,
+    12.96079,
+    37.76777
+  ],
+  "particelle": 37055,
+  "bruciate": 449,
+  "certe": 449,
+  "ettari": 62.1,
+  "incendi": 21,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "G319",
+  "nome": "Valderice",
+  "bbox": [
+    12.58566,
+    37.98517,
+    12.68717,
+    38.07868
+  ],
+  "particelle": 29867,
+  "bruciate": 437,
+  "certe": 437,
+  "ettari": 194.4,
+  "incendi": 22,
+  "tile": true,
+  "generato": "2026-12-15"
+}
