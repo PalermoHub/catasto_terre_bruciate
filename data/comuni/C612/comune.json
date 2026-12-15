@@ -1,0 +1,17 @@
+{
+  "codice": "C612",
+  "nome": "Chiaramonte Gulfi",
+  "bbox": [
+    14.54311,
+    36.98553,
+    14.73562,
+    37.10667
+  ],
+  "particelle": 34967,
+  "bruciate": 2167,
+  "certe": 2167,
+  "ettari": 1673.2,
+  "incendi": 128,
+  "tile": true,
+  "generato": "2026-12-15"
+}

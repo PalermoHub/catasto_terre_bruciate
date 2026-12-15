@@ -1,0 +1,17 @@
+{
+  "codice": "C496",
+  "nome": "Cerda",
+  "bbox": [
+    13.76022,
+    37.85904,
+    13.86829,
+    37.94186
+  ],
+  "particelle": 13288,
+  "bruciate": 4182,
+  "certe": 4182,
+  "ettari": 1996.0,
+  "incendi": 17,
+  "tile": true,
+  "generato": "2026-12-15"
+}

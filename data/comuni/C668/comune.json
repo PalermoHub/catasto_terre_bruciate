@@ -1,0 +1,17 @@
+{
+  "codice": "C668",
+  "nome": "Cianciana",
+  "bbox": [
+    13.37614,
+    37.45524,
+    13.45538,
+    37.5529
+  ],
+  "particelle": 11760,
+  "bruciate": 2143,
+  "certe": 2143,
+  "ettari": 1305.7,
+  "incendi": 76,
+  "tile": true,
+  "generato": "2026-12-15"
+}

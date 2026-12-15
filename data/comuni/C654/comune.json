@@ -1,0 +1,17 @@
+{
+  "codice": "C654",
+  "nome": "Chiusa Sclafani",
+  "bbox": [
+    13.23164,
+    37.61156,
+    13.36376,
+    37.7179
+  ],
+  "particelle": 22346,
+  "bruciate": 3556,
+  "certe": 3556,
+  "ettari": 1229.3,
+  "incendi": 91,
+  "tile": true,
+  "generato": "2026-12-15"
+}

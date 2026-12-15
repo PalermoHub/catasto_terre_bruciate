@@ -1,0 +1,17 @@
+{
+  "codice": "C568",
+  "nome": "Cesar\u00f2",
+  "bbox": [
+    14.53156,
+    37.79515,
+    14.80321,
+    37.95587
+  ],
+  "particelle": 12411,
+  "bruciate": 1049,
+  "certe": 1049,
+  "ettari": 1103.7,
+  "incendi": 60,
+  "tile": true,
+  "generato": "2026-12-15"
+}

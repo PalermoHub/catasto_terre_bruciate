@@ -1,0 +1,17 @@
+{
+  "codice": "C696",
+  "nome": "Ciminna",
+  "bbox": [
+    13.49554,
+    37.83584,
+    13.61451,
+    37.92442
+  ],
+  "particelle": 20509,
+  "bruciate": 3149,
+  "certe": 3149,
+  "ettari": 548.4,
+  "incendi": 61,
+  "tile": true,
+  "generato": "2026-12-15"
+}

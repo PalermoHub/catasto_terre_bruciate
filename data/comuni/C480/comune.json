@@ -1,0 +1,17 @@
+{
+  "codice": "C480",
+  "nome": "Cerami",
+  "bbox": [
+    14.40296,
+    37.75515,
+    14.57397,
+    37.88006
+  ],
+  "particelle": 12597,
+  "bruciate": 820,
+  "certe": 820,
+  "ettari": 506.2,
+  "incendi": 24,
+  "tile": true,
+  "generato": "2026-12-15"
+}
