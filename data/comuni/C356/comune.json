@@ -1,0 +1,17 @@
+{
+  "codice": "C356",
+  "nome": "Cattolica Eraclea",
+  "bbox": [
+    13.26998,
+    37.38848,
+    13.48518,
+    37.46669
+  ],
+  "particelle": 15315,
+  "bruciate": 1759,
+  "certe": 1759,
+  "ettari": 1088.5,
+  "incendi": 233,
+  "tile": true,
+  "generato": "2026-12-15"
+}

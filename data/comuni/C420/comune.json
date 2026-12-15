@@ -1,0 +1,17 @@
+{
+  "codice": "C420",
+  "nome": "Cefal\u00e0 Diana",
+  "bbox": [
+    13.44567,
+    37.89333,
+    13.48481,
+    37.93146
+  ],
+  "particelle": 4725,
+  "bruciate": 6,
+  "certe": 6,
+  "ettari": 1.3,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}

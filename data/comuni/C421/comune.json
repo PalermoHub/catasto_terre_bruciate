@@ -1,0 +1,17 @@
+{
+  "codice": "C421",
+  "nome": "Cefal\u00f9",
+  "bbox": [
+    13.93356,
+    37.94618,
+    14.10309,
+    38.04174
+  ],
+  "particelle": 32239,
+  "bruciate": 12519,
+  "certe": 12519,
+  "ettari": 2901.2,
+  "incendi": 83,
+  "tile": true,
+  "generato": "2026-12-15"
+}

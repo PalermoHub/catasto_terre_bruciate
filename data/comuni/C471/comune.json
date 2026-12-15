@@ -1,0 +1,17 @@
+{
+  "codice": "C471",
+  "nome": "Centuripe",
+  "bbox": [
+    14.66157,
+    37.50145,
+    14.83,
+    37.71201
+  ],
+  "particelle": 35906,
+  "bruciate": 1583,
+  "certe": 1583,
+  "ettari": 660.8,
+  "incendi": 16,
+  "tile": true,
+  "generato": "2026-12-15"
+}

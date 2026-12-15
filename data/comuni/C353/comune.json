@@ -1,0 +1,17 @@
+{
+  "codice": "C353",
+  "nome": "Catenanuova",
+  "bbox": [
+    14.6702,
+    37.55141,
+    14.72458,
+    37.5883
+  ],
+  "particelle": 5820,
+  "bruciate": 11,
+  "certe": 11,
+  "ettari": 0.6,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}
