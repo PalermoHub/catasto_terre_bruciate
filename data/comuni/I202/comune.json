@@ -1,0 +1,17 @@
+{
+  "codice": "I202",
+  "nome": "Sant\u2019Agata li Battiati",
+  "bbox": [
+    15.07247,
+    37.54025,
+    15.0946,
+    37.57059
+  ],
+  "particelle": 3299,
+  "bruciate": 0,
+  "certe": 0,
+  "ettari": 0.0,
+  "incendi": 0,
+  "tile": false,
+  "generato": "2026-12-15"
+}

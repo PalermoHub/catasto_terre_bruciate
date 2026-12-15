@@ -1,0 +1,17 @@
+{
+  "codice": "I184",
+  "nome": "Santa Domenica Vittoria",
+  "bbox": [
+    14.94041,
+    37.89151,
+    15.0018,
+    37.97869
+  ],
+  "particelle": 3808,
+  "bruciate": 1539,
+  "certe": 1539,
+  "ettari": 837.3,
+  "incendi": 19,
+  "tile": true,
+  "generato": "2026-12-15"
+}

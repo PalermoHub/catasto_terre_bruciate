@@ -1,0 +1,17 @@
+{
+  "codice": "I188",
+  "nome": "Santa Flavia",
+  "bbox": [
+    13.47982,
+    38.01926,
+    13.54417,
+    38.11374
+  ],
+  "particelle": 14195,
+  "bruciate": 95,
+  "certe": 95,
+  "ettari": 29.6,
+  "incendi": 9,
+  "tile": true,
+  "generato": "2026-12-15"
+}

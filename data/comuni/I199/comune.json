@@ -1,0 +1,17 @@
+{
+  "codice": "I199",
+  "nome": "Sant\u2019Agata di Militello",
+  "bbox": [
+    14.6084,
+    37.97587,
+    14.66973,
+    38.08722
+  ],
+  "particelle": 21104,
+  "bruciate": 2194,
+  "certe": 2194,
+  "ettari": 400.2,
+  "incendi": 10,
+  "tile": true,
+  "generato": "2026-12-15"
+}

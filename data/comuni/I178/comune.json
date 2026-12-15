@@ -1,0 +1,17 @@
+{
+  "codice": "I178",
+  "nome": "Santa Croce Camerina",
+  "bbox": [
+    14.46361,
+    36.78322,
+    14.5805,
+    36.86144
+  ],
+  "particelle": 18153,
+  "bruciate": 22,
+  "certe": 22,
+  "ettari": 15.8,
+  "incendi": 2,
+  "tile": true,
+  "generato": "2026-12-15"
+}

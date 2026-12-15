@@ -1,0 +1,17 @@
+{
+  "codice": "I215",
+  "nome": "Sant\u2019Alessio Siculo",
+  "bbox": [
+    15.30215,
+    37.9095,
+    15.35762,
+    37.93804
+  ],
+  "particelle": 4128,
+  "bruciate": 221,
+  "certe": 221,
+  "ettari": 41.6,
+  "incendi": 14,
+  "tile": true,
+  "generato": "2026-12-15"
+}

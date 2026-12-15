@@ -1,0 +1,17 @@
+{
+  "codice": "I216",
+  "nome": "Sant\u2019Alfio",
+  "bbox": [
+    14.99411,
+    37.7315,
+    15.15141,
+    37.78434
+  ],
+  "particelle": 7728,
+  "bruciate": 50,
+  "certe": 50,
+  "ettari": 10.5,
+  "incendi": 11,
+  "tile": true,
+  "generato": "2026-12-15"
+}

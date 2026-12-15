@@ -1,0 +1,17 @@
+{
+  "codice": "I185",
+  "nome": "Santa Elisabetta",
+  "bbox": [
+    13.51352,
+    37.41901,
+    13.5791,
+    37.46518
+  ],
+  "particelle": 7894,
+  "bruciate": 46,
+  "certe": 46,
+  "ettari": 16.3,
+  "incendi": 3,
+  "tile": true,
+  "generato": "2026-12-15"
+}

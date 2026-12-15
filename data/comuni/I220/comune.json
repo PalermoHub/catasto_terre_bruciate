@@ -1,0 +1,17 @@
+{
+  "codice": "I220",
+  "nome": "Santa Lucia del Mela",
+  "bbox": [
+    15.25657,
+    38.02808,
+    15.36552,
+    38.17045
+  ],
+  "particelle": 22755,
+  "bruciate": 887,
+  "certe": 887,
+  "ettari": 196.8,
+  "incendi": 24,
+  "tile": true,
+  "generato": "2026-12-15"
+}

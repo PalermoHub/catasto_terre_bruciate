@@ -1,0 +1,17 @@
+{
+  "codice": "I174",
+  "nome": "Santa Cristina Gela",
+  "bbox": [
+    13.29965,
+    37.92808,
+    13.41184,
+    38.02439
+  ],
+  "particelle": 13458,
+  "bruciate": 4926,
+  "certe": 4926,
+  "ettari": 2007.1,
+  "incendi": 148,
+  "tile": true,
+  "generato": "2026-12-15"
+}

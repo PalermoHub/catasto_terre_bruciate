@@ -1,0 +1,17 @@
+{
+  "codice": "I224",
+  "nome": "Santa Margherita di Belice",
+  "bbox": [
+    12.96462,
+    37.63271,
+    13.07902,
+    37.7428
+  ],
+  "particelle": 22070,
+  "bruciate": 1419,
+  "certe": 1419,
+  "ettari": 300.4,
+  "incendi": 62,
+  "tile": true,
+  "generato": "2026-12-15"
+}
