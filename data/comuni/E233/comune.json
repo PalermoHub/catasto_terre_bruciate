@@ -1,0 +1,17 @@
+{
+  "codice": "E233",
+  "nome": "Gualtieri Sicamin\u00f2",
+  "bbox": [
+    15.30633,
+    38.10254,
+    15.36522,
+    38.17495
+  ],
+  "particelle": 7804,
+  "bruciate": 1250,
+  "certe": 1250,
+  "ettari": 240.2,
+  "incendi": 16,
+  "tile": true,
+  "generato": "2026-12-15"
+}

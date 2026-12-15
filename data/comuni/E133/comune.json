@@ -1,0 +1,17 @@
+{
+  "codice": "E133",
+  "nome": "Grammichele",
+  "bbox": [
+    14.5722,
+    37.18431,
+    14.6637,
+    37.2659
+  ],
+  "particelle": 22414,
+  "bruciate": 1343,
+  "certe": 1343,
+  "ettari": 230.8,
+  "incendi": 34,
+  "tile": true,
+  "generato": "2026-12-15"
+}

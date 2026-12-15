@@ -1,0 +1,17 @@
+{
+  "codice": "E149",
+  "nome": "Gratteri",
+  "bbox": [
+    13.9365,
+    37.9355,
+    14.01693,
+    38.01142
+  ],
+  "particelle": 7850,
+  "bruciate": 5142,
+  "certe": 5142,
+  "ettari": 2325.4,
+  "incendi": 25,
+  "tile": true,
+  "generato": "2026-12-15"
+}

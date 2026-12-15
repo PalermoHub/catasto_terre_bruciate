@@ -1,0 +1,17 @@
+{
+  "codice": "E366",
+  "nome": "Ispica",
+  "bbox": [
+    14.86103,
+    36.68594,
+    15.00783,
+    36.8249
+  ],
+  "particelle": 39962,
+  "bruciate": 339,
+  "certe": 339,
+  "ettari": 170.6,
+  "incendi": 10,
+  "tile": true,
+  "generato": "2026-12-15"
+}

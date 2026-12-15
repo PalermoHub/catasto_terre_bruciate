@@ -1,0 +1,17 @@
+{
+  "codice": "E209",
+  "nome": "Grotte",
+  "bbox": [
+    13.64917,
+    37.37527,
+    13.72993,
+    37.4611
+  ],
+  "particelle": 11277,
+  "bruciate": 276,
+  "certe": 276,
+  "ettari": 181.8,
+  "incendi": 31,
+  "tile": true,
+  "generato": "2026-12-15"
+}

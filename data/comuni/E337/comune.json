@@ -1,0 +1,17 @@
+{
+  "codice": "E337",
+  "nome": "Isnello",
+  "bbox": [
+    13.96252,
+    37.86795,
+    14.06038,
+    37.9549
+  ],
+  "particelle": 9170,
+  "bruciate": 1923,
+  "certe": 1923,
+  "ettari": 364.9,
+  "incendi": 33,
+  "tile": true,
+  "generato": "2026-12-15"
+}

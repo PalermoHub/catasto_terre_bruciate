@@ -1,0 +1,17 @@
+{
+  "codice": "E156",
+  "nome": "Gravina di Catania",
+  "bbox": [
+    15.0469,
+    37.53808,
+    15.07618,
+    37.56902
+  ],
+  "particelle": 6528,
+  "bruciate": 0,
+  "certe": 0,
+  "ettari": 0.0,
+  "incendi": 0,
+  "tile": false,
+  "generato": "2026-12-15"
+}

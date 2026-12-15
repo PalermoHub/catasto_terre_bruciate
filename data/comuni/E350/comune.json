@@ -1,0 +1,17 @@
+{
+  "codice": "E350",
+  "nome": "Isola delle Femmine",
+  "bbox": [
+    13.23384,
+    38.17739,
+    13.25917,
+    38.21257
+  ],
+  "particelle": 3899,
+  "bruciate": 368,
+  "certe": 368,
+  "ettari": 68.2,
+  "incendi": 6,
+  "tile": true,
+  "generato": "2026-12-15"
+}

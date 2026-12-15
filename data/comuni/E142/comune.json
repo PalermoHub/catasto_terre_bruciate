@@ -1,0 +1,17 @@
+{
+  "codice": "E142",
+  "nome": "Graniti",
+  "bbox": [
+    15.19534,
+    37.86022,
+    15.23171,
+    37.92056
+  ],
+  "particelle": 7114,
+  "bruciate": 1161,
+  "certe": 1161,
+  "ettari": 252.3,
+  "incendi": 23,
+  "tile": true,
+  "generato": "2026-12-15"
+}
