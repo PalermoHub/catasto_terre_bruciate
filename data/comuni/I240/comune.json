@@ -1,0 +1,17 @@
+{
+  "codice": "I240",
+  "nome": "Santa Maria di Licodia",
+  "bbox": [
+    14.85205,
+    37.58789,
+    14.94107,
+    37.67691
+  ],
+  "particelle": 16646,
+  "bruciate": 588,
+  "certe": 588,
+  "ettari": 85.2,
+  "incendi": 42,
+  "tile": true,
+  "generato": "2026-12-15"
+}

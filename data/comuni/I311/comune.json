@@ -1,0 +1,17 @@
+{
+  "codice": "I311",
+  "nome": "Santa Teresa di Riva",
+  "bbox": [
+    15.29737,
+    37.93202,
+    15.37998,
+    37.98446
+  ],
+  "particelle": 11000,
+  "bruciate": 1605,
+  "certe": 1605,
+  "ettari": 167.3,
+  "incendi": 35,
+  "tile": true,
+  "generato": "2026-12-15"
+}

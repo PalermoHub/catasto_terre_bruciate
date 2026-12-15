@@ -1,0 +1,17 @@
+{
+  "codice": "I254",
+  "nome": "Santa Marina Salina",
+  "bbox": [
+    14.84504,
+    38.53427,
+    14.87496,
+    38.57845
+  ],
+  "particelle": 11244,
+  "bruciate": 73,
+  "certe": 73,
+  "ettari": 2.3,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}

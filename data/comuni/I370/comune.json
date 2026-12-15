@@ -1,0 +1,17 @@
+{
+  "codice": "I370",
+  "nome": "Santo Stefano di Camastra",
+  "bbox": [
+    14.33825,
+    37.95578,
+    14.39218,
+    38.0209
+  ],
+  "particelle": 9295,
+  "bruciate": 3243,
+  "certe": 3243,
+  "ettari": 777.8,
+  "incendi": 16,
+  "tile": true,
+  "generato": "2026-12-15"
+}

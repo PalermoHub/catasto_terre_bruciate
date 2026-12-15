@@ -1,0 +1,17 @@
+{
+  "codice": "I290",
+  "nome": "Sant\u2019Angelo Muxaro",
+  "bbox": [
+    13.43382,
+    37.43418,
+    13.61648,
+    37.49572
+  ],
+  "particelle": 10417,
+  "bruciate": 2533,
+  "certe": 2533,
+  "ettari": 1894.3,
+  "incendi": 100,
+  "tile": true,
+  "generato": "2026-12-15"
+}

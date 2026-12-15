@@ -1,0 +1,17 @@
+{
+  "codice": "I283",
+  "nome": "Sant\u2019Angelo di Brolo",
+  "bbox": [
+    14.85778,
+    38.06188,
+    14.93123,
+    38.14471
+  ],
+  "particelle": 31554,
+  "bruciate": 2684,
+  "certe": 2684,
+  "ettari": 254.9,
+  "incendi": 35,
+  "tile": true,
+  "generato": "2026-12-15"
+}

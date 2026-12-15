@@ -1,0 +1,17 @@
+{
+  "codice": "I314",
+  "nome": "Santa Venerina",
+  "bbox": [
+    15.11777,
+    37.65028,
+    15.16885,
+    37.71203
+  ],
+  "particelle": 14002,
+  "bruciate": 136,
+  "certe": 136,
+  "ettari": 22.9,
+  "incendi": 20,
+  "tile": true,
+  "generato": "2026-12-15"
+}

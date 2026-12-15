@@ -1,0 +1,17 @@
+{
+  "codice": "I291",
+  "nome": "Santa Ninfa",
+  "bbox": [
+    12.7622,
+    37.73637,
+    12.93044,
+    37.82761
+  ],
+  "particelle": 19997,
+  "bruciate": 1803,
+  "certe": 1803,
+  "ettari": 813.1,
+  "incendi": 91,
+  "tile": true,
+  "generato": "2026-12-15"
+}

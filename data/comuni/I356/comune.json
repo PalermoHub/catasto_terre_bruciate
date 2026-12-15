@@ -1,0 +1,17 @@
+{
+  "codice": "I356",
+  "nome": "Santo Stefano Quisquina",
+  "bbox": [
+    13.45154,
+    37.53625,
+    13.57699,
+    37.65958
+  ],
+  "particelle": 14352,
+  "bruciate": 1725,
+  "certe": 1725,
+  "ettari": 1464.2,
+  "incendi": 88,
+  "tile": true,
+  "generato": "2026-12-15"
+}
