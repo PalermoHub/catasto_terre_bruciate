@@ -1,0 +1,17 @@
+{
+  "codice": "G522",
+  "nome": "Pettineo",
+  "bbox": [
+    14.2369,
+    37.91614,
+    14.32744,
+    37.99301
+  ],
+  "particelle": 7960,
+  "bruciate": 834,
+  "certe": 834,
+  "ettari": 1054.0,
+  "incendi": 16,
+  "tile": true,
+  "generato": "2026-12-15"
+}

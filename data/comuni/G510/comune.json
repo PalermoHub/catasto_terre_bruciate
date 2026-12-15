@@ -1,0 +1,17 @@
+{
+  "codice": "G510",
+  "nome": "Petralia Soprana",
+  "bbox": [
+    14.0665,
+    37.72227,
+    14.17592,
+    37.86053
+  ],
+  "particelle": 24362,
+  "bruciate": 5583,
+  "certe": 5583,
+  "ettari": 1632.4,
+  "incendi": 27,
+  "tile": true,
+  "generato": "2026-12-15"
+}

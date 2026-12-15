@@ -1,0 +1,17 @@
+{
+  "codice": "G543",
+  "nome": "Piana degli Albanesi",
+  "bbox": [
+    13.25464,
+    37.90976,
+    13.38551,
+    38.02795
+  ],
+  "particelle": 13778,
+  "bruciate": 3288,
+  "certe": 3288,
+  "ettari": 2653.9,
+  "incendi": 114,
+  "tile": true,
+  "generato": "2026-12-15"
+}

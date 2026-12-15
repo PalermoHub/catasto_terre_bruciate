@@ -1,0 +1,17 @@
+{
+  "codice": "G511",
+  "nome": "Petralia Sottana",
+  "bbox": [
+    13.89827,
+    37.58553,
+    14.11054,
+    37.91101
+  ],
+  "particelle": 21465,
+  "bruciate": 4398,
+  "certe": 4398,
+  "ettari": 1409.1,
+  "incendi": 37,
+  "tile": true,
+  "generato": "2026-12-15"
+}

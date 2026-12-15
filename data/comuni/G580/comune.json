@@ -1,0 +1,17 @@
+{
+  "codice": "G580",
+  "nome": "Piazza Armerina",
+  "bbox": [
+    14.18348,
+    37.2907,
+    14.52213,
+    37.51859
+  ],
+  "particelle": 68151,
+  "bruciate": 4899,
+  "certe": 4899,
+  "ettari": 3558.6,
+  "incendi": 214,
+  "tile": true,
+  "generato": "2026-12-15"
+}
