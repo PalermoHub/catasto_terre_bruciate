@@ -1,0 +1,17 @@
+{
+  "codice": "L658",
+  "nome": "Valverde",
+  "bbox": [
+    15.1058,
+    37.56379,
+    15.13638,
+    37.59564
+  ],
+  "particelle": 4831,
+  "bruciate": 255,
+  "certe": 255,
+  "ettari": 46.4,
+  "incendi": 1,
+  "tile": true,
+  "generato": "2026-12-15"
+}

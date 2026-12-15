@@ -1,0 +1,17 @@
+{
+  "codice": "L740",
+  "nome": "Ventimiglia di Sicilia",
+  "bbox": [
+    13.49038,
+    37.90307,
+    13.58809,
+    38.00714
+  ],
+  "particelle": 11318,
+  "bruciate": 922,
+  "certe": 922,
+  "ettari": 636.5,
+  "incendi": 25,
+  "tile": true,
+  "generato": "2026-12-15"
+}

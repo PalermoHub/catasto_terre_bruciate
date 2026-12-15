@@ -1,0 +1,17 @@
+{
+  "codice": "L828",
+  "nome": "Viagrande",
+  "bbox": [
+    15.08258,
+    37.59086,
+    15.11086,
+    37.65811
+  ],
+  "particelle": 7959,
+  "bruciate": 113,
+  "certe": 113,
+  "ettari": 28.8,
+  "incendi": 7,
+  "tile": true,
+  "generato": "2026-12-15"
+}

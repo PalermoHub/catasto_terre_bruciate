@@ -1,0 +1,17 @@
+{
+  "codice": "L519",
+  "nome": "Ustica",
+  "bbox": [
+    13.15163,
+    38.69073,
+    13.20072,
+    38.72077
+  ],
+  "particelle": 5757,
+  "bruciate": 0,
+  "certe": 0,
+  "ettari": 0.0,
+  "incendi": 0,
+  "tile": false,
+  "generato": "2026-12-15"
+}

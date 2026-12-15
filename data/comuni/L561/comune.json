@@ -1,0 +1,17 @@
+{
+  "codice": "L561",
+  "nome": "Valdina",
+  "bbox": [
+    15.35352,
+    38.18709,
+    15.37827,
+    38.21856
+  ],
+  "particelle": 3787,
+  "bruciate": 410,
+  "certe": 410,
+  "ettari": 29.0,
+  "incendi": 5,
+  "tile": true,
+  "generato": "2026-12-15"
+}

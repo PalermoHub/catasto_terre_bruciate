@@ -1,0 +1,17 @@
+{
+  "codice": "L735",
+  "nome": "Venetico",
+  "bbox": [
+    15.35694,
+    38.18286,
+    15.38842,
+    38.22365
+  ],
+  "particelle": 4794,
+  "bruciate": 744,
+  "certe": 744,
+  "ettari": 78.6,
+  "incendi": 6,
+  "tile": true,
+  "generato": "2026-12-15"
+}

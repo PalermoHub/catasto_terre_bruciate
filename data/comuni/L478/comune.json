@@ -1,0 +1,17 @@
+{
+  "codice": "L478",
+  "nome": "Tusa",
+  "bbox": [
+    14.18277,
+    37.94798,
+    14.28535,
+    38.02024
+  ],
+  "particelle": 18403,
+  "bruciate": 4569,
+  "certe": 4569,
+  "ettari": 1744.2,
+  "incendi": 23,
+  "tile": true,
+  "generato": "2026-12-15"
+}

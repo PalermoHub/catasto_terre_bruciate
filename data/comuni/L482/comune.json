@@ -1,0 +1,17 @@
+{
+  "codice": "L482",
+  "nome": "Ucria",
+  "bbox": [
+    14.84894,
+    37.98605,
+    14.91846,
+    38.06632
+  ],
+  "particelle": 14619,
+  "bruciate": 350,
+  "certe": 350,
+  "ettari": 85.2,
+  "incendi": 13,
+  "tile": true,
+  "generato": "2026-12-15"
+}

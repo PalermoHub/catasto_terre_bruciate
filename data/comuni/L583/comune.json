@@ -1,0 +1,17 @@
+{
+  "codice": "L583",
+  "nome": "Valguarnera Caropepe",
+  "bbox": [
+    14.37489,
+    37.48824,
+    14.4077,
+    37.53921
+  ],
+  "particelle": 8309,
+  "bruciate": 27,
+  "certe": 27,
+  "ettari": 3.8,
+  "incendi": 3,
+  "tile": true,
+  "generato": "2026-12-15"
+}

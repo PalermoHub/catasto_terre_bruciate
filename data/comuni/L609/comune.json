@@ -1,0 +1,17 @@
+{
+  "codice": "L609",
+  "nome": "Vallelunga Pratameno",
+  "bbox": [
+    13.73273,
+    37.67131,
+    13.88358,
+    37.74506
+  ],
+  "particelle": 11846,
+  "bruciate": 479,
+  "certe": 479,
+  "ettari": 352.0,
+  "incendi": 6,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "L837",
+  "nome": "Vicari",
+  "bbox": [
+    13.48759,
+    37.73354,
+    13.62771,
+    37.85043
+  ],
+  "particelle": 16907,
+  "bruciate": 4282,
+  "certe": 4282,
+  "ettari": 2288.3,
+  "incendi": 34,
+  "tile": true,
+  "generato": "2026-12-15"
+}

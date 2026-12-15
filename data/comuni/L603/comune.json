@@ -1,0 +1,17 @@
+{
+  "codice": "L603",
+  "nome": "Valledolmo",
+  "bbox": [
+    13.78999,
+    37.7205,
+    13.85987,
+    37.79193
+  ],
+  "particelle": 10734,
+  "bruciate": 998,
+  "certe": 998,
+  "ettari": 413.4,
+  "incendi": 10,
+  "tile": true,
+  "generato": "2026-12-15"
+}
