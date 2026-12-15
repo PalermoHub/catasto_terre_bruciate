@@ -1,0 +1,17 @@
+{
+  "codice": "C286",
+  "nome": "Castelvetrano",
+  "bbox": [
+    12.7147,
+    37.57695,
+    12.91661,
+    37.75247
+  ],
+  "particelle": 70559,
+  "bruciate": 1744,
+  "certe": 1744,
+  "ettari": 1241.1,
+  "incendi": 103,
+  "tile": true,
+  "generato": "2026-12-15"
+}

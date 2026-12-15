@@ -1,0 +1,17 @@
+{
+  "codice": "C210",
+  "nome": "Castelmola",
+  "bbox": [
+    15.23566,
+    37.84242,
+    15.28942,
+    37.88948
+  ],
+  "particelle": 9560,
+  "bruciate": 2661,
+  "certe": 2661,
+  "ettari": 534.6,
+  "incendi": 75,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "C135",
+  "nome": "Castellana Sicula",
+  "bbox": [
+    13.88403,
+    37.62909,
+    14.06695,
+    37.84
+  ],
+  "particelle": 13431,
+  "bruciate": 839,
+  "certe": 839,
+  "ettari": 570.9,
+  "incendi": 22,
+  "tile": true,
+  "generato": "2026-12-15"
+}

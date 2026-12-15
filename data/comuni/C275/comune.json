@@ -1,0 +1,17 @@
+{
+  "codice": "C275",
+  "nome": "Casteltermini",
+  "bbox": [
+    13.53416,
+    37.47182,
+    13.69638,
+    37.57477
+  ],
+  "particelle": 18926,
+  "bruciate": 3341,
+  "certe": 3341,
+  "ettari": 2709.8,
+  "incendi": 103,
+  "tile": true,
+  "generato": "2026-12-15"
+}

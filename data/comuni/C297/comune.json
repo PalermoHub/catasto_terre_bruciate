@@ -1,0 +1,17 @@
+{
+  "codice": "C297",
+  "nome": "Castiglione di Sicilia",
+  "bbox": [
+    14.99407,
+    37.75102,
+    15.22305,
+    37.90615
+  ],
+  "particelle": 28820,
+  "bruciate": 7401,
+  "certe": 7401,
+  "ettari": 3113.4,
+  "incendi": 221,
+  "tile": true,
+  "generato": "2026-12-15"
+}
