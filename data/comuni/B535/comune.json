@@ -1,0 +1,17 @@
+{
+  "codice": "B535",
+  "nome": "Campofiorito",
+  "bbox": [
+    13.22693,
+    37.72314,
+    13.29413,
+    37.78585
+  ],
+  "particelle": 5611,
+  "bruciate": 647,
+  "certe": 647,
+  "ettari": 333.9,
+  "incendi": 11,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "B533",
+  "nome": "Campofelice di Fitalia",
+  "bbox": [
+    13.45082,
+    37.78659,
+    13.55622,
+    37.84142
+  ],
+  "particelle": 5647,
+  "bruciate": 893,
+  "certe": 893,
+  "ettari": 410.3,
+  "incendi": 15,
+  "tile": true,
+  "generato": "2026-12-15"
+}

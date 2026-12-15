@@ -1,0 +1,17 @@
+{
+  "codice": "B537",
+  "nome": "Campofranco",
+  "bbox": [
+    13.65043,
+    37.43983,
+    13.75363,
+    37.5323
+  ],
+  "particelle": 8763,
+  "bruciate": 1981,
+  "certe": 1981,
+  "ettari": 892.5,
+  "incendi": 46,
+  "tile": true,
+  "generato": "2026-12-15"
+}

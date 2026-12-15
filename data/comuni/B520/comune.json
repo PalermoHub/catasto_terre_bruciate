@@ -1,0 +1,17 @@
+{
+  "codice": "B520",
+  "nome": "Campobello di Licata",
+  "bbox": [
+    13.8466,
+    37.16662,
+    13.97627,
+    37.29573
+  ],
+  "particelle": 27308,
+  "bruciate": 277,
+  "certe": 277,
+  "ettari": 253.2,
+  "incendi": 15,
+  "tile": true,
+  "generato": "2026-12-15"
+}

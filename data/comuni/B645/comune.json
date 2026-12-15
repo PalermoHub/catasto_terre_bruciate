@@ -1,0 +1,17 @@
+{
+  "codice": "B645",
+  "nome": "Capaci",
+  "bbox": [
+    13.22445,
+    38.14622,
+    13.25423,
+    38.18598
+  ],
+  "particelle": 6757,
+  "bruciate": 853,
+  "certe": 853,
+  "ettari": 139.6,
+  "incendi": 31,
+  "tile": true,
+  "generato": "2026-12-15"
+}

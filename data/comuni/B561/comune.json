@@ -1,0 +1,17 @@
+{
+  "codice": "B561",
+  "nome": "Camporotondo Etneo",
+  "bbox": [
+    14.98586,
+    37.53254,
+    15.02124,
+    37.57693
+  ],
+  "particelle": 3990,
+  "bruciate": 51,
+  "certe": 51,
+  "ettari": 10.1,
+  "incendi": 2,
+  "tile": true,
+  "generato": "2026-12-15"
+}

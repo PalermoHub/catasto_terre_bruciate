@@ -1,0 +1,17 @@
+{
+  "codice": "B532",
+  "nome": "Campofelice di Roccella",
+  "bbox": [
+    13.82124,
+    37.96724,
+    13.91997,
+    38.01181
+  ],
+  "particelle": 10639,
+  "bruciate": 131,
+  "certe": 131,
+  "ettari": 51.7,
+  "incendi": 4,
+  "tile": true,
+  "generato": "2026-12-15"
+}

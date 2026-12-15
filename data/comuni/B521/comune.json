@@ -1,0 +1,17 @@
+{
+  "codice": "B521",
+  "nome": "Campobello di Mazara",
+  "bbox": [
+    12.65406,
+    37.55933,
+    12.77333,
+    37.66252
+  ],
+  "particelle": 40657,
+  "bruciate": 99,
+  "certe": 99,
+  "ettari": 29.3,
+  "incendi": 2,
+  "tile": true,
+  "generato": "2026-12-15"
+}

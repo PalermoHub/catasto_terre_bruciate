@@ -1,0 +1,17 @@
+{
+  "codice": "B556",
+  "nome": "Camporeale",
+  "bbox": [
+    13.02912,
+    37.85683,
+    13.13665,
+    37.93171
+  ],
+  "particelle": 13747,
+  "bruciate": 501,
+  "certe": 501,
+  "ettari": 140.5,
+  "incendi": 8,
+  "tile": true,
+  "generato": "2026-12-15"
+}

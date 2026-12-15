@@ -1,0 +1,17 @@
+{
+  "codice": "B603",
+  "nome": "Canicattini Bagni",
+  "bbox": [
+    15.04008,
+    37.01428,
+    15.11476,
+    37.0585
+  ],
+  "particelle": 8818,
+  "bruciate": 140,
+  "certe": 140,
+  "ettari": 76.1,
+  "incendi": 9,
+  "tile": true,
+  "generato": "2026-12-15"
+}
