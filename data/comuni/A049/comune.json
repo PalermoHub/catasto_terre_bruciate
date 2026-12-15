@@ -1,0 +1,17 @@
+{
+  "codice": "A049",
+  "nome": "Acquaviva Platani",
+  "bbox": [
+    13.6672,
+    37.53936,
+    13.72718,
+    37.58784
+  ],
+  "particelle": 8000,
+  "bruciate": 179,
+  "certe": 179,
+  "ettari": 42.3,
+  "incendi": 7,
+  "tile": true,
+  "generato": "2026-12-15"
+}

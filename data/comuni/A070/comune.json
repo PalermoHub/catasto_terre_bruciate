@@ -1,0 +1,17 @@
+{
+  "codice": "A070",
+  "nome": "Agira",
+  "bbox": [
+    14.46567,
+    37.53446,
+    14.6759,
+    37.69109
+  ],
+  "particelle": 29490,
+  "bruciate": 1724,
+  "certe": 1724,
+  "ettari": 531.0,
+  "incendi": 37,
+  "tile": true,
+  "generato": "2026-12-15"
+}

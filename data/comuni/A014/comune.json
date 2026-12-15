@@ -1,0 +1,17 @@
+{
+  "codice": "A014",
+  "nome": "Acate",
+  "bbox": [
+    14.33673,
+    36.95031,
+    14.54403,
+    37.07535
+  ],
+  "particelle": 27015,
+  "bruciate": 1104,
+  "certe": 1104,
+  "ettari": 606.7,
+  "incendi": 48,
+  "tile": true,
+  "generato": "2026-12-15"
+}

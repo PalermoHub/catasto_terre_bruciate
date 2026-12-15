@@ -1,0 +1,17 @@
+{
+  "codice": "A026",
+  "nome": "Aci Castello",
+  "bbox": [
+    15.11572,
+    37.53454,
+    15.16932,
+    37.5804
+  ],
+  "particelle": 8789,
+  "bruciate": 282,
+  "certe": 282,
+  "ettari": 42.7,
+  "incendi": 11,
+  "tile": true,
+  "generato": "2026-12-15"
+}

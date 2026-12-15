@@ -1,0 +1,17 @@
+{
+  "codice": "A029",
+  "nome": "Aci Sant\u2019Antonio",
+  "bbox": [
+    15.09177,
+    37.5936,
+    15.13781,
+    37.65234
+  ],
+  "particelle": 12316,
+  "bruciate": 90,
+  "certe": 90,
+  "ettari": 21.6,
+  "incendi": 6,
+  "tile": true,
+  "generato": "2026-12-15"
+}

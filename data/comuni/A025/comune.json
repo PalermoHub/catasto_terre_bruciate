@@ -1,0 +1,17 @@
+{
+  "codice": "A025",
+  "nome": "Aci Bonaccorsi",
+  "bbox": [
+    15.0996,
+    37.58587,
+    15.11538,
+    37.60656
+  ],
+  "particelle": 2522,
+  "bruciate": 0,
+  "certe": 0,
+  "ettari": 0.0,
+  "incendi": 0,
+  "tile": false,
+  "generato": "2026-12-15"
+}

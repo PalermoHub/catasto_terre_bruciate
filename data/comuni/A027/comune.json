@@ -1,0 +1,17 @@
+{
+  "codice": "A027",
+  "nome": "Aci Catena",
+  "bbox": [
+    15.13006,
+    37.56282,
+    15.16023,
+    37.6205
+  ],
+  "particelle": 7914,
+  "bruciate": 844,
+  "certe": 844,
+  "ettari": 124.0,
+  "incendi": 8,
+  "tile": true,
+  "generato": "2026-12-15"
+}

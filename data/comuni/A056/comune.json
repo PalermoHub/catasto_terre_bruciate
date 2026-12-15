@@ -1,0 +1,17 @@
+{
+  "codice": "A056",
+  "nome": "Adrano",
+  "bbox": [
+    14.79168,
+    37.63197,
+    14.99407,
+    37.75099
+  ],
+  "particelle": 38287,
+  "bruciate": 1098,
+  "certe": 1098,
+  "ettari": 422.2,
+  "incendi": 82,
+  "tile": true,
+  "generato": "2026-12-15"
+}

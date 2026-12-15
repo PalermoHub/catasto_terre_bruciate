@@ -1,0 +1,17 @@
+{
+  "codice": "A028",
+  "nome": "Acireale",
+  "bbox": [
+    15.11514,
+    37.57356,
+    15.2,
+    37.68308
+  ],
+  "particelle": 32274,
+  "bruciate": 207,
+  "certe": 207,
+  "ettari": 83.9,
+  "incendi": 8,
+  "tile": true,
+  "generato": "2026-12-15"
+}
