@@ -1,0 +1,17 @@
+{
+  "codice": "C051",
+  "nome": "Castell\u2019Umberto",
+  "bbox": [
+    14.77939,
+    38.05407,
+    14.84848,
+    38.09595
+  ],
+  "particelle": 14146,
+  "bruciate": 995,
+  "certe": 995,
+  "ettari": 139.0,
+  "incendi": 40,
+  "tile": true,
+  "generato": "2026-12-15"
+}

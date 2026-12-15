@@ -1,0 +1,17 @@
+{
+  "codice": "C094",
+  "nome": "Castel di Lucio",
+  "bbox": [
+    14.26826,
+    37.83638,
+    14.32586,
+    37.92436
+  ],
+  "particelle": 6748,
+  "bruciate": 2122,
+  "certe": 2122,
+  "ettari": 1471.8,
+  "incendi": 9,
+  "tile": true,
+  "generato": "2026-12-15"
+}

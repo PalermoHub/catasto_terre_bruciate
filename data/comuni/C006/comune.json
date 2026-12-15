@@ -1,0 +1,17 @@
+{
+  "codice": "C006",
+  "nome": "Cassaro",
+  "bbox": [
+    14.90746,
+    37.0843,
+    15.00003,
+    37.11981
+  ],
+  "particelle": 6753,
+  "bruciate": 1926,
+  "certe": 1926,
+  "ettari": 818.0,
+  "incendi": 36,
+  "tile": true,
+  "generato": "2026-12-15"
+}

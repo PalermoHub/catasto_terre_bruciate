@@ -1,0 +1,17 @@
+{
+  "codice": "C130",
+  "nome": "Castellammare del Golfo",
+  "bbox": [
+    12.71618,
+    37.94906,
+    12.92121,
+    38.08216
+  ],
+  "particelle": 39171,
+  "bruciate": 6410,
+  "certe": 6410,
+  "ettari": 4691.3,
+  "incendi": 166,
+  "tile": true,
+  "generato": "2026-12-15"
+}

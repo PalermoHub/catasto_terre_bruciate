@@ -1,0 +1,17 @@
+{
+  "codice": "C091",
+  "nome": "Castel di Iudica",
+  "bbox": [
+    14.59069,
+    37.45254,
+    14.78208,
+    37.55957
+  ],
+  "particelle": 13992,
+  "bruciate": 84,
+  "certe": 84,
+  "ettari": 73.7,
+  "incendi": 4,
+  "tile": true,
+  "generato": "2026-12-15"
+}

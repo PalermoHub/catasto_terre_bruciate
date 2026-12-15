@@ -1,0 +1,17 @@
+{
+  "codice": "C067",
+  "nome": "Castelbuono",
+  "bbox": [
+    14.0428,
+    37.87488,
+    14.15735,
+    37.98759
+  ],
+  "particelle": 23710,
+  "bruciate": 1446,
+  "certe": 1446,
+  "ettari": 682.2,
+  "incendi": 24,
+  "tile": true,
+  "generato": "2026-12-15"
+}

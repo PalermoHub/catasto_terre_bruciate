@@ -1,0 +1,17 @@
+{
+  "codice": "C074",
+  "nome": "Casteldaccia",
+  "bbox": [
+    13.48743,
+    37.956,
+    13.60139,
+    38.06471
+  ],
+  "particelle": 21330,
+  "bruciate": 2309,
+  "certe": 2309,
+  "ettari": 1302.6,
+  "incendi": 28,
+  "tile": true,
+  "generato": "2026-12-15"
+}
