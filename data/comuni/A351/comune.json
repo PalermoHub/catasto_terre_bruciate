@@ -1,0 +1,17 @@
+{
+  "codice": "A351",
+  "nome": "Aragona",
+  "bbox": [
+    13.55937,
+    37.35321,
+    13.66303,
+    37.48842
+  ],
+  "particelle": 29495,
+  "bruciate": 595,
+  "certe": 595,
+  "ettari": 452.9,
+  "incendi": 26,
+  "tile": true,
+  "generato": "2026-12-15"
+}

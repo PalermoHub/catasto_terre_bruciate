@@ -1,0 +1,17 @@
+{
+  "codice": "A592",
+  "nome": "Balestrate",
+  "bbox": [
+    12.97683,
+    38.03247,
+    13.03734,
+    38.06567
+  ],
+  "particelle": 9730,
+  "bruciate": 685,
+  "certe": 685,
+  "ettari": 41.6,
+  "incendi": 5,
+  "tile": true,
+  "generato": "2026-12-15"
+}

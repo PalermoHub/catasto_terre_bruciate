@@ -1,0 +1,17 @@
+{
+  "codice": "A522",
+  "nome": "Avola",
+  "bbox": [
+    15.06696,
+    36.87493,
+    15.19016,
+    36.97383
+  ],
+  "particelle": 35079,
+  "bruciate": 2929,
+  "certe": 2929,
+  "ettari": 2024.7,
+  "incendi": 128,
+  "tile": true,
+  "generato": "2026-12-15"
+}

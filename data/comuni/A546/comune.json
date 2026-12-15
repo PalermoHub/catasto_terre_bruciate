@@ -1,0 +1,17 @@
+{
+  "codice": "A546",
+  "nome": "Bagheria",
+  "bbox": [
+    13.46479,
+    38.0354,
+    13.53311,
+    38.12002
+  ],
+  "particelle": 38632,
+  "bruciate": 956,
+  "certe": 956,
+  "ettari": 228.7,
+  "incendi": 35,
+  "tile": true,
+  "generato": "2026-12-15"
+}

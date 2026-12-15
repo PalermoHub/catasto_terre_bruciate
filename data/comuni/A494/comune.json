@@ -1,0 +1,17 @@
+{
+  "codice": "A494",
+  "nome": "Augusta",
+  "bbox": [
+    15.03245,
+    37.18232,
+    15.25776,
+    37.34471
+  ],
+  "particelle": 39218,
+  "bruciate": 1840,
+  "certe": 1840,
+  "ettari": 950.3,
+  "incendi": 19,
+  "tile": true,
+  "generato": "2026-12-15"
+}

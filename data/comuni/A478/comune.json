@@ -1,0 +1,17 @@
+{
+  "codice": "A478",
+  "nome": "Assoro",
+  "bbox": [
+    14.38845,
+    37.48834,
+    14.5388,
+    37.65987
+  ],
+  "particelle": 24034,
+  "bruciate": 2309,
+  "certe": 2309,
+  "ettari": 444.4,
+  "incendi": 42,
+  "tile": true,
+  "generato": "2026-12-15"
+}

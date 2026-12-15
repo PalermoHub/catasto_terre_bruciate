@@ -1,0 +1,17 @@
+{
+  "codice": "A638",
+  "nome": "Barcellona Pozzo Gotto",
+  "bbox": [
+    15.17075,
+    38.07444,
+    15.2738,
+    38.1837
+  ],
+  "particelle": 57409,
+  "bruciate": 4656,
+  "certe": 4656,
+  "ettari": 941.2,
+  "incendi": 80,
+  "tile": true,
+  "generato": "2026-12-15"
+}
