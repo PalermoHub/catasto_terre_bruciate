@@ -1,0 +1,17 @@
+{
+  "codice": "F900",
+  "nome": "Nissoria",
+  "bbox": [
+    14.38671,
+    37.63677,
+    14.51156,
+    37.74986
+  ],
+  "particelle": 18678,
+  "bruciate": 619,
+  "certe": 619,
+  "ettari": 299.7,
+  "incendi": 15,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "F892",
+  "nome": "Nicosia",
+  "bbox": [
+    14.2382,
+    37.63548,
+    14.5063,
+    37.86056
+  ],
+  "particelle": 42216,
+  "bruciate": 4402,
+  "certe": 4402,
+  "ettari": 2983.9,
+  "incendi": 80,
+  "tile": true,
+  "generato": "2026-12-15"
+}

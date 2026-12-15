@@ -1,0 +1,17 @@
+{
+  "codice": "F943",
+  "nome": "Noto",
+  "bbox": [
+    14.86822,
+    36.71129,
+    15.18313,
+    37.07651
+  ],
+  "particelle": 98578,
+  "bruciate": 5951,
+  "certe": 5951,
+  "ettari": 3233.7,
+  "incendi": 232,
+  "tile": true,
+  "generato": "2026-12-15"
+}

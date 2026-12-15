@@ -1,0 +1,17 @@
+{
+  "codice": "F890",
+  "nome": "Nicolosi",
+  "bbox": [
+    14.98721,
+    37.59711,
+    15.04964,
+    37.75102
+  ],
+  "particelle": 12954,
+  "bruciate": 1577,
+  "certe": 1577,
+  "ettari": 531.6,
+  "incendi": 53,
+  "tile": true,
+  "generato": "2026-12-15"
+}

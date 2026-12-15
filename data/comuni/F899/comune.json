@@ -1,0 +1,17 @@
+{
+  "codice": "F899",
+  "nome": "Niscemi",
+  "bbox": [
+    14.34201,
+    37.08351,
+    14.47684,
+    37.20501
+  ],
+  "particelle": 43241,
+  "bruciate": 1604,
+  "certe": 1604,
+  "ettari": 1470.0,
+  "incendi": 113,
+  "tile": true,
+  "generato": "2026-12-15"
+}

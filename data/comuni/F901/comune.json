@@ -1,0 +1,17 @@
+{
+  "codice": "F901",
+  "nome": "Nizza di Sicilia",
+  "bbox": [
+    15.32016,
+    37.98394,
+    15.41738,
+    38.04587
+  ],
+  "particelle": 5552,
+  "bruciate": 500,
+  "certe": 500,
+  "ettari": 52.7,
+  "incendi": 7,
+  "tile": true,
+  "generato": "2026-12-15"
+}
