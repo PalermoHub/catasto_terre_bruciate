@@ -1,0 +1,17 @@
+{
+  "codice": "F781",
+  "nome": "Motta Sant\u2019Anastasia",
+  "bbox": [
+    14.93341,
+    37.43017,
+    15.00245,
+    37.53659
+  ],
+  "particelle": 13390,
+  "bruciate": 508,
+  "certe": 508,
+  "ettari": 112.3,
+  "incendi": 4,
+  "tile": true,
+  "generato": "2026-12-15"
+}

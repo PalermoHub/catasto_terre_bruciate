@@ -1,0 +1,17 @@
+{
+  "codice": "F772",
+  "nome": "Motta Camastra",
+  "bbox": [
+    15.15476,
+    37.8673,
+    15.21766,
+    37.94006
+  ],
+  "particelle": 8862,
+  "bruciate": 2518,
+  "certe": 2518,
+  "ettari": 652.4,
+  "incendi": 32,
+  "tile": true,
+  "generato": "2026-12-15"
+}

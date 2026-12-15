@@ -1,0 +1,17 @@
+{
+  "codice": "F773",
+  "nome": "Motta d\u2019Affermo",
+  "bbox": [
+    14.27039,
+    37.95968,
+    14.33066,
+    38.01259
+  ],
+  "particelle": 9877,
+  "bruciate": 2892,
+  "certe": 2892,
+  "ettari": 391.6,
+  "incendi": 20,
+  "tile": true,
+  "generato": "2026-12-15"
+}

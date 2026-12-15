@@ -1,0 +1,17 @@
+{
+  "codice": "F830",
+  "nome": "Mussomeli",
+  "bbox": [
+    13.70889,
+    37.47318,
+    13.90651,
+    37.62979
+  ],
+  "particelle": 32246,
+  "bruciate": 570,
+  "certe": 570,
+  "ettari": 1186.2,
+  "incendi": 21,
+  "tile": true,
+  "generato": "2026-12-15"
+}

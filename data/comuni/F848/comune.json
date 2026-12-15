@@ -1,0 +1,17 @@
+{
+  "codice": "F848",
+  "nome": "Naso",
+  "bbox": [
+    14.7234,
+    38.08702,
+    14.81189,
+    38.15805
+  ],
+  "particelle": 25393,
+  "bruciate": 9292,
+  "certe": 9292,
+  "ettari": 1312.6,
+  "incendi": 76,
+  "tile": true,
+  "generato": "2026-12-15"
+}

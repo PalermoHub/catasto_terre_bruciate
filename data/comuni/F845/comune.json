@@ -1,0 +1,17 @@
+{
+  "codice": "F845",
+  "nome": "Naro",
+  "bbox": [
+    13.69669,
+    37.20386,
+    13.99422,
+    37.34772
+  ],
+  "particelle": 45025,
+  "bruciate": 1023,
+  "certe": 1023,
+  "ettari": 608.0,
+  "incendi": 113,
+  "tile": true,
+  "generato": "2026-12-15"
+}
