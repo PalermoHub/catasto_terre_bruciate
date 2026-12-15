@@ -1,0 +1,17 @@
+{
+  "codice": "F158",
+  "nome": "Messina",
+  "bbox": [
+    15.40802,
+    38.05551,
+    15.65308,
+    38.3015
+  ],
+  "particelle": 174750,
+  "bruciate": 38265,
+  "certe": 38265,
+  "ettari": 5973.3,
+  "incendi": 477,
+  "tile": true,
+  "generato": "2026-12-15"
+}

@@ -1,0 +1,17 @@
+{
+  "codice": "F147",
+  "nome": "Mer\u00ec",
+  "bbox": [
+    15.24143,
+    38.15088,
+    15.26505,
+    38.17344
+  ],
+  "particelle": 2359,
+  "bruciate": 30,
+  "certe": 30,
+  "ettari": 3.1,
+  "incendi": 3,
+  "tile": true,
+  "generato": "2026-12-15"
+}

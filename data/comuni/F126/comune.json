@@ -1,0 +1,17 @@
+{
+  "codice": "F126",
+  "nome": "Menfi",
+  "bbox": [
+    12.88687,
+    37.53876,
+    13.04838,
+    37.67699
+  ],
+  "particelle": 35458,
+  "bruciate": 2631,
+  "certe": 2631,
+  "ettari": 1429.6,
+  "incendi": 127,
+  "tile": true,
+  "generato": "2026-12-15"
+}
