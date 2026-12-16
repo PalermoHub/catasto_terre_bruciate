@@ -1,3 +1,4 @@
+import { incorniciata, linkCondivisione } from './link.js';
 import { alterna, scuro, sulCambio } from './tema.js';
 
 // Strumenti della mappa: la barra a vetro (navigazione, livelli, strumenti), il logo e i crediti.
@@ -34,11 +35,14 @@ const avvisa = (testo) => {
   t.timer = setTimeout(() => t.classList.remove('on'), 2500);
 };
 async function condividiVista() {
-  const url = location.href;
+  const url = linkCondivisione();
   if (navigator.share && matchMedia('(pointer: coarse)').matches) {
     try { await navigator.share({ title: document.title, url }); return; } catch (e) { if (e.name === 'AbortError') return; }
   }
-  try { await navigator.clipboard.writeText(url); avvisa('Link copiato'); } catch { avvisa('Copia l’indirizzo dalla barra del browser'); }
+  try { await navigator.clipboard.writeText(url); avvisa('Link copiato'); } catch {
+    // in iframe la barra del browser non ha lo stato della mappa: il link va mostrato
+    if (incorniciata()) prompt('Copia il link', url); else avvisa('Copia l’indirizzo dalla barra del browser');
+  }
 }
 
 /**

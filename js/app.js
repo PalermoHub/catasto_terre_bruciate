@@ -1,3 +1,4 @@
+import { linkCondivisione } from './link.js';
 import { VINCOLI, scadenza, avvenuto, attivo, stato, nomeFoglio, scomponi, riferimento, cerca, incendiDi, anniBruciati, diBordo } from './regole.js';
 import { dentro, distanzaBordo, metriPerPixel } from './geo.js';
 import { creaRicerca, leggiPanoramica, comuneDi, apriComune } from './comuni.js';
@@ -430,7 +431,7 @@ function mostra(r) {
   }
   const copia = nodo('button', 'Copia il link alla particella');
   copia.type = 'button';
-  copia.onclick = async () => { await navigator.clipboard.writeText(location.href.replace(/&map=[^&]*/, '')); copia.textContent = 'Link copiato'; };
+  copia.onclick = async () => { await navigator.clipboard.writeText(linkCondivisione().replace(/&map=[^&]*/, '')); copia.textContent = 'Link copiato'; };
   corpo.push(copia);
   $('#scheda').replaceChildren(...corpo);
   inVista();
