@@ -661,7 +661,7 @@ function statoDati() {
 
 $('#comune').textContent = comune.nome;
 $('#titolo').textContent = comune.nome;
-document.title = `${comune.nome} · Catasto delle terre bruciate`;
+document.title = `${comune.nome} · Catasto dei soprassuoli percorsi dal fuoco`;
 leggiCommissariati().then((elenco) => $('#adempimento').replaceChildren(riquadroStato(elenco, CODICE)))
   .catch(() => $('#adempimento').replaceChildren(nodo('p', 'Elenco dei commissariati non caricato.', 'allarme')));
 riepilogo();

@@ -1,4 +1,4 @@
-# Catasto delle terre bruciate · Sicilia
+# Catasto dei soprassuoli percorsi dal fuoco · Sicilia
 
 Mappa delle particelle catastali percorse dal fuoco e dei vincoli che possono essere attivi (L. 353/2000, art. 10).
 **Non è una certificazione:** il vincolo va confermato con il catasto incendi approvato dal Comune.

@@ -105,7 +105,7 @@ export function controlloBarra({ riquadro, opzioniVista = { padding: MARGINI }, 
   // Testata: logo (al centro a barra chiusa) e titolo; il pulsante apre e chiude la barra.
   const testa = Object.assign(document.createElement('div'), { className: 'bm-testa' });
   testa.innerHTML = '<span class="bm-logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2c.8 3.6 5 5.6 5 10.6A5 5 0 0 1 7 13c0-2.2 1-3.6 2.2-4.6.1 1.6.9 2.6 1.9 2.8C11.2 8 10.3 5.2 12 2z" fill="currentColor" stroke="none"/></svg></span>'
-    + '<span class="bm-et bm-tit"><strong>Terre bruciate</strong></span>';
+    + '<span class="bm-et bm-tit"><strong>Soprassuoli percorsi dal fuoco</strong></span>';
   const esp = Object.assign(document.createElement('button'), { type: 'button', className: 'bm-lato' });
   esp.setAttribute('aria-controls', 'barra-mappa');
   esp.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONE.freccia}</svg>`;

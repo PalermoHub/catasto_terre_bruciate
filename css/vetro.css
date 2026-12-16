@@ -69,7 +69,7 @@
 .bm-logo { flex: none; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: rgb(240 160 48 / .24); color: #c8590f; transition: opacity .15s; }
 .bm-logo svg { width: 1.25rem; height: 1.25rem; }
 .bm-tit { display: flex; flex-direction: column; line-height: 1.15; }
-.bm-tit strong { font-size: var(--t-m); font-weight: 600; letter-spacing: -.01em; }
+.bm-tit strong { font-size: var(--t-m); font-weight: 600; letter-spacing: -.01em; white-space: normal; }
 .barra-mappa .bm-testa .bm-lato { position: static; flex: none; margin-left: auto; width: 2rem; height: 2rem; border-radius: 50%; justify-content: center; padding: 0; }
 .barra-mappa .bm-testa .bm-lato svg { width: 1rem; height: 1rem; color: var(--mute); transition: color .15s, transform .2s, opacity .15s; }
 .barra-mappa.esteso .bm-lato svg { transform: rotate(180deg); }
