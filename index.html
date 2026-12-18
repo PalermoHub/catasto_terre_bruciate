@@ -92,6 +92,7 @@
     <nav class="informazioni" aria-label="Informazioni" hidden>
       <button type="button" data-info="p-metodo">Metodo</button>
       <button type="button" data-info="p-legge">La legge</button>
+      <button type="button" data-info="p-procedura">Procedura</button>
       <button type="button" data-info="p-guida">Guida</button>
       <button type="button" data-info="p-fonti">Fonte dati</button>
     </nav>
@@ -152,6 +153,7 @@
     <div role="tablist" aria-label="Informazioni">
       <button type="button" role="tab" id="t-metodo" aria-controls="p-metodo">Metodo</button>
       <button type="button" role="tab" id="t-legge" aria-controls="p-legge">La legge</button>
+      <button type="button" role="tab" id="t-procedura" aria-controls="p-procedura">Procedura</button>
       <button type="button" role="tab" id="t-guida" aria-controls="p-guida">Guida</button>
       <button type="button" role="tab" id="t-fonti" aria-controls="p-fonti">Fonte dati</button>
       <button type="button" role="tab" id="t-credits" aria-controls="p-credits">Credits</button>
@@ -253,6 +255,156 @@
       <p>Vietano le azioni che possono innescare un incendio, con multe e, per le attività turistiche, la revoca della licenza. Valgono anche dove nulla è ancora bruciato e la mappa non li rappresenta.</p>
 
       <p class="avviso">Questa spiegazione semplifica: non è un parere legale. Possono aggiungersi norme regionali e comunali.</p>
+    </section>
+
+    <section role="tabpanel" id="p-procedura" aria-labelledby="t-procedura" hidden>
+      <h2>Dall’incendio al catasto: chi fa che cosa, e quando</h2>
+      <p>La Regione Siciliana rileva e pubblica i <strong>perimetri</strong> degli incendi. Il <strong>catasto degli incendi</strong>, cioè l’elenco dei terreni sui quali scattano i divieti, lo approva però il <strong>Comune</strong>. Questa scheda ricostruisce i passaggi dalle fonti ufficiali. Il Piano regionale antincendio boschivo è citato come «Piano AIB» (<a href="https://www.regione.sicilia.it/system/files/2023-08/Piano%20AIB%202023-2025%20FINALE%2022.06.23.pdf" rel="noopener" target="_blank">Piano AIB 2023–2025, Comando del Corpo Forestale della Regione Siciliana</a>, PDF di 214 pagine; i numeri di pagina sono quelli stampati nel documento).</p>
+
+      <table class="leggibile">
+        <thead><tr><th>Fase</th><th>Chi</th><th>Quando</th></tr></thead>
+        <tbody>
+          <tr><td>1. Incendio e spegnimento</td><td>Corpo Forestale (CFRS), Vigili del Fuoco, Protezione Civile</td><td>Campagna AIB dal 15 giugno</td></tr>
+          <tr><td>2. Rilievo del perimetro</td><td>Distaccamenti Forestali</td><td>Dopo l’evento</td></tr>
+          <tr><td>3. Validazione</td><td>Referente provinciale SIF</td><td>Dopo il rilievo</td></tr>
+          <tr><td>4. Pubblicazione</td><td>CFRS, sul Sistema Informativo Forestale</td><td>45 giorni dall’evento (Piano) · 1° aprile (portale)</td></tr>
+          <tr><td>5. Dal CFRS al Comune</td><td>Ispettorato Ripartimentale, Comune</td><td>A richiesta</td></tr>
+          <tr><td>6. Catasto comunale</td><td>Comune</td><td>Aggiornato ogni anno</td></tr>
+          <tr><td>7. Controllo e poteri sostitutivi</td><td>CFRS, Regione</td><td>Se il Comune non provvede</td></tr>
+          <tr><td>8. Vincoli sul terreno</td><td>Chiunque possieda o usi l’area</td><td>3, 5, 10 e 15 anni</td></tr>
+        </tbody>
+      </table>
+
+      <h3>1. L’incendio e lo spegnimento</h3>
+      <ul>
+        <li>Il Comando del Corpo Forestale della Regione Siciliana (CFRS) gestisce la Sala Operativa Regionale e attiva la <strong>SOUP</strong> (Sala Operativa Unificata Permanente), che coordina tutte le componenti del sistema antincendio, i Centri Operativi Provinciali e il numero verde 1515. Piano AIB, cap. 4, pp. 22–23.</li>
+        <li>La SOUP si attiva «di norma» dal <strong>15 giugno</strong> di ogni anno (art. 7, comma 3, L. 353/2000; art. 34 ter, comma 3, L.R. 16/1996). Piano AIB, p. 156.</li>
+        <li>Il periodo di cautela per accendere fuochi nei boschi va dal 15 giugno al 15 ottobre e può essere anticipato o posticipato fino a 30 giorni con decreto del Dirigente Generale del CFRS. Quello di massima pericolosità va dal 15 luglio al 15 settembre. Piano AIB, p. 140.</li>
+        <li>Partecipano allo spegnimento anche i Vigili del Fuoco e il Dipartimento regionale della Protezione Civile, sulla base di convenzioni. Il Piano ricorda che la campagna comincia «tradizionalmente» il 15 giugno, ma già a maggio il numero di incendi sale (cap. 8, pp. 94–95).</li>
+      </ul>
+
+      <h3>2. Il rilievo del perimetro</h3>
+      <ul>
+        <li>Il rilievo spetta al personale dei <strong>Distaccamenti Forestali</strong>, con qualifica di polizia giudiziaria, coordinato dai <strong>Referenti provinciali del SIF</strong>. Piano AIB, §7.5.1, p. 88.</li>
+        <li>Si cammina lungo il bordo dell’area bruciata («camminamento» o <em>trekking</em>) con un GPS <strong>non differenziale</strong> collegato a un tablet o palmare. Un’applicazione genera il poligono, che va caricato nella banca dati del SIF. Piano AIB, cap. 14, p. 199.</li>
+        <li>Il Piano scrive che nei rilievi delle aree bruciate «non occorre precisione submetrica» e prevede di affiancare al GPS droni e immagini satellitari (linea di intervento 5C, cap. 14.4, pp. 198–199).</li>
+        <li>Il portale del SIF precisa che le aree sono rilevate «per finalità interne» con GPS non differenziale e che <strong>non sostituiscono il rilievo topografico</strong> necessario per apporre un vincolo sulla singola particella. <a href="https://sif.regione.sicilia.it/ilportale/home/-/asset_publisher/yO9haabonZib/content/catasto-incendi-nuove-modalita-di-rilascio-file-vettoriali-" rel="noopener" target="_blank">Comunicato «Catasto Incendi – Nuove modalità di rilascio file vettoriali»</a>, 8 marzo 2022.</li>
+      </ul>
+
+      <h3>3. La validazione</h3>
+      <ul>
+        <li>Quando la Sala Operativa chiude l’incendio, l’applicativo GE.DI. lo passa al Distaccamento competente. Il Distaccamento disegna il perimetro e lo invia al Referente provinciale SIF, che ne <strong>valida le geometrie</strong>. Piano AIB, §7.3, p. 85.</li>
+        <li>Una volta validato, il perimetro entra in automatico nella banca dati del SIF e quindi nel WebGIS. Lo stesso passaggio è descritto al cap. 8 (p. 94): rilievo in campo, invio telematico all’Ispettorato Ripartimentale delle Foreste, controllo e validazione.</li>
+        <li>La funzione di «perimetrazione delle aree percorse dal fuoco, relativa validazione e successiva pubblicazione sul SIF» è tra i compiti del CFRS elencati nel Piano AIB, cap. 4, p. 23.</li>
+      </ul>
+
+      <h3>4. La pubblicazione</h3>
+      <ul>
+        <li>Il Piano riferisce che il D.L. 120/2021, convertito dalla L. 155/2021, affida ai Corpi forestali delle regioni a statuto speciale il compito di rendere disponibili le perimetrazioni su cartografia in formato <em>shapefile</em> sul SIF <strong>entro 45 giorni dalla data dell’evento</strong>. Piano AIB, cap. 14, p. 199. Per il testo di legge: <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto-legge:2021-09-08;120" rel="noopener" target="_blank">D.L. 8 settembre 2021, n. 120</a> e <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-11-08;155" rel="noopener" target="_blank">L. 8 novembre 2021, n. 155</a>.</li>
+        <li>Il portale del SIF, invece, dice che i perimetri sono «resi disponibili entro il giorno 1 aprile dell’anno successivo a quello di riferimento», sempre ai sensi dell’art. 3 del D.L. 120/2021. <a href="https://sif.regione.sicilia.it/ilportale/home/-/asset_publisher/yO9haabonZib/content/rilascio-poligoni-aree-boscate-percorse-dal-fuoco-avviso" rel="noopener" target="_blank">Avviso «Rilascio poligoni aree boscate percorse dal fuoco»</a>, 26 gennaio 2022.</li>
+        <li><em>Interpretazione nostra:</em> le due scadenze non si escludono. La prima riguarda ogni singolo evento, la seconda il quadro completo dell’anno. Nessuna delle due fonti lo spiega, quindi non è una certezza.</li>
+        <li>I perimetri si consultano sul <a href="https://sifweb.regione.sicilia.it/portalsif/apps/webappviewer/index.html?id=02da7ecfecc84a0c9ea38fc2ac85e4d4" rel="noopener" target="_blank">WebGIS «Catasto Incendi» del SIF</a>. Questa mappa parte dagli stessi perimetri.</li>
+      </ul>
+
+      <h3>5. Dal Corpo Forestale al Comune</h3>
+      <ul>
+        <li>Per aiutare i Comuni il SIF offre un WebGIS dedicato al «Supporto ai Comuni per la realizzazione del Catasto incendi». Piano AIB, §7.5.2, p. 89.</li>
+        <li>I file vettoriali (shapefile) si ottengono con <strong>richiesta formale al Servizio Ispettorato Ripartimentale delle Foreste</strong> competente per territorio, come stabilito dalla Dipartimentale prot. 20555/2022. Sono destinati in particolare ai Comuni impegnati nelle procedure dell’art. 10 della L. 353/2000. <a href="https://sif.regione.sicilia.it/ilportale/home/-/asset_publisher/yO9haabonZib/content/catasto-incendi-nuove-modalita-di-rilascio-file-vettoriali-" rel="noopener" target="_blank">Comunicato dell’8 marzo 2022</a>.</li>
+        <li>Per il comma 2 dell’art. 10 i Comuni possono anche chiedere supporto tecnico alla Regione o ad altri soggetti con le capacità necessarie, senza nuovi oneri per la finanza pubblica (parte aggiunta dalla riforma del 2021, tra doppie parentesi nel testo della scheda «La legge»).</li>
+      </ul>
+
+      <h3>6. Il catasto comunale</h3>
+      <p>L’art. 10, comma 2, della L. 353/2000 (<a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-11-21;353~art10!vig=" rel="noopener" target="_blank">testo vigente su Normattiva</a>) fissa questi passaggi.</p>
+      <ol>
+        <li>Il Comune <strong>censisce, con un apposito catasto, i soprassuoli percorsi dal fuoco nell’ultimo quinquennio</strong>, avvalendosi anche dei rilievi del Corpo forestale.</li>
+        <li>Il catasto è <strong>aggiornato ogni anno</strong>.</li>
+        <li>L’elenco è esposto per <strong>30 giorni</strong> all’albo pretorio, per le osservazioni di chiunque.</li>
+        <li>Il Comune valuta le osservazioni e approva gli elenchi definitivi e le perimetrazioni entro i <strong>60 giorni</strong> successivi.</li>
+        <li>Un vincolo si cancella dall’elenco solo quando il suo periodo è trascorso.</li>
+      </ol>
+      <p>Nella Regione Siciliana la norma nazionale si applica «in quanto compatibile» in forza dell’art. 3, comma 1-ter, della L.R. 16/1996 (come integrato dalla L.R. 14/2006), dopo l’abrogazione dell’art. 39 della stessa L.R. 16/1996, che prevedeva un catasto regionale curato dagli Ispettorati. Piano AIB, §1.4 «Normativa regionale», pp. 11–12. Il Piano elenca il catasto fra i compiti dei Comuni (§4.6.1, p. 28) e ricorda che la riforma del 2021 ne ha reso «più stringenti modalità e tempi» (§7.5.2, p. 88).</p>
+      <p class="avviso">Il comma 2 prevede il censimento «entro novanta giorni dalla data di approvazione del piano regionale» di cui all’art. 3. È un termine ormai storico: oggi conta l’aggiornamento annuale. Il Piano AIB non indica una data annuale uguale per tutti i Comuni, e nemmeno noi l’abbiamo trovata.</p>
+
+      <h3>Quali terreni entrano nel catasto: conta il soprassuolo, non il piano regolatore</h3>
+      <ul>
+        <li>L’art. 10, comma 1, parla di «zone boscate» e «pascoli» i cui <strong>soprassuoli</strong> siano stati percorsi dal fuoco, e il comma 2 chiede di censire i «soprassuoli» percorsi dal fuoco. Il riferimento è alla copertura reale del terreno, non alla zona del piano regolatore. <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-11-21;353~art10!vig=" rel="noopener" target="_blank">L. 353/2000, art. 10</a>.</li>
+        <li>In Sicilia il bosco si definisce con il D.Lgs. 34/2018, recepito dall’art. 12 della L.R. 2/2021: superficie con vegetazione forestale arborea di almeno 2.000 m², larghezza media di almeno 20 m e copertura arborea superiore al 20%. Sono assimilate a bosco, tra le altre, le aree forestali temporaneamente prive di copertura per incendi. Piano AIB, §2.1, pp. 12–13.</li>
+        <li><em>Conseguenza (nostra lettura, non scritta in questi termini nelle fonti):</em> un terreno classificato «agricolo» o «verde» dal piano regolatore, ma che era bosco o pascolo di fatto, rientra. Un coltivo bruciato accanto a un bosco può stare dentro il perimetro dell’incendio senza essere vincolabile.</li>
+        <li>Gli strumenti urbanistici contano per un solo divieto: quello di edificare per 10 anni non vale se la costruzione era già prevista dagli strumenti urbanistici vigenti prima dell’incendio. Nei Comuni senza piano regolatore è vietata per 10 anni ogni edificazione su area boscata percorsa dal fuoco (art. 10, comma 1).</li>
+        <li>I Comuni devono inoltre tener conto del rischio di incendio boschivo del Piano AIB nella pianificazione urbanistica. Piano AIB, §4.6.1, p. 28.</li>
+        <li>Chi verifica se il soprassuolo bruciato fosse bosco o pascolo? Le fonti lette non lo dicono. Dato che il catasto è del Comune, è verosimile che spetti al Comune, ma non è dimostrato: per un caso concreto chiedi al Comune o a un tecnico. Non ho trovato giurisprudenza sui casi dubbi.</li>
+      </ul>
+
+      <h3>7. Controllo e poteri sostitutivi</h3>
+      <ul>
+        <li>Dopo il D.L. 120/2021 la <strong>Regione può intervenire al posto del Comune</strong> inerte. La vigilanza sul rispetto degli adempimenti è affidata al Comando Unità Forestali, Ambientali e Agroalimentari dell’Arma dei Carabinieri e ai Corpi forestali delle regioni a statuto speciale. Piano AIB, §7.5.2, p. 88.</li>
+        <li>Il CFRS ha dato impulso ai propri uffici periferici con disposizioni che hanno creato «un sistema di monitoraggio costante» per far rispettare la norma (ivi).</li>
+        <li>I Comuni commissariati per questo adempimento sono nell’Allegato A del <a href="https://www.regione.sicilia.it/istituzioni/servizi-informativi/decreti-e-direttive/n-107serv-3-10032026" rel="noopener" target="_blank">D.A. 107/S.3/2026</a>, che la mappa mostra.</li>
+      </ul>
+
+      <h3>8. I vincoli sul terreno</h3>
+      <p>Una volta bruciato il soprassuolo, i divieti dell’art. 10, comma 1, decorrono dall’incendio. La tabella è nella scheda «La legge». In sintesi:</p>
+      <ul>
+        <li><strong>15 anni</strong>: stessa destinazione d’uso; il vincolo va richiamato negli atti di compravendita, pena la nullità.</li>
+        <li><strong>10 anni</strong>: niente nuovi edifici o infrastrutture, pascolo e caccia (questi ultimi solo nei boschi).</li>
+        <li><strong>5 anni</strong>: niente rimboschimento o ingegneria ambientale con fondi pubblici, salvo autorizzazione.</li>
+        <li><strong>3 anni</strong>: niente raccolta dei prodotti del sottobosco.</li>
+      </ul>
+      <p>Il vincolo discende dalla legge, non dall’elenco: il catasto comunale lo rende conoscibile e opponibile a chi compra o costruisce. Per questo la mappa lo chiama sempre «potenziale».</p>
+
+      <h3>Altre fonti che un Comune può consultare</h3>
+      <p>La fonte ufficiale dei perimetri è il Corpo Forestale (fasi 4 e 5). Esistono altre fonti, ma nessuna norma che ho trovato le indica come sostitute: servono come controllo incrociato.</p>
+      <table class="leggibile">
+        <thead><tr><th>Fonte</th><th>Che cosa offre</th><th>Limiti</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><a href="https://forest-fire.emergency.copernicus.eu/about-effis/technical-background/rapid-damage-assessment" rel="noopener" target="_blank">EFFIS (Copernicus)</a>, sistema europeo sugli incendi</td>
+            <td>Perimetri delle aree bruciate da satellite (MODIS e Sentinel-2), scaricabili. Si vedano la <a href="https://data.effis.emergency.copernicus.eu/effis/reports-and-publications/effis-related-publications/effis-userguide-23.pdf" rel="noopener" target="_blank">guida utente</a> e il <a href="https://data.europa.eu/data/datasets/022cdeed-159f-407d-be18-0dface69ef92?locale=en" rel="noopener" target="_blank">dataset su data.europa.eu</a>.</td>
+            <td>Fino al 2018 la soglia era di circa 30 ettari; con Sentinel-2 si vedono anche incendi più piccoli, ma la soglia effettiva dipende da prodotto e regione. Il contorno è un’estrazione automatica. Licenza: vanno citati EFFIS e Copernicus; il testo ufficiale delle condizioni non l’ho trovato.</td>
+          </tr>
+          <tr>
+            <td>Copernicus EMS, mappatura rapida (<a href="https://mapping.emergency.copernicus.eu/news/wildfire-in-tuscany-italy-emsr873/" rel="noopener" target="_blank">esempio</a>)</td>
+            <td>Delimitazione dell’area bruciata e stima dei danni, in geopdf, immagine e vettoriale (shapefile).</td>
+            <td>Solo per eventi gravi, attivata su richiesta (in Italia tramite la <a href="https://www.protezionecivile.gov.it/it/notizia/incendi-nell-area-aquilana--attivato-il-programma-copernicus/" rel="noopener" target="_blank">Protezione Civile</a>). Il perimetro è estratto con un indice radiometrico e controllato su immagini precedenti, senza verifica a terra.</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.isprambiente.gov.it/files2026/attivita/ecosistemiedincendiboschivi_20225_signed.pdf" rel="noopener" target="_blank">ISPRA</a>, rapporto «Ecosistemi terrestri e incendi boschivi in Italia: Anno 2025»</td>
+            <td>Un dataset vettoriale di aree bruciate (BA-ITE), basato sull’indice NBR e su rilievi con drone.</td>
+            <td>Non ho verificato se i poligoni siano scaricabili né la licenza.</td>
+          </tr>
+          <tr>
+            <td>Droni e immagini satellitari del Corpo Forestale</td>
+            <td>Linea di intervento 5C del Piano AIB (cap. 14.4, pp. 198–199) per perimetrare con droni e satelliti.</td>
+            <td>È un programma del Corpo Forestale, non un servizio già offerto ai Comuni.</td>
+          </tr>
+        </tbody>
+      </table>
+      <ul>
+        <li><strong>Vigili del Fuoco:</strong> il Piano AIB (§4.5.3, pp. 26–27) li descrive come impegnati nella lotta attiva e nel supporto alla SOUP, in base all’accordo di programma con la Regione. Non li indica come fornitori di perimetri ai Comuni: il perimetro lo rilevano i Distaccamenti Forestali (§7.5.1).
+          <ul>
+            <li><em>Rapporto di intervento:</em> i Vigili del Fuoco compilano per ogni intervento una relazione con i dati principali e una breve descrizione (<a href="https://www.vigilfuoco.it/come-fare/richiesta-di-accesso-ai-rapporti-di-intervento" rel="noopener" target="_blank">pagina nazionale</a>). Un Comune può chiederne copia: il <a href="https://www.vigilfuoco.it/comando-vvf-modena/richiesta-di-accesso-ai-rapporti-di-intervento" rel="noopener" target="_blank">Comando di Modena</a> cita i Comuni tra gli enti ammessi, su carta intestata. La richiesta è motivata, ai sensi della L. 241/1990, e va fatta al Comando competente o dal portale <a href="https://corpodigitale.vigilfuoco.it" rel="noopener" target="_blank">corpodigitale.vigilfuoco.it</a>, indicando data e luogo esatti.</li>
+            <li><em>Limiti:</em> non si rilascia copia se c’è un’indagine in corso o se l’hanno già chiesta gli organi di polizia giudiziaria. Non ho trovato fonti che dicano se il rapporto di un incendio boschivo riporti la superficie bruciata o un perimetro, né se i Vigili del Fuoco intervengano su tutti gli incendi boschivi siciliani.</li>
+            <li><em>A che cosa può servire (nostra lettura):</em> a datare e localizzare un incendio che manca nel SIF, per chiedere al Corpo Forestale di verificarlo. Non è un perimetro validato.</li>
+          </ul>
+        </li>
+        <li><strong>Valore:</strong> per un catasto con effetti giuridici (vincoli, nullità degli atti) non ho trovato norme che ammettano EFFIS, Copernicus o ISPRA come fonte. Restano utili per controllare un perimetro o scoprire un incendio non ancora pubblicato dal SIF.</li>
+      </ul>
+
+      <h3>Che cosa cambia per chi usa questa mappa</h3>
+      <ul>
+        <li>I perimetri sono quelli della fase 4. Un contorno rilevato a piedi con GPS non coincide al metro con le particelle catastali: da qui i «contatti di bordo» (scheda «Metodo»).</li>
+        <li>Fa fede il <strong>catasto approvato dal Comune</strong> (fase 6), non questa mappa. Prima di una compravendita o di un lavoro, chiedi al Comune e, per la precisione sul terreno, a un tecnico.</li>
+        <li>Un incendio può non essere ancora pubblicato, o il Comune può non aver ancora approvato l’elenco: la mappa non lo sa.</li>
+      </ul>
+
+      <h3>Fonti</h3>
+      <ul>
+        <li><a href="https://www.regione.sicilia.it/system/files/2023-08/Piano%20AIB%202023-2025%20FINALE%2022.06.23.pdf" rel="noopener" target="_blank">Piano regionale antincendio boschivo 2023–2025</a>, Comando del Corpo Forestale della Regione Siciliana (<a href="https://www.regione.sicilia.it/istituzioni/regione/strutture-regionali/assessorato-territorio-ambiente/comando-corpo-forestale-regione-siciliana/piano-regionale-antincendio-boschivo" rel="noopener" target="_blank">pagina del Piano</a>).</li>
+        <li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-11-21;353~art10!vig=" rel="noopener" target="_blank">L. 21 novembre 2000, n. 353, art. 10</a>, testo vigente.</li>
+        <li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto-legge:2021-09-08;120" rel="noopener" target="_blank">D.L. 8 settembre 2021, n. 120</a>, convertito dalla <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-11-08;155" rel="noopener" target="_blank">L. 8 novembre 2021, n. 155</a>.</li>
+        <li><a href="https://sif.regione.sicilia.it/ilportale/" rel="noopener" target="_blank">Portale del Sistema Informativo Forestale</a>: avviso del 26 gennaio 2022, comunicato dell’8 marzo 2022, news «Aree boscate percorse dal fuoco».</li>
+      </ul>
+      <p class="avviso">Ricostruzione di chi ha letto le fonti, non un parere legale né un atto della Regione. Il portale SIF non descrive validazione, trasmissione ai Comuni e catasto: quei passaggi vengono dal Piano AIB. Le date possono cambiare con i decreti della Regione e con i Piani successivi al 2025.</p>
     </section>
 
     <section role="tabpanel" id="p-guida" aria-labelledby="t-guida" hidden>
